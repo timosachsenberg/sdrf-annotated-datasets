@@ -1,0 +1,293 @@
+{
+  "schema_version": 4,
+  "dataset": "PXD006365",
+  "artifact": "PXD006365.sdrf.tsv",
+  "entries": [
+    {
+      "index": 0,
+      "entry_version": 2,
+      "step": "annotate",
+      "recorded_at": "2026-12-26T16:39:35Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g5311f54",
+        "model": "deepseek-v4.1-flash",
+        "role": "producer"
+      },
+      "sha256_before": null,
+      "sha256_after": "dfb57672611baa7b318f4539855ad6ea0a0d43a418beb740b5927875a7ed13c7",
+      "evidence_sha256": "eb623751ce3100bb368a70a37b717ac0a0f588b56c5cd839ca989c165e46d317"
+    },
+    {
+      "index": 1,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2026-12-26T16:51:19Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g5311f54",
+        "model": "deepseek-v4.1-flash",
+        "role": "reviewer"
+      },
+      "sha256_before": "dfb57672611baa7b318f4539855ad6ea0a0d43a418beb740b5927875a7ed13c7",
+      "sha256_after": "dfb57672611baa7b318f4539855ad6ea0a0d43a418beb740b5927875a7ed13c7",
+      "evidence_sha256": "eb623751ce3100bb368a70a37b717ac0a0f588b56c5cd839ca989c165e46d317",
+      "review": {
+        "verdict": "FAIL",
+        "independent": true,
+        "report_sha256": "fea29e61fcd27c3d800dc519b98c0139b9cd9b69dacecc25d08339f303f00206",
+        "findings": [
+          {
+            "severity": "important",
+            "category": "acquisition",
+            "location": "comment[collision energy] rows 1-12; PXD006365.evidence.json claim 'comment[collision energy] rows 1-12'",
+            "error_class": "weaker-source",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "evidence_record",
+            "location": "PXD006365.evidence.json sources raw-tio1, raw-tio2, raw-tio3",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "genotype",
+            "location": "characteristics[genotype] rows 1-12 and characteristics[cell line] rows 1-12",
+            "error_class": "omission",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "treatment",
+            "location": "characteristics[treatment] rows 1-12",
+            "error_class": "omission",
+            "resolution": "open"
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2026-12-26T16:56:30Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g5311f54",
+        "model": "deepseek-v4.1-flash",
+        "role": "producer"
+      },
+      "sha256_before": "dfb57672611baa7b318f4539855ad6ea0a0d43a418beb740b5927875a7ed13c7",
+      "sha256_after": "52124fe611331cbd5dc2fbfe2cbfc40f267815a0f3720852cf37fda279b318e2",
+      "evidence_sha256": "dd8bf20a22c70a877d77b4479748b499c28b01d8cd068a35d643379e3caa966d",
+      "changes": {
+        "columns": [
+          "characteristics[treatment]",
+          "characteristics[genotype]",
+          "comment[collision energy]",
+          "factor value[genotype]"
+        ],
+        "cells_changed": 48,
+        "runs": [
+          "20161024_Ash_A108_AvsE_global1.raw",
+          "20161024_Ash_A108_AvsE_global2.raw",
+          "20161024_Ash_A108_AvsE_global3.raw",
+          "20161024_Ash_A108_AvsE_TiO1.raw",
+          "20161024_Ash_A108_AvsE_TiO2.raw",
+          "20161024_Ash_A108_AvsE_TiO3.raw"
+        ],
+        "values": [
+          {
+            "column": "characteristics[treatment]",
+            "from": "Phenformin",
+            "to": "Phenformin 2 mM, 1 h",
+            "cells": 12,
+            "reason": {
+              "finding": {
+                "entry": 1,
+                "finding": 3
+              },
+              "note": "Phenformin 2 mM, 1 h from paper Methods and PRIDE sampleProcessingProtocol"
+            }
+          },
+          {
+            "column": "characteristics[genotype]",
+            "from": "AMPK beta1 S108A",
+            "to": "AMPK beta1/beta2 double-knockout iMEF background; AMPK beta1 S108A",
+            "cells": 6,
+            "runs": [
+              "20161024_Ash_A108_AvsE_global1.raw",
+              "20161024_Ash_A108_AvsE_global2.raw",
+              "20161024_Ash_A108_AvsE_global3.raw",
+              "20161024_Ash_A108_AvsE_TiO1.raw",
+              "20161024_Ash_A108_AvsE_TiO2.raw",
+              "20161024_Ash_A108_AvsE_TiO3.raw"
+            ],
+            "reason": {
+              "finding": {
+                "entry": 1,
+                "finding": 2
+              },
+              "note": "add AMPK beta1/beta2 double-knockout iMEF host background to transduced beta1 S108A/S108E genotype"
+            }
+          },
+          {
+            "column": "characteristics[genotype]",
+            "from": "AMPK beta1 S108E",
+            "to": "AMPK beta1/beta2 double-knockout iMEF background; AMPK beta1 S108E",
+            "cells": 6,
+            "runs": [
+              "20161024_Ash_A108_AvsE_global1.raw",
+              "20161024_Ash_A108_AvsE_global2.raw",
+              "20161024_Ash_A108_AvsE_global3.raw",
+              "20161024_Ash_A108_AvsE_TiO1.raw",
+              "20161024_Ash_A108_AvsE_TiO2.raw",
+              "20161024_Ash_A108_AvsE_TiO3.raw"
+            ],
+            "reason": {
+              "finding": {
+                "entry": 1,
+                "finding": 2
+              },
+              "note": "add AMPK beta1/beta2 double-knockout iMEF host background to transduced beta1 S108A/S108E genotype"
+            }
+          },
+          {
+            "column": "comment[collision energy]",
+            "from": "30 NCE",
+            "to": "28 NCE;30 NCE;32 NCE",
+            "cells": 12,
+            "reason": {
+              "finding": {
+                "entry": 1,
+                "finding": 0
+              },
+              "note": "stepped HCD 28/30/32 NCE from all six raw-file method headers; paper-vs-raw acquisition conflict recorded in evidence manifest"
+            }
+          },
+          {
+            "column": "factor value[genotype]",
+            "from": "AMPK beta1 S108A",
+            "to": "AMPK beta1/beta2 double-knockout iMEF background; AMPK beta1 S108A",
+            "cells": 6,
+            "runs": [
+              "20161024_Ash_A108_AvsE_global1.raw",
+              "20161024_Ash_A108_AvsE_global2.raw",
+              "20161024_Ash_A108_AvsE_global3.raw",
+              "20161024_Ash_A108_AvsE_TiO1.raw",
+              "20161024_Ash_A108_AvsE_TiO2.raw",
+              "20161024_Ash_A108_AvsE_TiO3.raw"
+            ],
+            "reason": {
+              "finding": {
+                "entry": 1,
+                "finding": 2
+              },
+              "note": "mirror updated characteristics[genotype] host background and mutant allele"
+            }
+          },
+          {
+            "column": "factor value[genotype]",
+            "from": "AMPK beta1 S108E",
+            "to": "AMPK beta1/beta2 double-knockout iMEF background; AMPK beta1 S108E",
+            "cells": 6,
+            "runs": [
+              "20161024_Ash_A108_AvsE_global1.raw",
+              "20161024_Ash_A108_AvsE_global2.raw",
+              "20161024_Ash_A108_AvsE_global3.raw",
+              "20161024_Ash_A108_AvsE_TiO1.raw",
+              "20161024_Ash_A108_AvsE_TiO2.raw",
+              "20161024_Ash_A108_AvsE_TiO3.raw"
+            ],
+            "reason": {
+              "finding": {
+                "entry": 1,
+                "finding": 2
+              },
+              "note": "mirror updated characteristics[genotype] host background and mutant allele"
+            }
+          }
+        ]
+      },
+      "addresses": [
+        {
+          "entry": 1,
+          "finding": 0,
+          "resolution": "fixed"
+        },
+        {
+          "entry": 1,
+          "finding": 1,
+          "resolution": "fixed"
+        },
+        {
+          "entry": 1,
+          "finding": 2,
+          "resolution": "fixed"
+        },
+        {
+          "entry": 1,
+          "finding": 3,
+          "resolution": "fixed"
+        }
+      ],
+      "note": "Repair of review entry 1 findings 0-3: stepped HCD collision energy 28/30/32 NCE + acquisition conflict; raw-tio1..3 manifest paths/SHA-256; genotype includes AMPK beta1/beta2-dKO iMEF background; treatment includes 2 mM, 1 h."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2026-12-26T17:09:28Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g5311f54",
+        "model": "deepseek-v4.1-flash",
+        "role": "reviewer"
+      },
+      "sha256_before": "52124fe611331cbd5dc2fbfe2cbfc40f267815a0f3720852cf37fda279b318e2",
+      "sha256_after": "52124fe611331cbd5dc2fbfe2cbfc40f267815a0f3720852cf37fda279b318e2",
+      "evidence_sha256": "dd8bf20a22c70a877d77b4479748b499c28b01d8cd068a35d643379e3caa966d",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "54d3d4a7a9a5198a1f9063cfa246d35dfd18091c0dea38f65974debd6159a50d",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "evidence_record",
+            "location": "PXD006365.evidence.json claims 22, 23, 25 (pepxml-global1..3, pepxml-tio1..3)",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "evidence_record",
+            "location": "PXD006365.evidence.json top level (artifact_sha256)",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "evidence_record",
+            "location": "PXD006365.evidence.json claims 19, 25, 33 (source_ids for rows 1-12)",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "cell_type",
+            "location": "characteristics[cell type] rows 1-12",
+            "error_class": "term-granularity",
+            "resolution": "open"
+          }
+        ]
+      }
+    }
+  ]
+}

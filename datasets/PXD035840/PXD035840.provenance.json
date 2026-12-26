@@ -1,0 +1,67 @@
+{
+  "schema_version": 4,
+  "dataset": "PXD035840",
+  "artifact": "PXD035840.sdrf.tsv",
+  "entries": [
+    {
+      "index": 0,
+      "entry_version": 2,
+      "step": "annotate",
+      "recorded_at": "2026-12-26T21:07:18Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g5311f54",
+        "model": "deepseek-v4.1-flash",
+        "role": "producer"
+      },
+      "sha256_before": null,
+      "sha256_after": "1ae209fee86c6f430eac2649f43af2f1176a21941c3bb6186d7e799fb52cda73",
+      "evidence_sha256": "21255fa03cbfcdbe5c748e019ec5bd222eb311d3b9728d7f7c93cc2642e7f029"
+    },
+    {
+      "index": 1,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2026-12-26T21:39:33Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g5311f54",
+        "model": "deepseek-v4.1-flash",
+        "role": "reviewer"
+      },
+      "sha256_before": "1ae209fee86c6f430eac2649f43af2f1176a21941c3bb6186d7e799fb52cda73",
+      "sha256_after": "1ae209fee86c6f430eac2649f43af2f1176a21941c3bb6186d7e799fb52cda73",
+      "evidence_sha256": "21255fa03cbfcdbe5c748e019ec5bd222eb311d3b9728d7f7c93cc2642e7f029",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "c3152f1f70dd641ce144687a991c6e1335bd0e32d5a304344e0aa6995cd3b621",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "file_mapping",
+            "location": "comment[data file] rows 3 and 6",
+            "error_class": "other",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "completeness",
+            "location": "comment[technical replicate]; characteristics[sample storage temperature]",
+            "error_class": "other",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "validation",
+            "location": "comment[precursor mass tolerance]; comment[fragment mass tolerance], rows 1-8",
+            "error_class": "other",
+            "resolution": "open"
+          }
+        ]
+      }
+    }
+  ]
+}

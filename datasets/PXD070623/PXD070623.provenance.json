@@ -1,0 +1,54 @@
+{
+  "schema_version": 4,
+  "dataset": "PXD070623",
+  "artifact": "PXD070623.sdrf.tsv",
+  "entries": [
+    {
+      "index": 0,
+      "entry_version": 2,
+      "step": "annotate",
+      "recorded_at": "2026-12-26T15:19:11Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g5311f54",
+        "model": "deepseek-v4.1-flash",
+        "role": "producer"
+      },
+      "sha256_before": null,
+      "sha256_after": "0f4e305dffb685e11d78cd4e184b0f48ce449b924006f18cbc0a6b0b2a3840e6",
+      "evidence_sha256": "27ecfb8ec4324417e2f1a14d3159c9aa9e38b12139c725eb6081c0f72010f133",
+      "note": "Initial SDRF annotation built with sdrf-tools build from samples.tsv and technical.tsv using templates ms-proteomics@2.0.0, human@1.1.0, cell-lines@1.1.0; evidence manifest checked; review pending external reviewer."
+    },
+    {
+      "index": 1,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2026-12-26T15:33:17Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g5311f54",
+        "model": "deepseek-v4.1-flash",
+        "role": "reviewer"
+      },
+      "sha256_before": "0f4e305dffb685e11d78cd4e184b0f48ce449b924006f18cbc0a6b0b2a3840e6",
+      "sha256_after": "0f4e305dffb685e11d78cd4e184b0f48ce449b924006f18cbc0a6b0b2a3840e6",
+      "evidence_sha256": "27ecfb8ec4324417e2f1a14d3159c9aa9e38b12139c725eb6081c0f72010f133",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "80da0f01cdd5785ba2d19f4e604bb1fb99d66cb65b5b7e89f515f98d29fad42a",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "source_name_convention",
+            "location": "source name column, rows 1-12",
+            "error_class": "other",
+            "resolution": "open"
+          }
+        ]
+      }
+    }
+  ]
+}

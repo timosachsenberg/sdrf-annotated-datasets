@@ -1,0 +1,97 @@
+{
+  "schema_version": 4,
+  "dataset": "PXD033823",
+  "artifact": "PXD033823.sdrf.tsv",
+  "entries": [
+    {
+      "index": 0,
+      "entry_version": 2,
+      "step": "annotate",
+      "recorded_at": "2026-12-26T15:17:44Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g5311f54",
+        "model": "deepseek-v4.1-flash",
+        "role": "producer"
+      },
+      "sha256_before": null,
+      "sha256_after": "5590974f1152d31abce875f58b04bd51af4a072737b6dab3a826047ff88b5a05",
+      "evidence_sha256": "f115e8e164cf53789a1971b144c345c83aa3f3d03e425d811d58214360ebb4b6",
+      "qc": {
+        "metric_version": "qc/1",
+        "artifact_sha256": "5590974f1152d31abce875f58b04bd51af4a072737b6dab3a826047ff88b5a05",
+        "templates": [
+          {
+            "name": "ms-proteomics",
+            "version": "2.0.0"
+          },
+          {
+            "name": "vertebrates",
+            "version": "1.1.0"
+          }
+        ],
+        "values": {
+          "completeness": 0.7983,
+          "completeness.acquisition": 1.0,
+          "completeness.phenotype": 0.3704,
+          "reanalysis.identification": 1.0,
+          "reanalysis.quantification": 0.0,
+          "validation": true,
+          "ontology.valid": 0.9091,
+          "design.checks": true,
+          "evidence.coverage": 1.0,
+          "evidence.primary": 0.8788,
+          "reserved.not_available": 0.1042
+        },
+        "context": {
+          "ontology_mode": "structural",
+          "validators": {
+            "check": "pass",
+            "parse_sdrf": "pass"
+          }
+        },
+        "report_sha256": "f0c39283fdb824529bf3f09945e15f49074ed5d9ef0ff8b9c11cb1bf224eacd5",
+        "evidence_sha256": "f115e8e164cf53789a1971b144c345c83aa3f3d03e425d811d58214360ebb4b6"
+      },
+      "note": "Initial SDRF annotation from PRIDE record, paper full text, supplementary protein table, deposited X!Tandem search outputs and raw-file method headers; manifest checks passed."
+    },
+    {
+      "index": 1,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2026-12-26T15:30:49Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g5311f54",
+        "model": "deepseek-v4.1-flash",
+        "role": "reviewer"
+      },
+      "sha256_before": "5590974f1152d31abce875f58b04bd51af4a072737b6dab3a826047ff88b5a05",
+      "sha256_after": "5590974f1152d31abce875f58b04bd51af4a072737b6dab3a826047ff88b5a05",
+      "evidence_sha256": "f115e8e164cf53789a1971b144c345c83aa3f3d03e425d811d58214360ebb4b6",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "82781def8c5f0a31ee8177cf578575912aaefd85fd9b705800e4d0a02afe3514",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "sample_metadata_provenance",
+            "location": "PXD033823.evidence.json claims source_names / organism_reagent_controls / organism_part_reagent_controls; characteristics[organism] and characteristics[organism part] rows 5-6; uncertainties",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "alkylation_reagent",
+            "location": "comment[alkylation reagent] rows 1-6; PXD033823.evidence.json claim alkylation_reagent",
+            "error_class": "record",
+            "resolution": "open"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -509,6 +509,25 @@
         ]
       },
       "note": "Mass tolerances taken from PR #9221 (jonasscheid), read from the DIA-NN log; values confirmed by maintainer ypriverol"
+    },
+    {
+      "index": 6,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2026-12-26T21:28:11Z",
+      "actor": {
+        "kind": "human",
+        "name": "ypriverol",
+        "role": "reviewer"
+      },
+      "sha256_before": "56564ff97298b268bcd2b304349431427a840f4e15b2a90b738ba1f22f34a3dd",
+      "sha256_after": "56564ff97298b268bcd2b304349431427a840f4e15b2a90b738ba1f22f34a3dd",
+      "evidence_sha256": "625c29cacb961d10a298a0287747d0a4bb5248aecd3d3d35a15d15ab53bd3876",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      }
     }
   ]
 }

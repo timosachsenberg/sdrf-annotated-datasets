@@ -1,0 +1,963 @@
+{
+  "schema_version": 1,
+  "artifact": "PXD055041.sdrf.tsv",
+  "artifact_sha256": "2f06e0a000b2fd7f10b8741ff813e41480a3072f18128b9dbee5b7cf87d3f94d",
+  "dataset": "PXD055041",
+  "sources": [
+    {
+      "id": "pride",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD055041"
+    },
+    {
+      "id": "pride_files",
+      "kind": "repository",
+      "location": "evidence/files.json",
+      "sha256": "4c4cc697af533b30e7d57151c6d6707c6d9cbee487c6a8bd34821c235a1bcc14"
+    },
+    {
+      "id": "paper",
+      "kind": "publication",
+      "location": "https://doi.org/10.3389/fphys.2024.1484489"
+    },
+    {
+      "id": "table1",
+      "kind": "supplementary",
+      "location": "evidence/supplement/PMC11554492.1.Table1.DOCX",
+      "sha256": "febb14b95f999d7827bc295fb883ea8cf897608e1b6e9700d98eef63afc625cf"
+    },
+    {
+      "id": "table2",
+      "kind": "supplementary",
+      "location": "evidence/supplement/PMC11554492.1.Table2.XLSX",
+      "sha256": "195796305fbb41df6536bda8d3a0939f1030307fdff05bab4f1f4b436e2b3640"
+    },
+    {
+      "id": "msf",
+      "kind": "search-output",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/05/PXD055041/APN_AmostrasGel_Marina_Maio2024_DatabaseAgemmatalis.msf"
+    },
+    {
+      "id": "ols",
+      "kind": "ontology",
+      "location": "https://www.ebi.ac.uk/ols4"
+    },
+    {
+      "id": "raw_ml1_1",
+      "kind": "raw-file",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/05/PXD055041/QE_000211_Luis_ML1_1.raw"
+    },
+    {
+      "id": "raw_ml1_2",
+      "kind": "raw-file",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/05/PXD055041/QE_000212_Luis_ML1_2.raw"
+    },
+    {
+      "id": "raw_ml1_3",
+      "kind": "raw-file",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/05/PXD055041/QE_000219_Luis_ML1_3.raw"
+    },
+    {
+      "id": "raw_ml2_2",
+      "kind": "raw-file",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/05/PXD055041/QE_000200_Luis_ML2_2.raw"
+    },
+    {
+      "id": "raw_ml2_3",
+      "kind": "raw-file",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/05/PXD055041/QE_000217_Luis_ML2_3.raw"
+    },
+    {
+      "id": "raw_ml4_2",
+      "kind": "raw-file",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/05/PXD055041/QE_000209_Luis_ML4_2.raw"
+    },
+    {
+      "id": "raw_ml5_1",
+      "kind": "raw-file",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/05/PXD055041/QE_000215_Luis_ML5_1.raw"
+    },
+    {
+      "id": "raw_ml6_1",
+      "kind": "raw-file",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/05/PXD055041/QE_000205_Luis_ML6_1.raw"
+    }
+  ],
+  "claims": [
+    {
+      "id": "sample-type",
+      "location": "characteristics[sample type] rows 1-8",
+      "value": "study sample",
+      "source_ids": [
+        "paper",
+        "ols"
+      ],
+      "evidence": "All rows are biological study samples of A. gemmatalis larval midgut epithelium; PRIDE sample-type ontology term PRIDE:0001013 is 'study sample'.",
+      "scope": {
+        "column": "characteristics[sample type]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "organism",
+      "location": "characteristics[organism] rows 1-8",
+      "value": "Anticarsia gemmatalis",
+      "source_ids": [
+        "pride",
+        "paper",
+        "ols"
+      ],
+      "evidence": "PRIDE project record lists organism Anticarsia gemmatalis (NEWT:129554; NCBITaxon:129554); paper title/abstract and Methods 2.1 identify the velvetbean caterpillar Anticarsia gemmatalis.",
+      "locators": {
+        "pride": "project organisms and sampleAttributes",
+        "paper": "Title, Abstract, Methods 2.1 Insects",
+        "ols": "NCBITaxon:129554 label Anticarsia gemmatalis"
+      },
+      "scope": {
+        "column": "characteristics[organism]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "organism-part",
+      "location": "characteristics[organism part] rows 1-8",
+      "value": "midgut epithelium",
+      "source_ids": [
+        "paper",
+        "pride",
+        "ols"
+      ],
+      "evidence": "Paper Methods 2.4 and 2.8 dissect midguts from 5th instar larvae and prepare BBMVs from midgut epithelium; PRIDE organismParts lists BTO:0005053 midgut epithelium; OLS label 'midgut epithelium' (BTO:0005053).",
+      "locators": {
+        "paper": "Methods 2.4 Preparation of midgut brush border membrane vesicles (BBMVs); Methods 2.8 Sample preparation for LC-MS/MS analysis",
+        "pride": "organismParts and sampleAttributes",
+        "ols": "BTO:0005053"
+      },
+      "scope": {
+        "column": "characteristics[organism part]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "cell-type",
+      "location": "characteristics[cell type] rows 1-8",
+      "value": "epithelial cell",
+      "source_ids": [
+        "paper",
+        "ols"
+      ],
+      "evidence": "Paper Methods 2.4/2.8 and Results 3.4 describe midgut epithelial cells and brush border membrane vesicles derived from midgut epithelium; OLS CL:0000066 'epithelial cell' is the appropriate cell type.",
+      "locators": {
+        "paper": "Methods 2.4, 2.8; Results 3.4",
+        "ols": "CL:0000066"
+      },
+      "scope": {
+        "column": "characteristics[cell type]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "biological-replicate",
+      "location": "characteristics[biological replicate] rows 1-8",
+      "value": "1 for source ML1; 2 for source ML2; 3 for source ML4; 4 for source ML5; 5 for source ML6",
+      "source_ids": [
+        "pride_files",
+        "msf"
+      ],
+      "evidence": "Deposited filenames and msf Samples list identify five distinct sample labels ML1, ML2, ML4, ML5, ML6 among the 8 deposited runs; sequential biological replicate numbers 1-5 assigned to those independent source names. No confirmatory sample sheet is deposited (see uncertainties).",
+      "locators": {
+        "pride_files": "files.json files",
+        "msf": "Workflows XML Samples/FileSet entries"
+      }
+    },
+    {
+      "id": "disease-na",
+      "location": "characteristics[disease] rows 1-8",
+      "value": "not applicable",
+      "source_ids": [
+        "pride",
+        "paper"
+      ],
+      "evidence": "PRIDE diseases list is empty and the paper describes a laboratory-reared A. gemmatalis colony with no disease condition for the MS samples; disease is not applicable to this non-clinical insect study."
+    },
+    {
+      "id": "material-type",
+      "location": "characteristics[material type] rows 1-8",
+      "value": "tissue",
+      "source_ids": [
+        "paper",
+        "pride"
+      ],
+      "evidence": "BBMV proteins were prepared from dissected larval midgut epithelium tissue (paper Methods 2.4 and 2.8; PRIDE organism part midgut epithelium); allowed material type value 'tissue'.",
+      "locators": {
+        "paper": "Methods 2.4, 2.8",
+        "pride": "organismParts"
+      },
+      "scope": {
+        "column": "characteristics[material type]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "developmental-stage",
+      "location": "characteristics[developmental stage] rows 1-8",
+      "value": "larval stage",
+      "source_ids": [
+        "paper",
+        "ols"
+      ],
+      "evidence": "Paper Methods 2.4 and 2.8 state 5th instar larvae; no EFO fifth-instar term was found, so the closest available term 'larval stage' (UBERON:0000069, retrieved via EFO ontology search) is recorded (see limitations).",
+      "locators": {
+        "paper": "Methods 2.4, 2.8; Results 3.4",
+        "ols": "EFO search 'larval stage' -> UBERON:0000069 larval stage"
+      },
+      "scope": {
+        "column": "characteristics[developmental stage]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "strain-breed-na",
+      "location": "characteristics[strain or breed] rows 1-8",
+      "value": "not available",
+      "source_ids": [
+        "paper"
+      ],
+      "evidence": "Paper Methods 2.1 states only that the colony was established from eggs obtained from EMBRAPA SOJA, Londrina, PR, Brazil; no strain or breed name is given."
+    },
+    {
+      "id": "data-files",
+      "location": "comment[data file] rows 1-8",
+      "value": "QE_000211_Luis_ML1_1.raw, QE_000212_Luis_ML1_2.raw, QE_000219_Luis_ML1_3.raw, QE_000200_Luis_ML2_2.raw, QE_000217_Luis_ML2_3.raw, QE_000209_Luis_ML4_2.raw, QE_000215_Luis_ML5_1.raw, QE_000205_Luis_ML6_1.raw",
+      "source_ids": [
+        "pride_files",
+        "msf"
+      ],
+      "evidence": "evidence/files.json lists exactly the 8 deposited .raw files in this row order; each row names one file. The msf Samples/WorkflowInputFiles list also names these 8 QE_*.raw files (plus 6 undeposited files not represented here).",
+      "locators": {
+        "pride_files": "files.json files array",
+        "msf": "Workflows XML Samples and WorkflowInputFiles entries"
+      }
+    },
+    {
+      "id": "label-free",
+      "location": "comment[label] rows 1-8",
+      "value": "label free sample",
+      "source_ids": [
+        "paper",
+        "pride",
+        "msf"
+      ],
+      "evidence": "Paper Methods 2.8 and PRIDE sampleProcessingProtocol describe unlabeled in-gel tryptic peptides analyzed by DDA; no chemical/isobaric labeling is described; the deposited PD workflow has no isobaric label modifications and each raw file carries one sample.",
+      "locators": {
+        "paper": "Methods 2.8",
+        "pride": "sampleProcessingProtocol",
+        "msf": "Workflows XML modification parameters (no isobaric reagent)"
+      }
+    },
+    {
+      "id": "fraction-identifier",
+      "location": "comment[fraction identifier] rows 1-8",
+      "value": "1",
+      "source_ids": [
+        "paper",
+        "pride",
+        "msf"
+      ],
+      "evidence": "No peptide fractionation is reported; the two ligand-blot bands were excised and analyzed together (paper Results 3.4), and each deposited raw file is a separate injection; all rows use fraction identifier 1.",
+      "locators": {
+        "paper": "Methods 2.8; Results 3.4",
+        "pride": "sampleProcessingProtocol",
+        "msf": "Workflows XML SpectrumFileNames (one raw file per sample run)"
+      },
+      "scope": {
+        "column": "comment[fraction identifier]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "technical-replicate",
+      "location": "comment[technical replicate] rows 1-8",
+      "value": "ML1: 1,2,3; ML2: 1,2; ML4: 1; ML5: 1; ML6: 1",
+      "source_ids": [
+        "pride_files",
+        "msf"
+      ],
+      "evidence": "Run-name suffixes _1/_2/_3 group repeated LC-MS runs by sample prefix: ML1 has deposited _1,_2,_3; ML2 has deposited _2,_3 (renumbered 1,2 among deposited files because ML2_1 is absent from the deposit); ML4/_2, ML5/_1 and ML6/_1 each have one deposited run. No sample sheet confirms the replicate design (see uncertainties).",
+      "locators": {
+        "pride_files": "files.json files",
+        "msf": "Workflows XML Samples list (14 raw files with ML#_n sample names)"
+      }
+    },
+    {
+      "id": "acq-method",
+      "location": "comment[proteomics data acquisition method] rows 1-8",
+      "value": "NT=Data-dependent acquisition;AC=PRIDE:0000627",
+      "source_ids": [
+        "raw_ml1_1",
+        "raw_ml1_2",
+        "raw_ml1_3",
+        "raw_ml2_2",
+        "raw_ml2_3",
+        "raw_ml4_2",
+        "raw_ml5_1",
+        "raw_ml6_1",
+        "paper",
+        "pride",
+        "msf"
+      ],
+      "evidence": "Embedded raw headers name DDA methods (20191106_ddaMS2_60min.meth / 20221207_ddaMS2_60min_GEL.meth) and show TopN 15 dd-MS2; paper Methods 2.8 and PRIDE sampleProcessingProtocol specify Top10 DDA; PD workflow is a DDA SequestHT search; PRIDE:0000627 Data-dependent acquisition is the recommended PRIDE term.",
+      "locators": {
+        "raw_ml1_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000211_Luis_ML1_1.raw",
+        "raw_ml1_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000212_Luis_ML1_2.raw",
+        "raw_ml1_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000219_Luis_ML1_3.raw",
+        "raw_ml2_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000200_Luis_ML2_2.raw",
+        "raw_ml2_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000217_Luis_ML2_3.raw",
+        "raw_ml4_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000209_Luis_ML4_2.raw",
+        "raw_ml5_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000215_Luis_ML5_1.raw",
+        "raw_ml6_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000205_Luis_ML6_1.raw",
+        "paper": "Methods 2.8",
+        "pride": "sampleProcessingProtocol",
+        "msf": "Workflows row 1 WorkflowXML"
+      },
+      "scope": {
+        "column": "comment[proteomics data acquisition method]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "instrument",
+      "location": "comment[instrument] rows 1-8",
+      "value": "NT=Q Exactive Plus;AC=MS:1002634",
+      "source_ids": [
+        "raw_ml1_1",
+        "raw_ml1_2",
+        "raw_ml1_3",
+        "raw_ml2_2",
+        "raw_ml2_3",
+        "raw_ml4_2",
+        "raw_ml5_1",
+        "raw_ml6_1",
+        "paper",
+        "pride",
+        "ols"
+      ],
+      "evidence": "Bounded HTTP Range header reads (bytes 0-65535) of each of the 8 deposited raw files: all carry the Thermo Q Exactive Plus instrument header and embedded Xcalibur method text; six name method 20191106_ddaMS2_60min.meth and raw_ml1_3/raw_ml2_3 name 20221207_ddaMS2_60min_GEL.meth, with identical acquisition settings (Full MS resolution 70,000, scan range 375-2000 m/z; dd-MS resolution 17,500; TopN 15 loop count 15; isolation window 2.0 m/z; Fragmentation_HCD normalized energy 30; dynamic exclusion 60 s; positive polarity). Instrument string is 'Q Exactive Plus' / 'Q Exactive Plus - Orbitrap MS'; paper Methods 2.8 says Q-Exactive Plus; PRIDE instruments MS:1002634 Q Exactive Plus.",
+      "locators": {
+        "raw_ml1_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000211_Luis_ML1_1.raw",
+        "raw_ml1_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000212_Luis_ML1_2.raw",
+        "raw_ml1_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000219_Luis_ML1_3.raw",
+        "raw_ml2_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000200_Luis_ML2_2.raw",
+        "raw_ml2_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000217_Luis_ML2_3.raw",
+        "raw_ml4_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000209_Luis_ML4_2.raw",
+        "raw_ml5_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000215_Luis_ML5_1.raw",
+        "raw_ml6_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000205_Luis_ML6_1.raw",
+        "paper": "Methods 2.8 Sample preparation for LC-MS/MS analysis",
+        "pride": "instruments",
+        "ols": "MS:1002634 label Q Exactive Plus"
+      },
+      "scope": {
+        "column": "comment[instrument]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "cleavage-agent",
+      "location": "comment[cleavage agent details] rows 1-8",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "msf",
+        "paper",
+        "pride",
+        "ols"
+      ],
+      "evidence": "PD Workflows XML Enzyme Name='Trypsin', CleavageSites='KR', CleavageInhibitors='P', Offset='1', Specificity='SpecificAtBothEnds' (full tryptic specificity); paper Methods 2.8 and PRIDE protocol use commercial trypsin overnight; OLS MS:1001251 Trypsin.",
+      "locators": {
+        "msf": "Workflows XML ProcessingNodeParameter Enzyme",
+        "paper": "Methods 2.8",
+        "pride": "sampleProcessingProtocol",
+        "ols": "MS:1001251"
+      },
+      "scope": {
+        "column": "comment[cleavage agent details]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "mod-carbamidomethyl",
+      "location": "comment[modification parameters] rows 1-8",
+      "value": "NT=Carbamidomethyl;AC=UNIMOD:4;TA=C;MT=Fixed",
+      "source_ids": [
+        "msf",
+        "paper",
+        "pride",
+        "ols"
+      ],
+      "evidence": "PD Workflows XML StaticModification1: Carbamidomethyl, AminoAcids='C', UnimodAccession='4' (fixed); paper Methods 2.9 and PRIDE dataProcessingProtocol state fixed carbamidomethyl (Cys); OLS UNIMOD:4 Carbamidomethyl.",
+      "locators": {
+        "msf": "Workflows XML StaticModification1",
+        "paper": "Methods 2.9",
+        "pride": "dataProcessingProtocol",
+        "ols": "UNIMOD:4"
+      },
+      "scope": {
+        "column": "comment[modification parameters]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "mod-oxidation",
+      "location": "comment[modification parameters] rows 1-8",
+      "value": "NT=Oxidation;AC=UNIMOD:35;TA=M;MT=Variable",
+      "source_ids": [
+        "msf",
+        "paper",
+        "pride",
+        "ols"
+      ],
+      "evidence": "PD Workflows XML DynamicModification1: Oxidation, AminoAcids='M', UnimodAccession='35' (dynamic/variable), which outranks the paper/PRIDE wording listing oxidation under fixed modifications; OLS UNIMOD:35 Oxidation.",
+      "locators": {
+        "msf": "Workflows XML DynamicModification1",
+        "paper": "Methods 2.9 LC-MS/MS data analysis for protein identification",
+        "pride": "dataProcessingProtocol",
+        "ols": "UNIMOD:35"
+      },
+      "conflict": {
+        "observations": [
+          {
+            "source_id": "msf",
+            "locator": "Workflows XML DynamicModification1 (IntendedPurpose=DynamicModification)",
+            "value": "Oxidation AminoAcids=M UnimodAccession=35 (dynamic/variable)"
+          },
+          {
+            "source_id": "paper",
+            "locator": "Methods 2.9 LC-MS/MS data analysis for protein identification",
+            "value": "fixed modification of carbamidomethyl (Cys) and oxidation (Met)"
+          },
+          {
+            "source_id": "pride",
+            "locator": "dataProcessingProtocol",
+            "value": "fixed modification of carbamidomethyl (Cys) and oxidation (Met)"
+          }
+        ],
+        "chosen": "NT=Oxidation;AC=UNIMOD:35;TA=M;MT=Variable",
+        "rejected": [
+          {
+            "source_id": "paper",
+            "value": "fixed modification of carbamidomethyl (Cys) and oxidation (Met)"
+          },
+          {
+            "source_id": "pride",
+            "value": "fixed modification of carbamidomethyl (Cys) and oxidation (Met)"
+          }
+        ],
+        "rule": "search",
+        "status": "resolved",
+        "note": "Deposited Proteome Discoverer search workflow marks Oxidation on M as a dynamic (variable) modification; paper Methods and PRIDE protocol list oxidation together with the fixed modification."
+      },
+      "scope": {
+        "column": "comment[modification parameters]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "mod-acetyl",
+      "location": "comment[modification parameters] rows 1-8",
+      "value": "NT=Acetyl;AC=UNIMOD:1;PP=Protein N-term;MT=Variable",
+      "source_ids": [
+        "msf",
+        "paper",
+        "pride",
+        "ols"
+      ],
+      "evidence": "PD Workflows XML DynamicModificationNProtein: Acetyl, AminoAcids='N-Terminus', UnimodAccession='1', PositionType='Protein_N_Terminus' (dynamic/variable), which outranks the paper/PRIDE parameter lists that omit N-terminal acetylation; OLS UNIMOD:1 Acetyl.",
+      "locators": {
+        "msf": "Workflows XML DynamicModificationNProtein",
+        "paper": "Methods 2.9",
+        "pride": "dataProcessingProtocol",
+        "ols": "UNIMOD:1"
+      },
+      "conflict": {
+        "observations": [
+          {
+            "source_id": "msf",
+            "locator": "Workflows XML DynamicModificationNProtein (IntendedPurpose=DynamicTerminalModification, PositionType=Protein_N_Terminus)",
+            "value": "Acetyl AminoAcids=N-Terminus UnimodAccession=1 (dynamic/variable protein N-terminal)"
+          },
+          {
+            "source_id": "paper",
+            "locator": "Methods 2.9 search parameters",
+            "value": "no N-terminal acetylation listed; lists fixed carbamidomethyl (Cys) and oxidation (Met)"
+          },
+          {
+            "source_id": "pride",
+            "locator": "dataProcessingProtocol search parameters",
+            "value": "no N-terminal acetylation listed; lists fixed carbamidomethyl (Cys) and oxidation (Met)"
+          }
+        ],
+        "chosen": "NT=Acetyl;AC=UNIMOD:1;PP=Protein N-term;MT=Variable",
+        "rejected": [
+          {
+            "source_id": "paper",
+            "value": "no N-terminal acetylation listed; lists fixed carbamidomethyl (Cys) and oxidation (Met)"
+          },
+          {
+            "source_id": "pride",
+            "value": "no N-terminal acetylation listed; lists fixed carbamidomethyl (Cys) and oxidation (Met)"
+          }
+        ],
+        "rule": "search",
+        "status": "resolved",
+        "note": "Deposited Proteome Discoverer workflow configures dynamic protein N-terminal acetylation; paper and PRIDE protocol omit it."
+      },
+      "scope": {
+        "column": "comment[modification parameters]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "precursor-tolerance",
+      "location": "comment[precursor mass tolerance] rows 1-8",
+      "value": "10 ppm",
+      "source_ids": [
+        "msf",
+        "paper",
+        "pride"
+      ],
+      "evidence": "PD Workflows XML PeptideTolerance='10 ppm'; paper Methods 2.9 and PRIDE dataProcessingProtocol state precursor tolerance 10 ppm.",
+      "locators": {
+        "msf": "Workflows XML ProcessingNodeParameter PeptideTolerance",
+        "paper": "Methods 2.9",
+        "pride": "dataProcessingProtocol"
+      },
+      "scope": {
+        "column": "comment[precursor mass tolerance]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "fragment-tolerance",
+      "location": "comment[fragment mass tolerance] rows 1-8",
+      "value": "0.1 Da",
+      "source_ids": [
+        "msf",
+        "paper",
+        "pride"
+      ],
+      "evidence": "PD Workflows XML FragmentTolerance='0.1 Da'; paper Methods 2.9 and PRIDE dataProcessingProtocol state fragment tolerance 0.1 Da.",
+      "locators": {
+        "msf": "Workflows XML ProcessingNodeParameter FragmentTolerance",
+        "paper": "Methods 2.9",
+        "pride": "dataProcessingProtocol"
+      },
+      "scope": {
+        "column": "comment[fragment mass tolerance]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "dissociation-method",
+      "location": "comment[dissociation method] rows 1-8",
+      "value": "NT=beam-type collision-induced dissociation;AC=MS:1000422",
+      "source_ids": [
+        "raw_ml1_1",
+        "raw_ml1_2",
+        "raw_ml1_3",
+        "raw_ml2_2",
+        "raw_ml2_3",
+        "raw_ml4_2",
+        "raw_ml5_1",
+        "raw_ml6_1",
+        "msf",
+        "paper",
+        "pride",
+        "ols"
+      ],
+      "evidence": "Bounded HTTP Range header reads (bytes 0-65535) of each of the 8 deposited raw files: all carry the Thermo Q Exactive Plus instrument header and embedded Xcalibur method text; six name method 20191106_ddaMS2_60min.meth and raw_ml1_3/raw_ml2_3 name 20221207_ddaMS2_60min_GEL.meth, with identical acquisition settings (Full MS resolution 70,000, scan range 375-2000 m/z; dd-MS resolution 17,500; TopN 15 loop count 15; isolation window 2.0 m/z; Fragmentation_HCD normalized energy 30; dynamic exclusion 60 s; positive polarity). The embedded method sets Fragmentation_HCD=30 normalized (MS:1000422 beam-type collision-induced dissociation/HCD), and the PD workflow description names HCD spectra; this outranks paper/PRIDE CID wording. OLS MS:1000422 label 'beam-type collision-induced dissociation' (synonym HCD).",
+      "locators": {
+        "raw_ml1_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000211_Luis_ML1_1.raw",
+        "raw_ml1_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000212_Luis_ML1_2.raw",
+        "raw_ml1_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000219_Luis_ML1_3.raw",
+        "raw_ml2_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000200_Luis_ML2_2.raw",
+        "raw_ml2_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000217_Luis_ML2_3.raw",
+        "raw_ml4_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000209_Luis_ML4_2.raw",
+        "raw_ml5_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000215_Luis_ML5_1.raw",
+        "raw_ml6_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000205_Luis_ML6_1.raw",
+        "msf": "Workflows row 1 WorkflowXML Workflow Description 'HCD spectra using SequestHT'",
+        "paper": "Methods 2.8",
+        "pride": "sampleProcessingProtocol",
+        "ols": "MS:1000422"
+      },
+      "conflict": {
+        "observations": [
+          {
+            "source_id": "raw_ml2_2",
+            "locator": "embedded Xcalibur method text (QQE_000200_Luis_ML2_2.raw; identical in all 8 deposited raw headers)",
+            "value": "Fragmentation_HCD normalized energy 30; (N)CE 30"
+          },
+          {
+            "source_id": "msf",
+            "locator": "Workflows row 1 WorkflowXML Workflow Description",
+            "value": "HCD spectra using SequestHT"
+          },
+          {
+            "source_id": "paper",
+            "locator": "Methods 2.8 Sample preparation for LC-MS/MS analysis",
+            "value": "collision-induced dissociation (CID) with a normalized collision energy of 30"
+          },
+          {
+            "source_id": "pride",
+            "locator": "sampleProcessingProtocol",
+            "value": "collision-induced dissociation (CID) with a normalized collision energy of 30"
+          }
+        ],
+        "chosen": "NT=beam-type collision-induced dissociation;AC=MS:1000422",
+        "rejected": [
+          {
+            "source_id": "paper",
+            "value": "collision-induced dissociation (CID) with a normalized collision energy of 30"
+          },
+          {
+            "source_id": "pride",
+            "value": "collision-induced dissociation (CID) with a normalized collision energy of 30"
+          }
+        ],
+        "rule": "acquisition",
+        "status": "resolved",
+        "note": "All 8 deposited raw headers embed a method block with Fragmentation_HCD at normalized CE 30; raw header outranks paper Methods and PRIDE protocol."
+      },
+      "scope": {
+        "column": "comment[dissociation method]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "collision-energy",
+      "location": "comment[collision energy] rows 1-8",
+      "value": "30 NCE",
+      "source_ids": [
+        "raw_ml1_1",
+        "raw_ml1_2",
+        "raw_ml1_3",
+        "raw_ml2_2",
+        "raw_ml2_3",
+        "raw_ml4_2",
+        "raw_ml5_1",
+        "raw_ml6_1",
+        "paper",
+        "pride"
+      ],
+      "evidence": "Bounded HTTP Range header reads (bytes 0-65535) of each of the 8 deposited raw files: all carry the Thermo Q Exactive Plus instrument header and embedded Xcalibur method text; six name method 20191106_ddaMS2_60min.meth and raw_ml1_3/raw_ml2_3 name 20221207_ddaMS2_60min_GEL.meth, with identical acquisition settings (Full MS resolution 70,000, scan range 375-2000 m/z; dd-MS resolution 17,500; TopN 15 loop count 15; isolation window 2.0 m/z; Fragmentation_HCD normalized energy 30; dynamic exclusion 60 s; positive polarity). Embedded method shows NCE 30 (Fragmentation_HCD normalized energy 30); paper Methods 2.8 and PRIDE protocol state normalized collision energy of 30.",
+      "locators": {
+        "raw_ml1_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000211_Luis_ML1_1.raw",
+        "raw_ml1_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000212_Luis_ML1_2.raw",
+        "raw_ml1_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000219_Luis_ML1_3.raw",
+        "raw_ml2_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000200_Luis_ML2_2.raw",
+        "raw_ml2_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000217_Luis_ML2_3.raw",
+        "raw_ml4_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000209_Luis_ML4_2.raw",
+        "raw_ml5_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000215_Luis_ML5_1.raw",
+        "raw_ml6_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000205_Luis_ML6_1.raw",
+        "paper": "Methods 2.8",
+        "pride": "sampleProcessingProtocol"
+      },
+      "scope": {
+        "column": "comment[collision energy]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "ms1-scan-range",
+      "location": "comment[ms1 scan range] rows 1-8",
+      "value": "375m/z-2000m/z",
+      "source_ids": [
+        "raw_ml1_1",
+        "raw_ml1_2",
+        "raw_ml1_3",
+        "raw_ml2_2",
+        "raw_ml2_3",
+        "raw_ml4_2",
+        "raw_ml5_1",
+        "raw_ml6_1",
+        "paper",
+        "pride"
+      ],
+      "evidence": "Bounded HTTP Range header reads (bytes 0-65535) of each of the 8 deposited raw files: all carry the Thermo Q Exactive Plus instrument header and embedded Xcalibur method text; six name method 20191106_ddaMS2_60min.meth and raw_ml1_3/raw_ml2_3 name 20221207_ddaMS2_60min_GEL.meth, with identical acquisition settings (Full MS resolution 70,000, scan range 375-2000 m/z; dd-MS resolution 17,500; TopN 15 loop count 15; isolation window 2.0 m/z; Fragmentation_HCD normalized energy 30; dynamic exclusion 60 s; positive polarity). Full MS scan range in embedded method is 375 to 2000 m/z, which outranks the paper/PRIDE stated 350-1800 m/z.",
+      "locators": {
+        "raw_ml1_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000211_Luis_ML1_1.raw",
+        "raw_ml1_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000212_Luis_ML1_2.raw",
+        "raw_ml1_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000219_Luis_ML1_3.raw",
+        "raw_ml2_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000200_Luis_ML2_2.raw",
+        "raw_ml2_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000217_Luis_ML2_3.raw",
+        "raw_ml4_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000209_Luis_ML4_2.raw",
+        "raw_ml5_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000215_Luis_ML5_1.raw",
+        "raw_ml6_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000205_Luis_ML6_1.raw",
+        "paper": "Methods 2.8",
+        "pride": "sampleProcessingProtocol"
+      },
+      "conflict": {
+        "observations": [
+          {
+            "source_id": "raw_ml2_2",
+            "locator": "embedded Xcalibur method text Full MS Scan range (identical in all 8 deposited raw headers)",
+            "value": "Scan range 375 to 2000 m/z"
+          },
+          {
+            "source_id": "paper",
+            "locator": "Methods 2.8 Sample preparation for LC-MS/MS analysis",
+            "value": "MS1 scans were acquired in the Orbitrap analyzer with a mass range of 350-1800 m/z"
+          },
+          {
+            "source_id": "pride",
+            "locator": "sampleProcessingProtocol",
+            "value": "MS1 scans were acquired in the Orbitrap analyzer with a mass range of 350-1800 m/z"
+          }
+        ],
+        "chosen": "375m/z-2000m/z",
+        "rejected": [
+          {
+            "source_id": "paper",
+            "value": "MS1 scans were acquired in the Orbitrap analyzer with a mass range of 350-1800 m/z"
+          },
+          {
+            "source_id": "pride",
+            "value": "MS1 scans were acquired in the Orbitrap analyzer with a mass range of 350-1800 m/z"
+          }
+        ],
+        "rule": "acquisition",
+        "status": "resolved",
+        "note": "All 8 deposited raw headers embed the Full MS scan range 375-2000 m/z; raw header outranks paper/PRIDE."
+      },
+      "scope": {
+        "column": "comment[ms1 scan range]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "ms2-scan-range",
+      "location": "comment[ms2 scan range] rows 1-8",
+      "value": "200m/z-2000m/z",
+      "source_ids": [
+        "raw_ml1_1",
+        "raw_ml1_2",
+        "raw_ml1_3",
+        "raw_ml2_2",
+        "raw_ml2_3",
+        "raw_ml4_2",
+        "raw_ml5_1",
+        "raw_ml6_1"
+      ],
+      "evidence": "Bounded HTTP Range header reads (bytes 0-65535) of each of the 8 deposited raw files: all carry the Thermo Q Exactive Plus instrument header and embedded Xcalibur method text; six name method 20191106_ddaMS2_60min.meth and raw_ml1_3/raw_ml2_3 name 20221207_ddaMS2_60min_GEL.meth, with identical acquisition settings (Full MS resolution 70,000, scan range 375-2000 m/z; dd-MS resolution 17,500; TopN 15 loop count 15; isolation window 2.0 m/z; Fragmentation_HCD normalized energy 30; dynamic exclusion 60 s; positive polarity). Embedded method dd-MS2 scan range is 200 to 2000 m/z.",
+      "locators": {
+        "raw_ml1_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000211_Luis_ML1_1.raw",
+        "raw_ml1_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000212_Luis_ML1_2.raw",
+        "raw_ml1_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000219_Luis_ML1_3.raw",
+        "raw_ml2_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000200_Luis_ML2_2.raw",
+        "raw_ml2_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000217_Luis_ML2_3.raw",
+        "raw_ml4_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000209_Luis_ML4_2.raw",
+        "raw_ml5_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000215_Luis_ML5_1.raw",
+        "raw_ml6_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000205_Luis_ML6_1.raw"
+      },
+      "scope": {
+        "column": "comment[ms2 scan range]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "ms2-analyzer",
+      "location": "comment[ms2 mass analyzer] rows 1-8",
+      "value": "NT=Orbitrap;AC=MS:1000484",
+      "source_ids": [
+        "raw_ml1_1",
+        "raw_ml1_2",
+        "raw_ml1_3",
+        "raw_ml2_2",
+        "raw_ml2_3",
+        "raw_ml4_2",
+        "raw_ml5_1",
+        "raw_ml6_1",
+        "ols"
+      ],
+      "evidence": "Embedded method text on all 8 raw files names 'Q Exactive Plus - Orbitrap MS' and gives dd-MS resolution 17,500, indicating Orbitrap MS2 analysis; OLS MS:1000484 label orbitrap (accepted label Orbitrap).",
+      "locators": {
+        "raw_ml1_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000211_Luis_ML1_1.raw",
+        "raw_ml1_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000212_Luis_ML1_2.raw",
+        "raw_ml1_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000219_Luis_ML1_3.raw",
+        "raw_ml2_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000200_Luis_ML2_2.raw",
+        "raw_ml2_3": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000217_Luis_ML2_3.raw",
+        "raw_ml4_2": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000209_Luis_ML4_2.raw",
+        "raw_ml5_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000215_Luis_ML5_1.raw",
+        "raw_ml6_1": "embedded Xcalibur instrument setup method text in first 64 KiB of QE_000205_Luis_ML6_1.raw",
+        "ols": "MS:1000484"
+      },
+      "scope": {
+        "column": "comment[ms2 mass analyzer]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "reduction-reagent",
+      "location": "comment[reduction reagent] rows 1-8",
+      "value": "NT=Dithiothreitol (DTT);AC=PRIDE:0000608",
+      "source_ids": [
+        "paper",
+        "pride",
+        "ols"
+      ],
+      "evidence": "Paper Methods 2.8 states reduction with 10 mM dithiothreitol (DTT); PRIDE sampleProcessingProtocol states the same; OLS PRIDE:0000608 label Dithiothreitol (DTT).",
+      "locators": {
+        "paper": "Methods 2.8",
+        "pride": "sampleProcessingProtocol",
+        "ols": "PRIDE:0000608"
+      },
+      "scope": {
+        "column": "comment[reduction reagent]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    },
+    {
+      "id": "alkylation-reagent",
+      "location": "comment[alkylation reagent] rows 1-8",
+      "value": "NT=Iodoacetamide (IAA);AC=PRIDE:0000599",
+      "source_ids": [
+        "paper",
+        "pride",
+        "ols"
+      ],
+      "evidence": "Paper Methods 2.8 states alkylation with 40 mM iodoacetamide; PRIDE sampleProcessingProtocol states the same; OLS PRIDE:0000599 label Iodoacetamide (IAA).",
+      "locators": {
+        "paper": "Methods 2.8",
+        "pride": "sampleProcessingProtocol",
+        "ols": "PRIDE:0000599"
+      },
+      "scope": {
+        "column": "comment[alkylation reagent]",
+        "all_rows": true,
+        "expected_rows": 8,
+        "basis": "direct"
+      }
+    }
+  ],
+  "limitations": [
+    "No sample sheet, design table or run-to-sample metadata is deposited in PRIDE or the paper; sample grouping of the 8 deposited runs into ML1/ML2/ML4/ML5/ML6 and the _1/_2/_3 replicate numbering was inferred from run-name prefixes/suffixes and the msf Samples/WorkflowInputFiles list.",
+    "The deposited .msf workflow references 14 raw files; only 8 are deposited in PXD055041. Undeposited runs QE_000199_Luis_ML2_1, QE_000202_Luis_ML3_1, QE_000203_Luis_ML3_2, QE_000206_Luis_ML6_2, QE_000208_Luis_ML4_1 and QE_000214_Luis_ML5_1 are not annotated. QE_000214 and QE_000215 both carry the sample name Luis_ML5_1 in the msf.",
+    "Paper Methods and Results state 5th instar larvae; no fifth-instar term was found in EFO, so characteristics[developmental stage] is the coarser 'larval stage' (UBERON:0000069).",
+    "The paper states reduction with DTT and alkylation with iodoacetamide; the search workflow confirms Carbamidomethyl fixed, so the chemical agents are consistent with the search settings. The PD workflow also contains a hidden static X->L sequence substitution (MappingL, UnimodAccession=-1, IsSubstitution=True), which is an amino-acid mapping rule rather than a PTM and was not written as comment[modification parameters].",
+    "Paper Methods/PRIDE protocol disagree with the embedded raw instrument method on several acquisition details: paper/PRIDE state Top10 DDA, MS1 resolution 60,000, mass range 350-1800 m/z and dynamic exclusion 30 s; the embedded method in all 8 deposited raw headers records TopN 15 (loop count 15), MS1 resolution 70,000, Full MS scan range 375-2000 m/z, dd-MS resolution 17,500, isolation window 2.0 m/z, NCE 30 and dynamic exclusion 60 s. SDRF records raw-header values for dissociation method and scan range (conflicts recorded); TopN, resolution and dynamic exclusion have no SDRF columns.",
+    "No strain or breed name is given for the A. gemmatalis colony in PRIDE or the paper; characteristics[strain or breed] is not available.",
+    "PRIDE has no disease field and the paper describes a laboratory colony with no disease; characteristics[disease] is not applicable.",
+    "Table 2 supplementary XLSX has 14 sample columns (S1-S14/F1-F14) all labeled 'Sample' with no group/condition metadata; no additional sample table was present in Table 1 (APN sequences) or the article.",
+    "Europe PMC supplementaryFiles endpoint returned HTTP 000 (no response) and BioStudies S-E-PMC11554492 returned 404; the two supplementary files were obtained from the PMC OA S3 bucket instead (unavailable entries recorded).",
+    "prideQC is not installed in the environment (sdrf-tools doctor reports MISSING); raw-file verification used bounded HTTP Range header reads (first 64 KiB of each of the 8 raw files) instead of full raw-file QC.",
+    "The paper describes two gel bands (~110 kDa and ~65 kDa) excised and analyzed together for mass spectrometry; no fractionation scheme is documented, so each deposited raw file is annotated as one fraction (fraction identifier 1) and replicate relationship is based on run names."
+  ],
+  "uncertainties": [
+    {
+      "column": "source name",
+      "reason": "Grouping of deposited runs into ML1, ML2, ML4, ML5, ML6 assumes the ML# prefix identifies one biological sample and the _n suffix denotes a repeated LC-MS run; no deposited sample sheet confirms this.",
+      "candidate_sources": [
+        "submitter sample sheet / PRIDE sample metadata",
+        "raw acquisition records or lab notebook"
+      ]
+    },
+    {
+      "column": "characteristics[biological replicate]",
+      "reason": "Sequential 1-5 biological replicate numbers were assigned to the five distinct sample prefixes among the 8 deposited runs; independent biological replicate status is inferred from distinct sample labels, not confirmed by a design file.",
+      "candidate_sources": [
+        "submitter sample sheet",
+        "PRIDE project metadata"
+      ]
+    },
+    {
+      "column": "comment[technical replicate]",
+      "reason": "Replicate suffixes _1/_2/_3 were treated as repeated injections/LC-MS runs of the same sample prefix; for ML2 the deposited files are _2 and _3 while ML2_1 is absent, so deposited files were renumbered 1 and 2 for the contiguous technical replicate rule.",
+      "candidate_sources": [
+        "submitter sample sheet",
+        "instrument sequence/acquisition log"
+      ]
+    },
+    {
+      "column": "characteristics[developmental stage]",
+      "reason": "Paper specifies 5th instar larvae but EFO lacks a fifth-instar term; the coarser allowed term 'larval stage' (UBERON:0000069) is recorded.",
+      "candidate_sources": [
+        "EFO term for fifth instar larva if released",
+        "submitter clarification"
+      ]
+    },
+    {
+      "column": "characteristics[strain or breed]",
+      "reason": "Colony source (EMBRAPA SOJA eggs) is given but no strain/breed name is stated.",
+      "candidate_sources": [
+        "submitter clarification"
+      ]
+    }
+  ],
+  "unavailable": [
+    {
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11554492/supplementaryFiles",
+      "reason": "timeout",
+      "tried_at": "2026-12-26T15:24:00Z",
+      "attempts": 1,
+      "columns": [
+        "characteristics[organism part]",
+        "characteristics[developmental stage]"
+      ],
+      "fallback": "PMC OA S3 bucket (table1, table2)",
+      "note": "curl returned HTTP 000 (no response) for the Europe PMC supplementaryFiles zip; the supplementary files were downloaded from the PMC OA S3 bucket instead."
+    },
+    {
+      "location": "https://www.ebi.ac.uk/biostudies/api/v1/studies/S-E-PMC11554492",
+      "reason": "not-found",
+      "http_status": 404,
+      "tried_at": "2026-12-26T15:24:00Z",
+      "attempts": 1,
+      "columns": [
+        "characteristics[organism part]",
+        "characteristics[developmental stage]"
+      ],
+      "fallback": "PMC OA S3 bucket (table1, table2)",
+      "note": "BioStudies API returned HTTP 404 JSON for S-E-PMC11554492; the supplementary files were downloaded from the PMC OA S3 bucket instead."
+    }
+  ]
+}

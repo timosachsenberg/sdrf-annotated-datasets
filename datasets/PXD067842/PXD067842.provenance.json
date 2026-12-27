@@ -487,6 +487,74 @@
         "evidence_sha256": "980197dd36592743ea536d904e711bcdbe59ce8f9b1dae5531d9f4b4b5587888"
       },
       "note": "Manifest wording no longer rests the replicate numbering on runs 8 and 12; artifact path corrected. SDRF unchanged. model unknown: not allowed in committed files here"
+    },
+    {
+      "index": 7,
+      "entry_version": 2,
+      "step": "annotate",
+      "recorded_at": "2026-12-27T09:38:15Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "version": "0.3.0+g5311f54",
+        "model": "unknown",
+        "role": "producer"
+      },
+      "sha256_before": "65504efdb3ad96cf2cd8a3fd538d77ca63e7cae60336cae7c9b947c981b292c7",
+      "sha256_after": "65504efdb3ad96cf2cd8a3fd538d77ca63e7cae60336cae7c9b947c981b292c7",
+      "evidence_sha256": "980197dd36592743ea536d904e711bcdbe59ce8f9b1dae5531d9f4b4b5587888",
+      "addresses": [
+        {
+          "entry": 5,
+          "finding": 0,
+          "resolution": "fixed"
+        }
+      ],
+      "qc": {
+        "metric_version": "qc/1",
+        "artifact_sha256": "65504efdb3ad96cf2cd8a3fd538d77ca63e7cae60336cae7c9b947c981b292c7",
+        "templates": [
+          {
+            "name": "ms-proteomics",
+            "version": "2.0.0"
+          },
+          {
+            "name": "human",
+            "version": "1.1.0"
+          },
+          {
+            "name": "cell-lines",
+            "version": "1.1.0"
+          },
+          {
+            "name": "dia-acquisition",
+            "version": "1.1.0"
+          }
+        ],
+        "values": {
+          "completeness": 0.8627,
+          "completeness.acquisition": 1.0,
+          "completeness.phenotype": 0.6667,
+          "reanalysis.identification": 0.0,
+          "reanalysis.quantification": 0.9167,
+          "validation": true,
+          "ontology.valid": 0.8182,
+          "design.checks": true,
+          "evidence.coverage": 1.0,
+          "evidence.primary": 0.9459,
+          "reserved.not_available": 0.0736
+        },
+        "context": {
+          "ontology_mode": "structural",
+          "validators": {
+            "check": "pass",
+            "parse_sdrf": "pass"
+          }
+        },
+        "report_sha256": "50d3f6d74662bdc962206cb40796ccb94cb1d4863778079d42fdff12856271c8",
+        "evidence_sha256": "980197dd36592743ea536d904e711bcdbe59ce8f9b1dae5531d9f4b4b5587888"
+      },
+      "note": "Records the manifest wording fix for entry 5 finding 0, made in entry 6. SDRF unchanged. model unknown: not allowed in committed files here"
     }
   ]
 }

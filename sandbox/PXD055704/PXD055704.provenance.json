@@ -1743,6 +1743,49 @@
         "report_sha256": "2d2eee8d05b49d72567071d999015d096a9b3e595da8b68cb358ee5cc23f3827",
         "findings": []
       }
+    },
+    {
+      "index": 8,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2026-12-29T10:32:57Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "model": "claude-sonnet-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "40d02e43a952ce6116c689af39d92070408a51c07b866c0a83fc6ab29e02d1a9",
+      "sha256_after": "40d02e43a952ce6116c689af39d92070408a51c07b866c0a83fc6ab29e02d1a9",
+      "evidence_sha256": "24fa0cc85ab8f639ea9262301fb846d46b814f6d88331943aad8730ef1d628c3",
+      "review": {
+        "verdict": "FAIL",
+        "independent": true,
+        "findings": [
+          {
+            "resolution": "open",
+            "severity": "important",
+            "category": "design_replicates",
+            "error_class": "design-structure",
+            "location": "source name and comment[technical replicate], Plasma_* rows: open blocker replicates-unknown"
+          },
+          {
+            "resolution": "open",
+            "severity": "important",
+            "category": "sample_assignment",
+            "error_class": "sample-mapping",
+            "location": "source name, StMikes_NHP rows and their relation to the Plasma_* rows: open blocker no-sample-map"
+          },
+          {
+            "resolution": "open",
+            "severity": "minor",
+            "category": "acquisition",
+            "error_class": "omission",
+            "location": "comment[acquisition date] rows 1-91: not available although RAW headers hold creation times"
+          }
+        ]
+      },
+      "note": "Sandbox draft, FAIL because the blockers are open. Covered: the repaired evidence manifest changes and BLOCKED.md; sample grouping by source name; paper text and PRIDE record on samples and replicates; creation times and sample descriptions in the RAW headers. Not re-verified: ontology terms, search settings, modifications, reagents, other columns, the supplement, parse_sdrf."
     }
   ]
 }

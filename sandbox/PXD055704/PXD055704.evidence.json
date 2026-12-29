@@ -4320,7 +4320,7 @@
   "limitations": [
     "No per-sample donor age, sex, ancestry or clinical metadata is supplied in PRIDE, the paper or its supplement; characteristics[age] and characteristics[sex] are 'not available' and characteristics[individual]/ancestry were not invented.",
     "Acquisition used mixed LIT hardware/batches: 32 RAW headers name LTQ XL and 59 name Thermo Finnigan LTQ; paper Methods names LTQ XL and PRIDE lists generic LTQ. Per-run instrument values follow RAW headers (conflicts recorded). LC column changes (Column1 81 runs, Column3 2, Column4 2, Column11 4, Column3A 2) are recorded per run in comment[lc batch]; the BW/Beyonce/Charmed tune-file mix remains documented here.",
-    "Observed chromatography duration (max-min finite spectrum RT across all MS levels) could not be computed because prideQC/raw parsing was unavailable; the programmed 120 min method and paper 90 min gradient were not used, so comment[chromatography duration] is 'not available'. Acquisition dates were not derivable from the deposit; raw-header Last modified times are tune/method file timestamps (2021-03-17, 2021-07-19, 2022-02-28, 2022-03-04, 2022-03-28), not acquisition dates, so comment[acquisition date] is 'not available'.",
+    "Observed chromatography duration (max-min finite spectrum RT across all MS levels) could not be computed because prideQC/raw parsing was unavailable; the programmed 120 min method and paper 90 min gradient were not used, so comment[chromatography duration] is 'not available'. comment[acquisition date] is 'not available' in this draft but can be filled: each RAW header holds a creation time (for example Plasma_0mMNaCl_Rep1 2022-02-14, Rep2 2022-03-18). The 'Last modified' times in the headers are tune/method file timestamps, not acquisition dates.",
     "The general Methods describes DTT reduction and PRIDE identifiedPTMStrings lists iodoacetamide derivatized residue; per-run RAW-header sample descriptions explicitly say WithoutReducAlkylation for the four SingleFraction_300mM runs and carry the preparation token 'None' for the 15 SingleFraction_600mM runs. All 19 single-fraction runs are recorded 'not applicable' for reduction/alkylation with unresolved conflicts and uncertainty (None interpreted as no reduction/alkylation), while the 72 general-protocol runs retain DTT/IAA. All 91 deposited X!Tandem searches still declare fixed Carbamidomethyl (UNIMOD:4), a search setting.",
     "All 91 deposited .bioML SpectrumIdentificationProtocol entries export ParentTolerance 20 ppm (MS:1001412/MS:1001413), and no authentic standalone X!Tandem parameter file is deposited (only 91 RAW and 91 bioML files). The SDRF records the deposited 20 ppm value per the search-settings source order. Paper Methods and the supplementary PDF specify +/-3 Da / -3 to +5 Da, and the 85,197 deposited PSIs in the same bioML files span -3.000 to +5.018 Da (only 1.65% within 20 ppm, 95.98% >50 ppm); this remains an unexplained discrepancy recorded under uncertainties and was not used to override the deposited parameter export. Fragment tolerance 0.5 Da comes from paper Methods because the mzIdentML has no fragment tolerance element.",
     "comment[fractionation method] is 'not applicable' for all 91 runs: QA/SAX was intact-protein capture/elution before trypsin digestion, not peptide-level fractionation before MS (peptides were only C18 ZipTip desalted); the protein-level QA elution step is captured in comment[elution conditions] and characteristics[salt concentration].",
@@ -4329,5 +4329,30 @@
     "The supplementary PDF (ao4c06211_si_001.pdf) contains only APOA1 peptide tables/figures and no sample metadata; the PRIDE record is a PARTIAL submission.",
     "The paper Data Availability statement links PXD055704 (LIT) with PXD055594 (OIT); only PXD055704 raw files are annotated here. The linked PXD055594 community SDRF was consulted for context only and not used as evidence.",
     "prideqc raw-file verification was skipped because the tool is not installed (sdrf-tools doctor: MISSING); no whole raw file was downloaded, only bounded header reads and deposited bioML search outputs were read."
+  ],
+  "blockers": [
+    {
+      "reason": "replicates-unknown",
+      "detail": "No public source says whether the 66 Plasma_*mMNaCl runs (22 salt steps, Rep1-3) come from one stepwise extraction of one plasma pool, or what Rep1-3 repeat (injections, preparations or plasma samples). RAW creation times place Rep1, Rep2 and Rep3 of the salt series in separate periods between February and April 2022, so they are not back-to-back injections.",
+      "unblock": "A run-to-sample table naming the plasma source, extraction and replicate of each run.",
+      "unblock_by": "submitter",
+      "source_ids": [
+        "pride",
+        "paper",
+        "supp",
+        "raw_headers"
+      ]
+    },
+    {
+      "reason": "no-sample-map",
+      "detail": "It is also not stated whether StMikes_NHP_Sample1-4 and StMikes_NHP1-5 are the same specimens, or how they relate to the other plasma runs. The paper says the ion-trap plasma came from the Luxembourg Institute of Health biobank, while the single-fraction raw headers name StMikes_NHP samples.",
+      "unblock": "The same run-to-sample table.",
+      "unblock_by": "submitter",
+      "source_ids": [
+        "pride_files",
+        "raw_headers",
+        "paper"
+      ]
+    }
   ]
 }

@@ -609,7 +609,7 @@
         "pride_files",
         "proteinpilot"
       ],
-      "evidence": "Five pooled DDA runs per group were labelled by suffix a-e; suffix a is assigned fraction 1 in order (uncertainty recorded because the deposit does not explicitly define fractions). The deposited ProteinPilot workbook supports fractions: for peptides at confidence >=95 in the Peptide Summary (file index from the Spectrum id), runs with different letters of one pool share few peptides (Jaccard 0.02-0.21, adjacent letters about 0.2) while runs with the same letter from different pools share many more (up to 0.60), which repeat injections would not give. Letter order a-e as fraction 1-5 remains a naming-based assignment.",
+      "evidence": "Five pooled DDA runs per group were labelled by suffix a-e; suffix a is assigned fraction 1 in order (uncertainty recorded because the deposit does not explicitly define fractions). The deposited ProteinPilot workbook supports fractions: for peptides at confidence >=95 in the Peptide Summary (file index from the Spectrum id), runs with different letters of one pool share few peptides (Jaccard 0.02-0.30, adjacent letters 0.05-0.30) while runs with the same letter from different pools share many more (up to 0.60), which repeat injections would not give. Letter order a-e as fraction 1-5 remains a naming-based assignment.",
       "id": "dda-fraction-id-1",
       "scope": {
         "column": "comment[fraction identifier]",
@@ -635,7 +635,7 @@
         "pride_files",
         "proteinpilot"
       ],
-      "evidence": "Five pooled DDA runs per group were labelled by suffix a-e; suffix b is assigned fraction 2 in order (uncertainty recorded because the deposit does not explicitly define fractions). The deposited ProteinPilot workbook supports fractions: for peptides at confidence >=95 in the Peptide Summary (file index from the Spectrum id), runs with different letters of one pool share few peptides (Jaccard 0.02-0.21, adjacent letters about 0.2) while runs with the same letter from different pools share many more (up to 0.60), which repeat injections would not give. Letter order a-e as fraction 1-5 remains a naming-based assignment.",
+      "evidence": "Five pooled DDA runs per group were labelled by suffix a-e; suffix b is assigned fraction 2 in order (uncertainty recorded because the deposit does not explicitly define fractions). The deposited ProteinPilot workbook supports fractions: for peptides at confidence >=95 in the Peptide Summary (file index from the Spectrum id), runs with different letters of one pool share few peptides (Jaccard 0.02-0.30, adjacent letters 0.05-0.30) while runs with the same letter from different pools share many more (up to 0.60), which repeat injections would not give. Letter order a-e as fraction 1-5 remains a naming-based assignment.",
       "id": "dda-fraction-id-2",
       "scope": {
         "column": "comment[fraction identifier]",
@@ -661,7 +661,7 @@
         "pride_files",
         "proteinpilot"
       ],
-      "evidence": "Five pooled DDA runs per group were labelled by suffix a-e; suffix c is assigned fraction 3 in order (uncertainty recorded because the deposit does not explicitly define fractions). The deposited ProteinPilot workbook supports fractions: for peptides at confidence >=95 in the Peptide Summary (file index from the Spectrum id), runs with different letters of one pool share few peptides (Jaccard 0.02-0.21, adjacent letters about 0.2) while runs with the same letter from different pools share many more (up to 0.60), which repeat injections would not give. Letter order a-e as fraction 1-5 remains a naming-based assignment.",
+      "evidence": "Five pooled DDA runs per group were labelled by suffix a-e; suffix c is assigned fraction 3 in order (uncertainty recorded because the deposit does not explicitly define fractions). The deposited ProteinPilot workbook supports fractions: for peptides at confidence >=95 in the Peptide Summary (file index from the Spectrum id), runs with different letters of one pool share few peptides (Jaccard 0.02-0.30, adjacent letters 0.05-0.30) while runs with the same letter from different pools share many more (up to 0.60), which repeat injections would not give. Letter order a-e as fraction 1-5 remains a naming-based assignment.",
       "id": "dda-fraction-id-3",
       "scope": {
         "column": "comment[fraction identifier]",
@@ -687,7 +687,7 @@
         "pride_files",
         "proteinpilot"
       ],
-      "evidence": "Five pooled DDA runs per group were labelled by suffix a-e; suffix d is assigned fraction 4 in order (uncertainty recorded because the deposit does not explicitly define fractions). The deposited ProteinPilot workbook supports fractions: for peptides at confidence >=95 in the Peptide Summary (file index from the Spectrum id), runs with different letters of one pool share few peptides (Jaccard 0.02-0.21, adjacent letters about 0.2) while runs with the same letter from different pools share many more (up to 0.60), which repeat injections would not give. Letter order a-e as fraction 1-5 remains a naming-based assignment.",
+      "evidence": "Five pooled DDA runs per group were labelled by suffix a-e; suffix d is assigned fraction 4 in order (uncertainty recorded because the deposit does not explicitly define fractions). The deposited ProteinPilot workbook supports fractions: for peptides at confidence >=95 in the Peptide Summary (file index from the Spectrum id), runs with different letters of one pool share few peptides (Jaccard 0.02-0.30, adjacent letters 0.05-0.30) while runs with the same letter from different pools share many more (up to 0.60), which repeat injections would not give. Letter order a-e as fraction 1-5 remains a naming-based assignment.",
       "id": "dda-fraction-id-4",
       "scope": {
         "column": "comment[fraction identifier]",
@@ -713,7 +713,7 @@
         "pride_files",
         "proteinpilot"
       ],
-      "evidence": "Five pooled DDA runs per group were labelled by suffix a-e; suffix e is assigned fraction 5 in order (uncertainty recorded because the deposit does not explicitly define fractions). The deposited ProteinPilot workbook supports fractions: for peptides at confidence >=95 in the Peptide Summary (file index from the Spectrum id), runs with different letters of one pool share few peptides (Jaccard 0.02-0.21, adjacent letters about 0.2) while runs with the same letter from different pools share many more (up to 0.60), which repeat injections would not give. Letter order a-e as fraction 1-5 remains a naming-based assignment.",
+      "evidence": "Five pooled DDA runs per group were labelled by suffix a-e; suffix e is assigned fraction 5 in order (uncertainty recorded because the deposit does not explicitly define fractions). The deposited ProteinPilot workbook supports fractions: for peptides at confidence >=95 in the Peptide Summary (file index from the Spectrum id), runs with different letters of one pool share few peptides (Jaccard 0.02-0.30, adjacent letters 0.05-0.30) while runs with the same letter from different pools share many more (up to 0.60), which repeat injections would not give. Letter order a-e as fraction 1-5 remains a naming-based assignment.",
       "id": "dda-fraction-id-5",
       "scope": {
         "column": "comment[fraction identifier]",
@@ -804,7 +804,7 @@
       "source_ids": [
         "proteinpilot"
       ],
-      "evidence": "ProteinPilot search metadata MSTOLERANCE_type=dalton, MSTOLERANCE_value=0.05 for the deposited library search (consistent across all 292 sub-searches); DIA rows reuse the library identification search setting because no separate DIA search parameter file is deposited.",
+      "evidence": "ProteinPilot search metadata MSTOLERANCE_type=dalton, MSTOLERANCE_value=0.05 for the deposited library search (consistent across all 292 sub-searches).",
       "id": "dda-precursor-tol",
       "locators": {
         "proteinpilot": "Metadata RESULTS_SEARCH_*_PARAMETERS_MSTOLERANCE_*; Advanced Metadata MS1 initial mass error tolerance 0.05 dalton"

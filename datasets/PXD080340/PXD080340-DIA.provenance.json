@@ -181,6 +181,63 @@
         ]
       },
       "note": "P1 review finding: DIA tolerances set to not available."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2026-12-29T10:37:25Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "model": "claude-sonnet-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "18112c6a8152daf4541628d673076222652eb29a17306336405f42f5294ab4af",
+      "sha256_after": "18112c6a8152daf4541628d673076222652eb29a17306336405f42f5294ab4af",
+      "evidence_sha256": "0d67b42e9961cee8d89a223d64ac5150cd424b5b623994eebc7717f0a061e2ac",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "91ecf1ab034de3ea2b811cbab031c470050fd2bcf83059dfa334b4681c09dcba",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "replicate_counts",
+            "location": "PXD080340-DIA.evidence.json dia-biological-replicate / dia-data-files",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "acquisition",
+            "location": "comment[proteomics data acquisition method] rows 1-38",
+            "error_class": "term-granularity",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "pathogen_detection",
+            "location": "rows 1-38 (no column)",
+            "error_class": "omission",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "technical_replicate",
+            "location": "comment[technical replicate] column (absent, all rows)",
+            "error_class": "omission",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "strain_or_breed",
+            "location": "characteristics[strain or breed] column (absent, all rows)",
+            "error_class": "spec-format",
+            "resolution": "open"
+          }
+        ]
+      }
     }
   ]
 }

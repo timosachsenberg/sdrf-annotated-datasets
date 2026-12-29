@@ -1,5 +1,5 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "dataset": "PXD080340",
   "artifact": "PXD080340-DDA.sdrf.tsv",
   "entries": [
@@ -76,6 +76,56 @@
         "independent": true,
         "report_sha256": "1cd4f18e88d4ec40335582b78d10c141ebfd8f6f4c5e4df6e7bff5aa26511c44",
         "findings": []
+      }
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2026-12-29T10:37:25Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "model": "claude-sonnet-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "2645708bf59de09f871902fbfc39c1ee75bd5428ed714d04b040b8b62046bc6e",
+      "sha256_after": "2645708bf59de09f871902fbfc39c1ee75bd5428ed714d04b040b8b62046bc6e",
+      "evidence_sha256": "bdeb77bdc0467b8350c2c1ead6ab817a9f4247096105395a6cf67735dd736935",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "3680a396a7bcb23923b63bf4f143cab70076caa590e950d3c7fcf591180a7edc",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "evidence_text",
+            "location": "PXD080340-DDA.evidence.json claims dda-fraction-id-1..5",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "evidence_text",
+            "location": "PXD080340-DDA.evidence.json claim dda-precursor-tol",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "technical_replicate",
+            "location": "comment[technical replicate] column (absent, all rows)",
+            "error_class": "omission",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "strain_or_breed",
+            "location": "characteristics[strain or breed] column (absent, all rows)",
+            "error_class": "spec-format",
+            "resolution": "open"
+          }
+        ]
       }
     }
   ]

@@ -96,6 +96,91 @@
           }
         ]
       }
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2026-12-29T10:06:51Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-annotate",
+        "model": "claude-sonnet-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "2d02e0bd0e1c0e46fcffc84d2c28cbfe1f93b0bf9820f3bb3beb5545dbcede20",
+      "sha256_after": "18112c6a8152daf4541628d673076222652eb29a17306336405f42f5294ab4af",
+      "evidence_sha256": "0d67b42e9961cee8d89a223d64ac5150cd424b5b623994eebc7717f0a061e2ac",
+      "changes": {
+        "columns": [
+          "comment[precursor mass tolerance]",
+          "comment[fragment mass tolerance]"
+        ],
+        "cells_changed": 76,
+        "runs": [
+          "S240401_SCL_01.wiff",
+          "S240401_SCL_02.wiff",
+          "S240401_SCL_03.wiff",
+          "S240401_SCL_04.wiff",
+          "S240401_SCL_05.wiff",
+          "S240401_SCL_06.wiff",
+          "S240401_SCL_07.wiff",
+          "S240401_SCL_08.wiff",
+          "S240401_SCL_09.wiff",
+          "S240401_SCL_10.wiff",
+          "S240401_SCL_11.wiff",
+          "S240401_SCL_12.wiff",
+          "S240401_SCL_13.wiff",
+          "S240401_SCL_14.wiff",
+          "S240401_SCL_15.wiff",
+          "S240401_SCL_16.wiff",
+          "S240401_SG_17.wiff",
+          "S240401_SG_18.wiff",
+          "S240401_SG_19.wiff",
+          "S240401_SG_20.wiff",
+          "S240401_SG_21.wiff",
+          "S240401_SG_22.wiff",
+          "S240401_SG_23.wiff",
+          "S240401_SG_24.wiff",
+          "S240401_SG_25.wiff",
+          "S240401_SG_26.wiff",
+          "S240401_SG_E1.wiff",
+          "S240401_SG_E2.wiff",
+          "S240401_SO_27.wiff",
+          "S240401_SO_28.wiff",
+          "S240401_SO_29.wiff",
+          "S240401_SO_30.wiff",
+          "S240401_SO_31.wiff",
+          "S240401_SO_32.wiff",
+          "S240401_SO_33.wiff",
+          "S240401_SO_34.wiff",
+          "S240401_SO_35.wiff",
+          "S240401_SO_36.wiff"
+        ],
+        "values": [
+          {
+            "column": "comment[precursor mass tolerance]",
+            "from": "0.05 Da",
+            "to": "not available",
+            "cells": 38,
+            "reason": {
+              "claim": "dia-precursor-tol",
+              "note": "0.05 Da was the DDA library search tolerance, not a DIA setting"
+            }
+          },
+          {
+            "column": "comment[fragment mass tolerance]",
+            "from": "0.1 Da",
+            "to": "not available",
+            "cells": 38,
+            "reason": {
+              "claim": "dia-fragment-tol",
+              "note": "0.1 Da was the DDA library search tolerance, not a DIA setting"
+            }
+          }
+        ]
+      },
+      "note": "P1 review finding: DIA tolerances set to not available."
     }
   ]
 }

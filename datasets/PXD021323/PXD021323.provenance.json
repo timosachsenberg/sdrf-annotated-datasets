@@ -733,6 +733,108 @@
           }
         ]
       }
+    },
+    {
+      "index": 6,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2026-12-30T15:15:23Z",
+      "actor": {
+        "kind": "agent",
+        "name": "sdrf-adversarial-review",
+        "version": "0.3.0+g89b4662",
+        "model": "claude-sonnet-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "4c13e57b1295eff78be1a5fd2145533d44b9bbe596ee3c937bff61d46e914641",
+      "sha256_after": "4c13e57b1295eff78be1a5fd2145533d44b9bbe596ee3c937bff61d46e914641",
+      "evidence_sha256": "1528af7a89701897e5ccd61f3d18931e340e73fd6bbafb8a3b6656fd00bb5dc5",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "report_sha256": "363da230bca865e51212bb2e610e3fee9ebbb8950de93ec57825b0e5f2fa74df",
+        "findings": [
+          {
+            "severity": "minor",
+            "category": "organism_part",
+            "location": "characteristics[organism part] rows 1-250; manifest claim organism-part",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "fractionation",
+            "location": "comment[fractionation method] rows 1-250",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "age",
+            "location": "characteristics[age] (column absent), rows 1-250",
+            "error_class": "omission",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "treatment",
+            "location": "characteristics[treatment] (column absent), rows 1-250",
+            "error_class": "omission",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "search_modifications",
+            "location": "comment[modification parameters]; manifest claims modification-cam and modification-oxidation",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "source_attribution",
+            "location": "manifest claims acquisition-method, instrument, fraction-identifier, technical-replicate, precursor-tolerance, collision-energy",
+            "error_class": "record",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "technical_replicates",
+            "location": "comment[technical replicate] rows of FT1-FT3 and FT1b-FT3b",
+            "error_class": "design-structure",
+            "resolution": "open"
+          },
+          {
+            "severity": "minor",
+            "category": "manifest_text",
+            "location": "manifest sources[raw], instrument locators, artifact field",
+            "error_class": "record",
+            "resolution": "open"
+          }
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "entry_version": 2,
+      "step": "annotate",
+      "recorded_at": "2026-12-30T15:15:39Z",
+      "actor": {
+        "kind": "agent",
+        "name": "p1-fix",
+        "model": "claude-sonnet-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "4c13e57b1295eff78be1a5fd2145533d44b9bbe596ee3c937bff61d46e914641",
+      "sha256_after": "4c13e57b1295eff78be1a5fd2145533d44b9bbe596ee3c937bff61d46e914641",
+      "evidence_sha256": "1528af7a89701897e5ccd61f3d18931e340e73fd6bbafb8a3b6656fd00bb5dc5",
+      "addresses": [
+        {
+          "entry": 5,
+          "finding": 0,
+          "resolution": "rejected"
+        }
+      ],
+      "note": "Finding 5:0 was a network limit of the review session, not an SDRF error. Paper and supplement were opened afterwards and the claims verified (review in entries[6]). No SDRF cell changed."
     }
   ]
 }

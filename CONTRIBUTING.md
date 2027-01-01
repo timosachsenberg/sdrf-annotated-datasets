@@ -31,9 +31,11 @@ and use descriptive suffixes (see existing examples).
 
 ## Sandbox (`sandbox/`)
 
-If an accession is **not yet valid** (for example it fails `parse_sdrf
-validate-sdrf`, or the file is an empty placeholder), keep it under **`sandbox/`**
-instead of `datasets/` until it is fixed. See [`sandbox/README.md`](sandbox/README.md).
+Keep an accession under **`sandbox/`** instead of `datasets/` while it is **not yet valid**
+(it fails `parse_sdrf validate-sdrf`, or is an empty placeholder), **needs clarification**
+(for example no source maps runs or channels to samples, or sources disagree), or has a
+**problem that blocks it** (missing files, a duplicate, not MS proteomics). A file can pass
+validation and still belong there. See [`sandbox/README.md`](sandbox/README.md).
 CI validates SDRF files only under **`datasets/`**. A new `sandbox/` folder needs an evidence
 manifest with `blockers` that say why it is there.
 

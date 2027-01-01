@@ -1,19 +1,35 @@
-# Sandbox (work in progress)
+# Sandbox (in progress, needs clarification, or blocked)
 
-This folder holds **ProteomeXchange (or related) accessions that are not yet ready**
-for the canonical `datasets/` tree: empty placeholders, drafts, or files that
-**do not pass** `parse_sdrf validate-sdrf` with the current
-[`sdrf-pipelines`](https://github.com/bigbio/sdrf-pipelines) `main` branch.
+This folder holds **ProteomeXchange (or related) accessions that should not be used as
+finished annotations yet**. That is more than work in progress:
 
-See the [root README](../README.md#sandbox-under-preparation) for the full
-explanation of what `sandbox/` is for and why it exists.
+| Situation | Examples | `reason` codes |
+|---|---|---|
+| **Work in progress** | a draft or empty placeholder, a file that fails `parse_sdrf validate-sdrf`, a draft waiting for review | `validation-error`, `review-pending`, `failed-review` |
+| **Needs clarification** | no source says which sample a run or label channel belongs to, a required value has no source, sources contradict each other, a source could not be read | `no-sample-map`, `no-channel-map`, `replicates-unknown`, `metadata-missing`, `contradicting-evidence`, `source-inaccessible` |
+| **Problem with the deposit or the format** | data files are missing, the study is annotated under another accession, the deposit is not MS proteomics, SDRF cannot express the design | `files-missing`, `duplicate`, `not-ms-proteomics`, `spec-limitation` |
+
+Passing `parse_sdrf validate-sdrf` is necessary for `datasets/`, but not sufficient: the
+validator checks the format, not whether the values are true. A file that validates but
+rests on guesses belongs here until the open question is settled.
 
 ## Rules
 
-- **`datasets/`** — Only SDRF files that pass CI validation belong here.
-- **`sandbox/`** — Anything under active curation, repair, or migration. Fix the
-  SDRF here, validate locally, then **promote** the accession folder into
-  `datasets/` in a dedicated pull request.
+- **`datasets/`** — Only SDRF files that pass CI validation and have no open blocker.
+- **`sandbox/`** — Everything in the table above. Fix the SDRF or settle the question
+  here, validate locally, then **promote** the accession folder into `datasets/` in a
+  dedicated pull request.
+- **From `datasets/` back to `sandbox/`** — When a published annotation turns out to have
+  such a problem, move the folder here and add `blockers`. Correct single wrong values in
+  place instead; do not move a dataset for them.
+- **A value that is only unknown is no blocker.** Write `not available` and keep the file
+  in `datasets/`, unless the value is needed to tell the samples or runs apart.
+- **Only part of the runs is affected?** If the rest is complete on its own, split the
+  SDRF along a real boundary (material, organism, sub-experiment). The supported part
+  stays in `datasets/`, the rest goes here. Do not separate controls or blanks from the
+  runs they belong to.
+- **Some folders stay for good.** An entry such as `not-ms-proteomics` or `duplicate`
+  (`unblock_by: nobody`) records the decision, so that nobody annotates the deposit again.
 
 ## Layout
 

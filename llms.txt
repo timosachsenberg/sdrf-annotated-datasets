@@ -32,7 +32,7 @@
 - LICENSE — Apache License 2.0
 - datasets/{ACCESSION}/*.sdrf.tsv — **Canonical** dataset annotations (must pass CI validation)
 - datasets/{ACCESSION}/<stem>.evidence.json, <stem>.provenance.json — Evidence manifest and provenance record; **required** with every added or changed SDRF
-- sandbox/{ACCESSION}/*.sdrf.tsv — **Work in progress** or invalid until fixed; not validated in CI (see sandbox/README.md)
+- sandbox/{ACCESSION}/*.sdrf.tsv — **Work in progress**, invalid, needing clarification, or blocked (`blockers` in the evidence manifest says why); not validated in CI (see sandbox/README.md)
 - .github/workflows/validate-sdrf.yml — CI: `parse_sdrf validate-sdrf` on **changed `datasets/`** files only
 - .github/workflows/sdrf-provenance.yml — CI: `sdrf-tools provenance check --require-review` on the evidence manifest and provenance record of each added or changed SDRF (skipped with the `provenance-exempt` label)
 
@@ -41,7 +41,7 @@
 1. Prefer following **[sdrf-skills](https://github.com/bigbio/sdrf-skills)** for
    agentic annotation and validation workflows before editing this repo.
 2. Read CONTRIBUTING.md and README.md (agentic section).
-3. Put work-in-progress or failing SDRFs under `sandbox/` (see `sandbox/README.md`); only validated accessions belong in `datasets/`.
+3. Put work-in-progress, failing, unclear or blocked datasets under `sandbox/` (see `sandbox/README.md`); only validated accessions without an open blocker belong in `datasets/`.
 4. Only add or change files under `datasets/` unless explicitly asked to update docs or CI.
 5. Validate with `parse_sdrf validate-sdrf --sdrf_file <path> --use_ols_cache_only`.
 6. Ship `<stem>.evidence.json` and `<stem>.provenance.json` with the SDRF and check them with `sdrf-tools provenance check <path> --record <stem>.provenance.json --evidence <stem>.evidence.json --require-review`, passing the published files as the base (`--base-sdrf`, `--base-record`) when you update an SDRF (see CONTRIBUTING.md, "Evidence and provenance files").

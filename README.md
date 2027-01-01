@@ -114,9 +114,19 @@ See [CONTRIBUTING.md](CONTRIBUTING.md#evidence-and-provenance-files). A person's
 
 ## Sandbox
 
-Work-in-progress annotations live under [`sandbox/`](sandbox/README.md).
-Move a folder to `datasets/` and open a PR once it passes `parse_sdrf validate-sdrf`.
-CI only validates `datasets/`; `sandbox/` is exempt so drafts don't block merges.
+[`sandbox/`](sandbox/README.md) holds every accession that should not be used as a finished annotation yet:
+
+- **Work in progress** — drafts, empty placeholders, and files that fail `parse_sdrf validate-sdrf`.
+- **Needs clarification** — something essential has no source or the sources disagree, for example which
+  sample a run or a TMT channel belongs to. Such a file can pass validation and still belong here.
+- **Problem with the deposit** — files are missing, the study is already annotated under another
+  accession, or the deposit is not mass spectrometry proteomics (metabolomics, lipidomics, glycomics, RNA).
+
+Each folder says why it is there, what would resolve it and who can do that, in `blockers` in its evidence
+manifest. A dataset already in `datasets/` moves here when such a problem turns up later. It moves to
+`datasets/` once the problem is resolved and it passes `parse_sdrf validate-sdrf`; some deposits, such as
+non-proteomics ones, stay here for good so that nobody annotates them again.
+CI only validates SDRF files in `datasets/`; in `sandbox/` it only checks that a new folder states its `blockers`.
 
 ## Contributing
 

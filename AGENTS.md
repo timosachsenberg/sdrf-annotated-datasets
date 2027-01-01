@@ -12,11 +12,12 @@ workflows). Follow its setup docs, then apply changes in this repository under
 ## Scope
 
 - **In scope:** `datasets/**/*.sdrf.tsv` with their `<stem>.evidence.json` and
-  `<stem>.provenance.json`, `sandbox/**/*.sdrf.tsv` (WIP only), and doc/CI updates
+  `<stem>.provenance.json`, `sandbox/**` (WIP, unclear or blocked datasets), and doc/CI updates
   **only when asked**.
 - **Canonical vs sandbox:** validated accessions belong in `datasets/`. If
-  `parse_sdrf validate-sdrf` fails or the file is incomplete, use `sandbox/` (see
-  `sandbox/README.md`) until it passes locally. A new `sandbox/` folder needs an
+  `parse_sdrf validate-sdrf` fails, the file is incomplete, an essential question is
+  open (such as the run or channel mapping), or the deposit has a blocking problem, use
+  `sandbox/` (see `sandbox/README.md`) until that is resolved. A new `sandbox/` folder needs an
   evidence manifest with `blockers` that say why it is there; CI checks this.
 - **Out of scope:** Changing the SDRF specification or templates here; that belongs
   in [`bigbio/proteomics-sample-metadata`](https://github.com/bigbio/proteomics-sample-metadata).

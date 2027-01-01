@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "artifact": "MSV000098292.sdrf.tsv",
+  "dataset": "MSV000098292",
+  "sources": [
+    {
+      "id": "sdrf-templates-ms-proteomics-2.0.0",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/sdrf-templates/tree/main/ms-proteomics/2.0.0"
+    },
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://massive.ucsd.edu/ProteoSAFe/proxi/v0.1/datasets/MSV000098292"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=f15934bd9dec4969892c70703bcf88ec"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://massive.ucsd.edu/ProteoSAFe/dataset_files.jsp?task=f15934bd9dec4969892c70703bcf88ec"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://massive.ucsd.edu/ProteoSAFe/MassiveServlet?task=f15934bd9dec4969892c70703bcf88ec&function=massiveinformation"
+    }
+  ],
+  "claims": [
+    {
+      "id": "template-2.0.0",
+      "location": "comment[sdrf version], comment[sdrf template]",
+      "value": "v2.0.0",
+      "source_ids": [
+        "sdrf-templates-ms-proteomics-2.0.0"
+      ],
+      "evidence": "The current add-on templates extend sample-metadata and ms-proteomics 2.0.0; the SDRF declares spec version v2.0.0 and ms-proteomics v2.0.0. Other templates keep their declared versions."
+    }
+  ],
+  "artifact_sha256": "1cb6f508cc42c317420629e53d0ab8d36353abcd878b45f379fe446c6ac14985",
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: soil metabolites (HILIC and C18 LC-MS/MS metabolomics). MassIVE tags this dataset as DatasetType:Metabolomics, and its complete list of 184 files is the 183 raw files in the SDRF plus params.xml. All 183 are JGI HILICZ or C18 runs of water or methanol soil extracts and their controls; the metaproteomics mentioned in the study abstract is not in this deposit. Source text (MassIVE dataset record MSV000098292, submitter keywords): \"DatasetType:Metabolomics\" Blanks, controls and standards: InjBL-MeOH (methanol injection blanks), ISTD (internal standard), QC and QC-C18QU runs and ExCtrl (extraction controls) belong to the same two metabolomics batches (HILICZ 20221010, C18 20230124), sharing their columns and m/z ranges (70-1050 or 80-1200). None belongs to a proteomics batch. This role assignment rests on the run names.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
+      ]
+    }
+  ]
+}

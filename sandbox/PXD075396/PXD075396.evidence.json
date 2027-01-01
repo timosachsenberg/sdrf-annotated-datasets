@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD075396",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD075396"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD075396/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/03/PXD075396/RNase_Digests_score.csv"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/03/PXD075396/Ecoli_rRNA.fasta"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: RNase T1 and RNase A oligonucleotides of E. coli total RNA. All six runs are RNase T1 or RNase A digests of E. coli total RNA, used to compare RNA search engines. The PRIDE tag 'Bottom-up proteomics' has no support in the protocol, the rRNA FASTA or the oligonucleotide result table. Source text (PRIDE PXD075396, projectDescription): \"In this study, we prepared two sets of samples, which involve three RNase T1 digested and three RNase A digested E. coli total RNA. Then, digests were analyzed by LC-MS/MS.\" Blanks, controls and standards: none; three RNase T1 and three RNase A (_A) replicates account for all six runs",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
+      ]
+    }
+  ]
+}

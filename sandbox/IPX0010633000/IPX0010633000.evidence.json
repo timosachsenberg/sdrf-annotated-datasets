@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "artifact": "IPX0010633000.sdrf.tsv",
+  "dataset": "IPX0010633000",
+  "sources": [
+    {
+      "id": "sdrf-templates-ms-proteomics-2.0.0",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/sdrf-templates/tree/main/ms-proteomics/2.0.0"
+    },
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.iprox.cn/page/project.html?id=IPX0010633000"
+    },
+    {
+      "id": "scope-2",
+      "kind": "publication",
+      "location": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12004196.1/PMC12004196.1.xml"
+    }
+  ],
+  "claims": [
+    {
+      "id": "template-2.0.0",
+      "location": "comment[sdrf version], comment[sdrf template]",
+      "value": "v2.0.0",
+      "source_ids": [
+        "sdrf-templates-ms-proteomics-2.0.0"
+      ],
+      "evidence": "The current add-on templates extend sample-metadata and ms-proteomics 2.0.0; the SDRF declares spec version v2.0.0 and ms-proteomics v2.0.0. Other templates keep their declared versions."
+    }
+  ],
+  "artifact_sha256": "1f1056334a6575306fffd12d3cfd4435095cdbcb69d404c7615417c6b8e7ce4d",
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: released O-glycans, 3-nitrophenylhydrazine derivatized. The iProX record and the linked paper (PMC12004196) describe O-glycans released oxidatively with NaClO, purified on PGC and labelled with 3-NPH before LC-MS; no peptides or intact glycopeptides are measured. All nine wiff runs are released O-glycans from bovine mucin, horse serum and goldfish intestine. Source text (PMC12004196, section 2.2 Sample Preparation (whitespace from XML tag removal)): \"The released O- glycans were eluted with 1.0 mL of 40% ACN (containing 0.1% TFA, v/v).\" Blanks, controls and standards: No blanks. The three bovine submaxillary mucin runs are glycan standards of this same released-glycan method study.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2"
+      ]
+    }
+  ]
+}

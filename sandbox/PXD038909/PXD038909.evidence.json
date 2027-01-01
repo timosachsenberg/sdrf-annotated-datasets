@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD038909",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD038909"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD038909/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD038909/WT_vs_KO_rawData.zip"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/04/PXD038909/Adult_VsJuvenile_RawData.zip"
+    },
+    {
+      "id": "scope-5",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10946796/fullTextXML"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: lipids (MALDI imaging mass spectrometry). All 14 data files are MALDI imaging runs of mouse knee joint sections for spatial lipidomics, annotated against lipid databases. No proteolytic digestion or peptide imaging is described. Source text (Paper, J Bone Miner Res 2023 (PMC10946796), Data availability statement): \"The raw lipidomics data and supplementary material have been deposited to the ProteomeXchange Consortium via the PRIDE\" Blanks, controls and standards: none as separate runs; the WT runs are the biological controls of the PHOSPHO1-knockout lipid comparison, and the SPLASH LipidoMix standard was added to the matrix",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4",
+        "scope-5"
+      ]
+    }
+  ]
+}

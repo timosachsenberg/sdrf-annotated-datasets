@@ -7,22 +7,47 @@
       "kind": "curation-note",
       "location": "https://github.com/bigbio/sdrf-annotated-datasets/blob/501e15d387a990b12b9673d6a1045b199bf4fb59/sandbox/PXD076093/BLOCKED.md",
       "sha256": "d67952d829069d0dd958b0d0aadefb36dca80af7db0fa39e35fecd11183e16c5"
+    },
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD076093"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD076093/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/09/PXD076093/"
+    },
+    {
+      "id": "scope-4",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13899420/fullTextXML"
     }
   ],
   "claims": [],
   "blockers": [
     {
       "reason": "not-ms-proteomics",
-      "detail": "The deposit holds nucleoside LC-MS/MS of tRNA hydrolysates and no protein or peptide mass spectrometry.",
-      "unblock": "Not applicable under the proteomics templates.",
+      "detail": "Analyte: Ribonucleosides from hydrolysed tRNA (ava2C, k2C), LC-QQQ SRM and LC-QTOF. All 116 runs are nucleoside LC-MS analyses of enzymatically hydrolysed tRNA or synthetic nucleoside standards; the recombinant AvaS protein is only the enzyme under test and is not measured. The result tables report peak areas of the ava2C and k2C transitions, and no peptide or protein data are deposited. Source text (Paper full text PMC13899420 (doi:10.1038/s41589-026-02303-0), whitespace from XML extraction normalised): \"Following incubation, the tRNA was enzymatically hydrolyzed to ribonucleosides and analyzed by LC–QQQ.\" Blanks, controls and standards: background.d, tRNA+PLP.d and tRNA_AvaS.d are in the 'in vitro enzymatic assay' folder (background and minus-enzyme/minus-PLP controls); ava2C, inm5U and Co-injection runs are synthetic nucleoside standards. All serve this tRNA modification study.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
       "unblock_by": "nobody",
       "source_ids": [
-        "blocked-note"
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
       ]
     }
   ],
   "limitations": [
-    "The blockers were classified by an agent from BLOCKED.md and have not been checked by a person."
+    "The blockers were classified by an agent from BLOCKED.md and have not been checked by a person.",
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
   ],
   "blocked_note": [
     "# PXD076093 annotation blocked (out of scope: nucleoside LC-MS/MS)",

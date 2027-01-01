@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD030844",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD030844"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD030844/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/05/PXD030844/"
+    },
+    {
+      "id": "scope-4",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9065004/fullTextXML"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: tRNA oligonucleotides. The single mgf file is an RNase T1 digest of a commercial baker's yeast tRNA mixture, searched with Pytheas against yeast tRNA sequences. No protein or peptide is measured. Source text (PRIDE record PXD030844, projectDescription): \"This dataset contains the analysis of a mixture of S. cerevisiae tRNAs, decorated with a variety of complex RNA modifications.\" Blanks, controls and standards: none; the purchased tRNA mixture is the study sample of the RNA software paper, not a standard for a proteomics study",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
+      ]
+    }
+  ]
+}

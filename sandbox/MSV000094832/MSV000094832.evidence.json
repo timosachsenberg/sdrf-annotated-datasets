@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "artifact": "MSV000094832.sdrf.tsv",
+  "dataset": "MSV000094832",
+  "sources": [
+    {
+      "id": "sdrf-templates-ms-proteomics-2.0.0",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/sdrf-templates/tree/main/ms-proteomics/2.0.0"
+    },
+    {
+      "id": "pmc13093290",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13093290"
+    },
+    {
+      "id": "raw-file-names",
+      "kind": "repository",
+      "location": "the raw file names of MSV000094832 in comment[data file]"
+    },
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://massive.ucsd.edu/ProteoSAFe/proxi/v0.1/datasets/MSV000094832"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://massive.ucsd.edu/ProteoSAFe/dataset_files.jsp?task=54947e09d02d41e8995fdbc01d88a4b5"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://massive.ucsd.edu/ProteoSAFe/DownloadResultFile?forceDownload=true&file=f.MSV000094832/quant_stats/Peaks_Neg.csv"
+    },
+    {
+      "id": "scope-4",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13093290/fullTextXML"
+    },
+    {
+      "id": "scope-5",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD052478/files"
+    }
+  ],
+  "claims": [
+    {
+      "id": "template-2.0.0",
+      "location": "comment[sdrf version], comment[sdrf template]",
+      "value": "v2.0.0",
+      "source_ids": [
+        "sdrf-templates-ms-proteomics-2.0.0"
+      ],
+      "evidence": "The current add-on templates extend sample-metadata and ms-proteomics 2.0.0; the SDRF declares spec version v2.0.0 and ms-proteomics v2.0.0. Other templates keep their declared versions."
+    },
+    {
+      "id": "organism",
+      "location": "characteristics[organism], 105 of 105 rows",
+      "value": "not applicable (9 rows); Acropora hyacinthus (36 rows); Porites lobata (36 rows); Stylophora pistillata (24 rows)",
+      "source_ids": [
+        "pmc13093290",
+        "raw-file-names"
+      ],
+      "evidence": "\"we used proteomic data to investigate the coral holobiont stress response in three sympatric species from the Great Barrier Reef (GBR), Australia: Acropora hyacinthus , Porites lobata , and Stylophora pistillata\". The file names carry the coral: Acr = Acropora hyacinthus, Por = Porites lobata, Sty = Stylophora pistillata; the Blank files are runs without a sample. The SDRF had Homo sapiens."
+    },
+    {
+      "id": "organism-part",
+      "location": "characteristics[organism part]",
+      "value": "organism part: not applicable (9 rows); not available (96 rows)",
+      "source_ids": [
+        "pmc13093290",
+        "raw-file-names"
+      ],
+      "evidence": "The blank runs hold no sample. See the organism claim for the source text."
+    }
+  ],
+  "artifact_sha256": "7797726007bed88dfe7dd67b6f5fb4452dafcac5ab8bbb656373d7766fb8d046",
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: polar metabolites of coral tissue (HILIC LC-MS). This deposit is the metabolomics part of a coral heat stress study; the MassIVE summary calls it raw metabolomic data. The paper (PMC13093290) places the proteomics in PXD052478, whose 47 or so runs have different names and are not in this deposit. Source text (PMC13093290, Data Availability Statement): \"The GBR coral mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium via the PRIDE partner repository with the dataset identifier PXD052478 ( https://www.ebi.ac.uk/pride/ ). The metabolomic mass spectrometry data are available from the MassIVE database with the dataset identifier MSV000094832 ( https://massive.ucsd.edu/ ).\" Blanks, controls and standards: Blank1-Blank9 (each in negative and positive mode) are method blanks of the metabolomics experiment: the paper says 'method blanks were included to assess background signals' in the Metabolomic Analysis section, and the deposited metabolite peak table lists Blank1-9 beside the coral samples. They do not serve PXD052478, which has no blank files in its PRIDE list.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4",
+        "scope-5"
+      ]
+    }
+  ]
+}

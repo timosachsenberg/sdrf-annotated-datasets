@@ -13,30 +13,46 @@
       "kind": "curation-note",
       "location": "https://github.com/bigbio/sdrf-annotated-datasets/blob/54b35542f0006cbb5e183ac21267408ecd6e3aca/sandbox/PXD056609/PXD056609.sdrf.tsv",
       "sha256": "9eb3098ab32c7de917d4f165528f70f5538315e3135aab567aefcd177a868e5a"
+    },
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD056609"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD056609/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/03/PXD056609/"
+    },
+    {
+      "id": "scope-4",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13510675/fullTextXML"
     }
   ],
   "claims": [],
   "blockers": [
     {
-      "reason": "other",
-      "detail": "datasets/PXD056609 exists on main, but this sandbox SDRF names 1 data file(s) that datasets/ does not.",
-      "unblock": "Compare with datasets/PXD056609 before removing anything from sandbox/.",
-      "unblock_by": "curator",
-      "source_ids": [
-        "sandbox-notes-md"
-      ]
-    },
-    {
       "reason": "not-ms-proteomics",
-      "detail": "Open point recorded in the sandbox notes (not re-checked against the datasets/ file): this is MALDI-TIMS lipid imaging, yet the draft declares ms-proteomics with placeholder values.",
-      "unblock": "Decide whether it is out of scope or use a template matching lipid imaging.",
-      "unblock_by": "curator",
+      "detail": "Analyte: Lipids, negative-mode MALDI-TIMS mass spectrometry imaging. The single run is a negative-mode MALDI-TIMS lipid imaging acquisition of four mouse brain hemispheres on one slide (NEDC matrix, m/z 300-1350), and the linked paper calls it the mouse brain lipidomics dataset. The peptide imaging data used in the same paper are a different deposit, PXD049325. Source text (Paper full text PMC13510675 (doi:10.1126/sciadv.aed3650)): \"The mouse brain lipidomics dataset files are available at the ProteomeXchange PRIDE repository with the dataset number PXD056609.\"",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
       "source_ids": [
-        "sandbox-notes-md"
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
       ]
     }
   ],
   "limitations": [
-    "The blockers were classified by an agent from the files in this sandbox folder and have not been checked by a person."
+    "The blockers were classified by an agent from the files in this sandbox folder and have not been checked by a person.",
+    "datasets/PXD056609 held a second SDRF of the same single run, which names Slide2_lipid_neg_TIMS_on_3.d inside the deposited archive 2024-02-15_NRL4485_slide2_lipid_neg_timsON.zip. It was removed; this draft, which has better sourced sample values, was kept.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
   ]
 }

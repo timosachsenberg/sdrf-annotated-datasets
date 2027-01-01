@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "artifact": "IPX0015349000.sdrf.tsv",
+  "dataset": "IPX0015349000",
+  "sources": [
+    {
+      "id": "sdrf-templates-ms-proteomics-2.0.0",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/sdrf-templates/tree/main/ms-proteomics/2.0.0"
+    },
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.iprox.cn/page/project.html?id=IPX0015349000"
+    },
+    {
+      "id": "scope-2",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13179323/fullTextXML"
+    }
+  ],
+  "claims": [
+    {
+      "id": "template-2.0.0",
+      "location": "comment[sdrf version], comment[sdrf template]",
+      "value": "v2.0.0",
+      "source_ids": [
+        "sdrf-templates-ms-proteomics-2.0.0"
+      ],
+      "evidence": "The current add-on templates extend sample-metadata and ms-proteomics 2.0.0; the SDRF declares spec version v2.0.0 and ms-proteomics v2.0.0. Other templates keep their declared versions."
+    }
+  ],
+  "artifact_sha256": "87438293c8adbbfff671e33042aadcb46841429b2731f03b6068fc6b5244595a",
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: bacterial metabolites (untargeted metabolomics). The iProX protocol describes methanol:acetonitrile extracts of S. aureus treated with SC-43 or DMSO and analysed by untargeted metabolomics in ESI+ and ESI- on a Q Exactive HF-X. The paper (PMC13179323) also contains a TMT thermal proteome profiling experiment, but that was run on an Orbitrap Fusion Lumos and none of its files are in this deposit. Source text (iProX subproject IPX0015349001, informatics protocol): \"Untargeted Metabolomics was used to investigate differences in metabolomic signatures after SC-43 treatment.\" Blanks, controls and standards: pos/neg-QC-1 to -3 are pooled metabolite extracts ('An equal amount of supernatant was taken from all samples and mixed into QC samples') and pos/neg-DMSO_1 to _3 are vehicle controls; both serve this metabolomics experiment, not the thermal proteome profiling.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2"
+      ]
+    }
+  ]
+}

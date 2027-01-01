@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD059148",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD059148"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD059148/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/01/PXD059148/aligent_raw_data_of_isolates.zip"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/01/PXD059148/isolate_PT_dinucleotide.csv"
+    },
+    {
+      "id": "scope-5",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1101/2024.06.03.597175%22&format=json&resultType=core"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: DNA phosphorothioate dinucleotides. DNA of human gut bacterial isolates was hydrolysed with nuclease P1 and phosphorothioate dinucleotides were quantified by MRM on an Agilent 6490. All 204 runs in the archive are listed as isolates in the dinucleotide result table. Source text (PRIDE record PXD059148, sampleProcessingProtocol): \"PT-containing dinucleotides were identified and quantified by tandem quadrupole mass spectrometry with electrospray ionization\" Blanks, controls and standards: none; no run in the archive is named as a blank, standard or QC",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4",
+        "scope-5"
+      ]
+    }
+  ]
+}

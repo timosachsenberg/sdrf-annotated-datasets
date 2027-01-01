@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD060644",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD060644"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD060644/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12124282/fullTextXML"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: RNA oligonucleotides (23S rRNA digests). All 13 raw files are RNase T1, RNase A or RNase 4 digests of Thermococcus kodakarensis or in vitro transcribed 23S rRNA, searched as oligonucleotides with NucleicAcidSearchEngine or BioPharma Finder. The phrase 'Peptide BEH C18' in the record is only the name of the LC column; no protein or peptide was measured. Source text (PRIDE project record PXD060644, sampleProcessingProtocol): \"For endogenous m7G-modified oligonucleotide analysis, the 23S rRNA-enriched fraction was digested with either RNase T1 (Thermo Fisher Scientific, Cat #EN0542) or RNase A (NEB, Cat #T3018L).\" Blanks, controls and standards: EJW_AT-1-1-NE_1_1.raw is the no-enzyme control of the rTK0008 methyltransferase assay on in vitro transcribed 23S rRNA (RNA study). The WT/KO pairs are strain comparisons of rRNA. No proteomics blank or control.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3"
+      ]
+    }
+  ]
+}

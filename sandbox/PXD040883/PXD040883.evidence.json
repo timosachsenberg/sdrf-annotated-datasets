@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD040883",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD040883"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD040883/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/11/PXD040883/GlycanFeatures.xml"
+    },
+    {
+      "id": "scope-4",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37474491%20AND%20SRC:MED&format=json&resultType=core"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: released serum N-glycans (MALDI-TOF). All 1750 data files are MALDI-TOF spectra exported as text from released and derivatised serum N-glycans of 275 lung cancer patients and 309 healthy controls. The glycan feature table lists exactly the same 584 samples, and no peptides were measured. Source text (PRIDE project record PXD040883, projectDescription): \"Here, serum N-glycan profiles of 275 NSCLC patients and 309 healthy controls were characterized by MALDI-TOF-MS.\" Blanks, controls and standards: none; the \"Healthy\" files are the healthy control persons of this glycomics study, and all 1750 file names follow the pattern date + Healthy or Cancer + plate position + replicate",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
+      ]
+    }
+  ]
+}

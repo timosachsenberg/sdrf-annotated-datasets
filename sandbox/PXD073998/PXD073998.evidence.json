@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD073998",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD073998"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD073998/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/09/PXD073998/Lactyl-Adenosine_Rt_intensity.xlsx"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/09/PXD073998/Lactyl-Adenosine_MSMS.raw"
+    },
+    {
+      "id": "scope-5",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/09/PXD073998/Lactyl-Adenosine_Mse.raw"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: lactyl-adenosine (and acetyl-Ala-adenosine) released from tRNA by RNase A. The deposit holds UHPLC-QTOF runs (m/z 50-1100, negative mode) that detect lactyl-adenosine in RNase A digests of tRNA. The record also carries the PRIDE tag 'Bottom-up proteomics', but the protocol describes no protein digestion or peptide measurement. Source text (PRIDE PXD073998, sampleProcessingProtocol): \"For Lac-Ado detection, tRNA samples were directly digested with 1, 10 and 50 μg/mL RNase A (EN0531, Thermo Fisher) in a final concentration of 200 mM NaOAc pH5.5 (AM9740, Thermo Fisher) for 10 minutes.\" Blanks, controls and standards: none; both raw files are runs of sample XY_2 (one MSE, one targeted MS/MS at CE10) and the other two data files are their mzML conversions",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4",
+        "scope-5"
+      ]
+    }
+  ]
+}

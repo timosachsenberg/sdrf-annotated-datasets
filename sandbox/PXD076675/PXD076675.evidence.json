@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD076675",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD076675"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD076675/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/09/PXD076675/K01553.fasta"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/09/PXD076675/DNA_label.fasta"
+    },
+    {
+      "id": "scope-5",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/09/PXD076675/tRNA_50_final_report.csv"
+    },
+    {
+      "id": "scope-6",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/09/PXD076675/tRNA_20_lig_final_report.csv"
+    },
+    {
+      "id": "scope-7",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/09/PXD076675/tRNA_50_lig_final_report.csv"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: RNase T1 oligonucleotides of S. cerevisiae tRNA-Phe, with and without a ligated DNA oligonucleotide. The four peak lists are RNase T1 digests of yeast tRNA-Phe before and after ligation of a signal-enhancing DNA oligonucleotide, analysed with Pytheas. The PRIDE experiment type is RNA mass spectrometry. Source text (PRIDE PXD076675, projectDescription): \"This data set contains the analysis of the RNase T1 digestion produces of tRNA-Phe from S. cerevisiae before and after ligation of a signal enhancing DNA oligonucleotide.\" Blanks, controls and standards: tRNA_20 and tRNA_50 are the unligated comparison runs for tRNA_20_lig and tRNA_50_lig of the same RNA study; no proteomics blanks or standards",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4",
+        "scope-5",
+        "scope-6",
+        "scope-7"
+      ]
+    }
+  ]
+}

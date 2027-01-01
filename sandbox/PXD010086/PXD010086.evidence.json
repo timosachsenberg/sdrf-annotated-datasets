@@ -1,7 +1,49 @@
 {
   "schema_version": 1,
+  "artifact": "datasets/PXD010086/PXD010086.sdrf.tsv",
+  "artifact_sha256": "624b3e2469a243ca9c7ce2419ccc12d4776b5d5f77d813dbadfbb078a2a30167",
   "dataset": "PXD010086",
   "sources": [
+    {
+      "id": "pride",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v3/projects/PXD010086"
+    },
+    {
+      "id": "files",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v3/projects/PXD010086/files/all"
+    },
+    {
+      "id": "spec",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD010086"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD010086/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2018/08/PXD010086/PseudomyxomaneutralN-glycanpeakassignments.xlsx"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2018/08/PXD010086/PseudomyxomaacidicN-glycanpeakassignments.xlsx"
+    },
+    {
+      "id": "scope-5",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PXD010086"
+    },
     {
       "id": "blocked-note",
       "kind": "curation-note",
@@ -9,15 +51,96 @@
       "sha256": "20594843090a73a098361aa7ab4bede474d06b9f878e79619338617f614df2ac"
     }
   ],
-  "claims": [],
+  "claims": [
+    {
+      "id": "c1",
+      "location": "characteristics[organism] rows 1-48",
+      "value": "homo sapiens",
+      "source_ids": [
+        "pride"
+      ],
+      "evidence": "The organism value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD010086 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+    },
+    {
+      "id": "c2",
+      "location": "characteristics[organism part] rows 1-48",
+      "value": "appendix",
+      "source_ids": [
+        "pride"
+      ],
+      "evidence": "The organism part value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD010086 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+    },
+    {
+      "id": "c3",
+      "location": "comment[instrument] rows 1-48",
+      "value": "NT=ultraflex;AC=MS:1000201",
+      "source_ids": [
+        "pride"
+      ],
+      "evidence": "The instrument value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD010086 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+    },
+    {
+      "id": "c4",
+      "location": "comment[label] rows 1-48",
+      "value": "NT=label free sample;AC=MS:1002038",
+      "source_ids": [
+        "pride"
+      ],
+      "evidence": "The label / multiplex channel value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD010086 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+    },
+    {
+      "id": "c5",
+      "location": "comment[cleavage agent details] rows 1-48",
+      "value": "not applicable",
+      "source_ids": [
+        "pride"
+      ],
+      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD010086 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+    },
+    {
+      "id": "c6",
+      "location": "comment[proteomics data acquisition method] rows 1-48",
+      "value": "NT=data-dependent acquisition;AC=PRIDE:0000627",
+      "source_ids": [
+        "pride"
+      ],
+      "evidence": "The data acquisition method value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD010086 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+    },
+    {
+      "id": "c7",
+      "location": "comment[technical replicate] rows 1-48",
+      "value": "1",
+      "source_ids": [
+        "pride"
+      ],
+      "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD010086 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+    }
+  ],
+  "limitations": [
+    "Annotation produced by the pride-scp automated SDRF pipeline from the cited public sources (PRIDE project record, deposited file metadata and search-result files, and, where available, the linked publication via Europe PMC), then validated with parse_sdrf validate-sdrf.",
+    "The pipeline is fail-closed: where the cited sources did not determine a value, the cell is left as 'not available' rather than guessed. Quoted evidence is verbatim from the cited sources.",
+    "Runs are identified only by opaque names or run numbers (e.g. \"AH21-26-10a-1.mzXML\", \"AH21-26-10a-2.mzXML\", \"AH21-26-11a-1.mzXML\" (+45 more)); the publication full text describes an experimental design (mentions 'compared'), but no deposited file-to-sample legend maps runs to that design, so every run is kept as its own sample with biological replicate 1.",
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blocked_note": [
+    "# BLOCKED: PXD010086",
+    "",
+    "no vendor raw files (only mzXML/peak lists); MALDI glycomics",
+    ""
+  ],
   "blockers": [
     {
       "reason": "not-ms-proteomics",
-      "detail": "The deposit is MALDI glycomics.",
-      "unblock": "Nothing; the study is outside proteomics annotation scope.",
+      "detail": "Analyte: PNGase F-released N-glycans (neutral and acidic fractions), MALDI-TOF. All 48 mzXML files are MALDI-TOF profiles of PNGase F-released N-glycans from 24 tissue specimens (8 normal appendix, 8 low-grade and 8 high-grade pseudomyxoma peritonei), one neutral (-1) and one acidic (-2) fraction each. The deposited assignment tables list every one of the 48 runs with glycan compositions, and no peptide or protein data are present. Source text (PRIDE project record PXD010086, projectDescription): \"N-glycosidase F liberated N-glycan profiles of eight normal appendix samples and eight low-grade and eight high-grade PMP specimens were analyzed by MALDI-TOF mass spectrometry.\" Blanks, controls and standards: No blanks, standards or QC runs. The 16 normal-appendix runs (specimens 1a-8a) are biological controls of this glycan study.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
       "unblock_by": "nobody",
       "source_ids": [
-        "blocked-note"
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4",
+        "scope-5"
       ]
     },
     {
@@ -29,14 +152,5 @@
         "blocked-note"
       ]
     }
-  ],
-  "limitations": [
-    "The blockers were classified by an agent from BLOCKED.md and have not been checked by a person."
-  ],
-  "blocked_note": [
-    "# BLOCKED: PXD010086",
-    "",
-    "no vendor raw files (only mzXML/peak lists); MALDI glycomics",
-    ""
   ]
 }

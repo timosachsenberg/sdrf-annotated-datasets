@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "artifact": "MSV000086206.sdrf.tsv",
+  "dataset": "MSV000086206",
+  "sources": [
+    {
+      "id": "sdrf-templates-ms-proteomics-2.0.0",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/sdrf-templates/tree/main/ms-proteomics/2.0.0"
+    },
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://massive.ucsd.edu/ProteoSAFe/proxi/v0.1/datasets/MSV000086206"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?accession=MSV000086206"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://massive.ucsd.edu/ProteoSAFe/dataset_files.jsp?task=11fbd0d4c9144a6c813b196d865567ab"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://massive.ucsd.edu/ProteoSAFe/DownloadResultFile?forceDownload=true&file=f.MSV000086206/metadata/metadata.txt"
+    }
+  ],
+  "claims": [
+    {
+      "id": "template-2.0.0",
+      "location": "comment[sdrf version], comment[sdrf template]",
+      "value": "v2.0.0",
+      "source_ids": [
+        "sdrf-templates-ms-proteomics-2.0.0"
+      ],
+      "evidence": "The current add-on templates extend sample-metadata and ms-proteomics 2.0.0; the SDRF declares spec version v2.0.0 and ms-proteomics v2.0.0. Other templates keep their declared versions."
+    }
+  ],
+  "artifact_sha256": "1fff0865ed7ae049a951022bee2729c64f179bc9f26b687de7cb69d6fe1ad272",
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: small-molecule extracts of E. coli Nissle (yersiniabactin producer and knockout). The deposit is example data for the GNPS LC-MS viewer: extracts of E. coli Nissle wild type and a yersiniabactin knockout, with the keywords Metabolomics and Feature-based Molecular Networking. The deposited results are MZmine feature tables, with no protein or peptide identification files. Source text (MassIVE MSV000086206, dataset description): \"LC-MS/MS test data for LC-MS viewer from extracts from E. coli nissel wild type and yersiniabactin KO mutant.\" Blanks, controls and standards: none; the metadata file lists S_N1-3 as WT and S_P1-3 as KO, which accounts for all six runs",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
+      ]
+    }
+  ]
+}

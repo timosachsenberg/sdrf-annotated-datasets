@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "artifact": "IPX0001429000.sdrf.tsv",
+  "dataset": "IPX0001429000",
+  "sources": [
+    {
+      "id": "sdrf-templates-ms-proteomics-2.0.0",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/sdrf-templates/tree/main/ms-proteomics/2.0.0"
+    },
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.iprox.cn/proxi/datasets/PXD011912"
+    },
+    {
+      "id": "scope-2",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6344410/fullTextXML"
+    }
+  ],
+  "claims": [
+    {
+      "id": "template-2.0.0",
+      "location": "comment[sdrf version], comment[sdrf template]",
+      "value": "v2.0.0",
+      "source_ids": [
+        "sdrf-templates-ms-proteomics-2.0.0"
+      ],
+      "evidence": "The current add-on templates extend sample-metadata and ms-proteomics 2.0.0; the SDRF declares spec version v2.0.0 and ms-proteomics v2.0.0. Other templates keep their declared versions."
+    }
+  ],
+  "artifact_sha256": "9e502e2553032681a5bcf855552a0699dabe146d3b67274126a23990fd25bb8b",
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: small molecules of velvet antler extract (fatty acids, amino acids). The deposit (PXD011912) holds one negative and one positive mode run of a velvet antler water extract after methanol/acetonitrile precipitation, matched against metabolite databases. The paper (PMC6344410) says once that 'Peptides were eluted', but it describes no protease digestion or protein search for these runs, scans m/z 75-1000, reports fatty acids and amino acids, and cites earlier work for the Nano LC-MS/MS protein analysis. Source text (PMC6344410, Materials and Methods, MS Data Analysis): \"After LC-MS measurement, the data were collected by the Xcalibur4.1 (Thermo), and sent to OSI/SMMS (Dalian ChemDataSolution Information Technology Co. Ltd., China) ( Zhao et al., 2018 ), the Human Metabolome Database, metlin metabolite database and the Global Natural Product Social Molecular Networking to be qualitatively analyzed.\" Blanks, controls and standards: none; the two raw files are the negative and positive mode runs of the extract",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2"
+      ]
+    }
+  ]
+}

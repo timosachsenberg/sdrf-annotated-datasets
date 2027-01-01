@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD022624",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD022624"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD022624/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7830513/fullTextXML"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2021/09/PXD022624/SupplementaryTable.xlsx"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: plasma metabolites. The 174 baf files are flow-injection FTICR runs, in positive and negative mode, of methanol extracts of mouse plasma plus six blanks, processed in MetaboScape and annotated with METLIN. Short peptides occur only as one possible metabolite annotation class; there is no protein digestion or protein search. Source text (PRIDE project record PXD022624, sampleProcessingProtocol): \"For metabolite extraction, a 2:1 methanol:plasma extraction was applied as reported previously.\" Blanks, controls and standards: Six blank runs (Blank1-3, positive and negative). They belong to this metabolomics study: the record states 'Features with a ratio of sample average:blank average < 10 were deleted.', and their run numbers (1939-1941, 2059-2061) continue the numbering of the plasma runs. None serves a proteomics experiment.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
+      ]
+    }
+  ]
+}

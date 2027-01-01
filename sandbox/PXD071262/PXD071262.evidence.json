@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD071262",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD071262"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD071262/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13276492/fullTextXML"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/05/PXD071262/"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: tRNA oligonucleotides (RNase T1 digest of E. coli tRNA-Thr). The single deposited archive holds one Agilent run, 'MS sequencing_EctRNAThr.d', of an RNase T1 digest of purified E. coli tRNA-Thr(CGU) for modification mapping. The rest of the study is cryo-EM and mutagenesis, and no protein mass spectrometry is described. Source text (PRIDE project record PXD071262, sampleProcessingProtocol): \"For RNA modification mapping, tRNA was digested in a 10 µL reaction mixture containing 10 mM ammonium formate (pH 7), 1 mM EDTA, and 200 U RNase T1 (Thermo Fisher, EN0541).\"",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
+      ]
+    }
+  ]
+}

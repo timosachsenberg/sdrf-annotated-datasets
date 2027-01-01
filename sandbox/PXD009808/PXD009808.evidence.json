@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "artifact": "PXD009808.sdrf.tsv",
+  "dataset": "PXD009808",
+  "sources": [
+    {
+      "id": "sdrf-templates-ms-proteomics-2.0.0",
+      "kind": "specification",
+      "location": "https://github.com/bigbio/sdrf-templates/tree/main/ms-proteomics/2.0.0"
+    },
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD009808"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD009808/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "publication",
+      "location": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6197570.1/PMC6197570.1.xml"
+    }
+  ],
+  "claims": [
+    {
+      "id": "template-2.0.0",
+      "location": "comment[sdrf version], comment[sdrf template]",
+      "value": "v2.0.0",
+      "source_ids": [
+        "sdrf-templates-ms-proteomics-2.0.0"
+      ],
+      "evidence": "The current add-on templates extend sample-metadata and ms-proteomics 2.0.0; the SDRF declares spec version v2.0.0 and ms-proteomics v2.0.0. Other templates keep their declared versions."
+    }
+  ],
+  "artifact_sha256": "af26a91b43ec721cca1ec1f3c9733f43204f478c72cf729fc92f6e81522c299a",
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: PNGase F-released N-glycans, MALDI imaging. The four imaging data files are regions of one N-glycan MALDI imaging experiment on formalin-fixed mouse kidney: two PNGase F-treated regions, one control region and one calibrant region. The linked data paper lists only N-glycans as mass standards, so the calibrant region is not a peptide standard either. Source text (PRIDE project record PXD009808, dataProcessingProtocol): \"The raw MS data for the regions of interest (ROI), labelled cal (calibrant region), control (control region), png1 (PNGase F-treated region 1) and png2 (PNGase F-treated region 2), were converted to imzML\" Blanks, controls and standards: cal-nonormalization.ibd is the calibrant region (glycan standards Man5GlcNAc2, Man3GlcNAc5 and Man3Gal4GlcNAc6, Table 2 of the paper); control-nonormalization.ibd is the control kidney region of the same N-glycan imaging study.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3"
+      ]
+    }
+  ]
+}

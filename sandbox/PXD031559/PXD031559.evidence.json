@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD031559",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD031559"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD031559/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/08/PXD031559/"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD031560"
+    },
+    {
+      "id": "scope-5",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9200745/fullTextXML"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: steroid hormones and related small molecules in follicular fluid. All six wiff files are targeted MRM runs on an API 4000 that quantify twenty small-molecule hormones, such as estrone, estradiol and progesterone, in human follicular fluid, including their standards. No protein digestion or peptide transition is described; the record also lists affinity purification proteomics as an experiment type, but its protocol and files do not support this. Source text (PRIDE record PXD031559, projectDescription): \"The concentrations of twenty kinds of hormones in the follicular fluid were detected by high-performance liquid chromatography–mass spectrometry (HPLC-MS/MS).\" Blanks, controls and standards: N-EDCs-STD.wiff and P-EDCs-STD.wiff are standard runs (seven samples each) for this hormone assay; they use the same negative and positive acquisition methods as the sample files and serve no proteomics study. The related deposit PXD031560 measures neurotransmitters and is also targeted metabolomics.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4",
+        "scope-5"
+      ]
+    }
+  ]
+}

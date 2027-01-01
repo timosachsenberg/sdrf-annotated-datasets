@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD031560",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD031560"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD031560/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD031559"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/08/PXD031560/"
+    },
+    {
+      "id": "scope-5",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9200745/fullTextXML"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: neurotransmitters and related small-molecule metabolites (targeted LC-MRM). All six runs (.wiff) belong to a targeted LC-MS/MS MRM assay of 23 neurotransmitters and related metabolites in human follicular fluid. The deposited result tables list only these small molecules, with their calibration equations and peak areas, and no peptide or protein was measured. Source text (Paper, Sci Rep 2022 12:9936 (PMC9200745), Methods; the PRIDE record also states \"Pretreated human follicular fluid was prepared for targeted metabolomics experiments.\"): \"Human follicular fluid was prepared for neurotransmitters metabolomics detection.\" Blanks, controls and standards: N-EDCs-STD.wiff and P-EDCs-STD.wiff are the calibration standards of this same small-molecule assay: they were acquired with the same .dam methods (EDCs-Neg-20211027 / EDCs-Pos-20211027) as the sample files. They serve no proteomics study. The only related accession in the paper, PXD031559, is a hormone MRM deposit, also not proteomics. The paper's data statement calls both deposits \"proteomics data\", but that is generic wording.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4",
+        "scope-5"
+      ]
+    }
+  ]
+}

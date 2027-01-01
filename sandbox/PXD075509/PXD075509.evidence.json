@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD075509",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD075509"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD075509/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/03/PXD075509/Ariadne.csv"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/03/PXD075509/NASE.csv"
+    },
+    {
+      "id": "scope-5",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/03/PXD075509/Pytheas.csv"
+    },
+    {
+      "id": "scope-6",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/03/PXD075509/RAMM.csv"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: RNase T1 and RNase A oligonucleotides of E. coli total RNA. The 30 runs are a collision energy series (15, 19, 23, 27, 31 HCD; three replicates; RNase T1 or RNase A) on digests of E. coli total RNA. The PRIDE tag 'Bottom-up proteomics' has no support in the protocol or in the four result tables, which contain RNA sequences only. Source text (PRIDE PXD075509, sampleProcessingProtocol): \"RNAs were heat-denatured for 5 min and digested by RNase T1 or A for 1 hour at 37 °C in RNase T1 buffer (100 mM Tris-HCl, pH 7.5 and 1mM EDTA) or RNase A buffer (30 mM ammonium acetate, pH 7.0).\" Blanks, controls and standards: none; 5 energies x 3 replicates x 2 RNases account for all 30 runs",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4",
+        "scope-5",
+        "scope-6"
+      ]
+    }
+  ]
+}

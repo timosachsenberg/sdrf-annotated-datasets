@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD039643",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD039643"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD039643/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/09/PXD039643/"
+    },
+    {
+      "id": "scope-4",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1002/prca.202300008&format=json&resultType=core"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: metabolites in amniotic fluid (untargeted metabolomics). All 47 runs are untargeted metabolomics of seven amniotic fluid samples and their pool, in positive and negative mode, processed with Compound Discoverer. The shotgun proteomics of the same samples was published in an earlier article and is not part of this deposit. Source text (PRIDE project record PXD039643, projectDescription (the same sentence is in the abstract, PMID 37329193)): \"We applied an untargeted metabolomics strategy to analyze seven AF of pregnant women: healthy women and ZIKV-infected women bearing non-microcephalic and microcephalic fetuses.\" Blanks, controls and standards: The six 20171115_LA_pool_ESIneg/ESIpos runs are pooled samples of this metabolomics series. Their raw headers show the same metabolomics methods, 20171115_FullMS2_Neg_Metab13 and 20171115_FullMS2_Pos_Metab13, as the sample runs. They do not belong to the earlier proteomics study. There is no blank.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
+      ]
+    }
+  ]
+}

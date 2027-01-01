@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD033172",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD033172"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD033172/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/06/PXD033172/BALF_Metabolomics_Positive_Mode.zip"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/06/PXD033172/BALF_Metabolomics_Negative_Mode.zip"
+    },
+    {
+      "id": "scope-5",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9145767/fullTextXML"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: metabolites in bronchoalveolar lavage fluid (untargeted metabolomics). Both archives contain only untargeted metabolomics runs of bronchoalveolar lavage fluid, 24 Bruker .d runs in positive mode and 24 in negative mode. The eosinophil proteomics mentioned in the abstract is not in the deposit. Source text (PRIDE project record PXD033172, projectDescription): \"We analyzed BALF metabolites in samples from 12 volunteers who underwent segmental bronchial antigen provocation (SBP-Ag). Metabolites were quantified using liquid chromatography-tandem mass spectrometry (LC–MS/MS) followed by pathway analysis\" Blanks, controls and standards: none; every .d folder is named V5BALF or V6BALF plus a sample number (12 V5 and 12 V6 per polarity), which fits 12 volunteers before and after challenge. There is no blank, QC, standard or eosinophil run in either zip.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4",
+        "scope-5"
+      ]
+    }
+  ]
+}

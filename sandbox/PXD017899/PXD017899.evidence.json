@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD017899",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD017899"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD017899/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD017850"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD017850/files"
+    },
+    {
+      "id": "scope-5",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8920962/fullTextXML"
+    },
+    {
+      "id": "scope-6",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2022/04/PXD017899/"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: lipids (phospholipids and sphingolipids) of extracellular vesicles. The four wiff files are negative-mode TripleTOF 6600 lipidomics runs of chloroform/methanol extracts of extracellular vesicles and one blank. The proteomics part of the same paper is a separate deposit, PXD017850 (iTRAQ, Q Exactive Plus), and shares no run with this one. Source text (Seo et al. 2022, J Extracell Vesicles, PMC8920962, section 2.19 Data availability): \"Proteomic and lipidomic data were deposited in the PRIDE under accession numbers PXD017850 and PXD017899, respectively.\" Blanks, controls and standards: One blank, 191127_Blank_neg_01.wiff. Its header shows the same lipidomics acquisition method (190828_IkdType7_3_4_10_neg.dam, project Kazusa) as the UC and 05 sample runs, so it is the blank of this lipidomics series. It cannot belong to the related proteomics deposit PXD017850, which consists of six Q Exactive Plus raw files A021895_Fr1-Fr6.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4",
+        "scope-5",
+        "scope-6"
+      ]
+    }
+  ]
+}

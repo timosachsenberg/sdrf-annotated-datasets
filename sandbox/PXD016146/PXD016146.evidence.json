@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "dataset": "PXD016146",
+  "sources": [
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD016146"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v2/projects/PXD016146/files"
+    },
+    {
+      "id": "scope-3",
+      "kind": "publication",
+      "location": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6751525/fullTextXML"
+    },
+    {
+      "id": "scope-4",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2019/11/PXD016146/ground-truth-compounds.txt"
+    }
+  ],
+  "claims": [],
+  "limitations": [
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: small-molecule drugs spiked on tissue (MALDI imaging). The single raw file is a MALDI imaging run of one rat liver section spotted with five mixtures of 12 small-molecule drugs, used as ground truth for a peak-picking method. The deposited result list contains only the 12 drugs (m/z 332 to 616); no protein or peptide was digested, searched or reported. Source text (PRIDE project record PXD016146, projectDescription): \"For the MALDI-MSI experiment, we selected 12 different drugs.\" Blanks, controls and standards: none; the spiked drugs are the ground-truth compounds of this imaging method study, not controls of a proteomics experiment",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
+      ]
+    }
+  ]
+}

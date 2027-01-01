@@ -23,6 +23,26 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "scope-1",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v3/projects/PXD068006"
+    },
+    {
+      "id": "scope-2",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/ws/archive/v3/projects/PXD068006/files/all"
+    },
+    {
+      "id": "scope-3",
+      "kind": "repository",
+      "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2025/10/PXD068006/"
+    },
+    {
+      "id": "scope-4",
+      "kind": "publication",
+      "location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12663211/"
     }
   ],
   "claims": [
@@ -92,6 +112,22 @@
   ],
   "limitations": [
     "Annotation produced by the pride-scp automated SDRF pipeline from the cited public sources (PRIDE project record, deposited file metadata and search-result files, and, where available, the linked publication via Europe PMC), then validated with parse_sdrf validate-sdrf.",
-    "The pipeline is fail-closed: where the cited sources did not determine a value, the cell is left as 'not available' rather than guessed. Quoted evidence is verbatim from the cited sources."
+    "The pipeline is fail-closed: where the cited sources did not determine a value, the cell is left as 'not available' rather than guessed. Quoted evidence is verbatim from the cited sources.",
+    "The SDRF was moved here unchanged from datasets/. It declares a proteomics assay, so its proteomics columns (technology type, and where filled the enzyme, label, modifications and tolerances) do not describe these data, and claims that support them should not be relied on.",
+    "The scope decision was made by an agent, checked by a second agent, and has not been checked by a person."
+  ],
+  "blockers": [
+    {
+      "reason": "not-ms-proteomics",
+      "detail": "Analyte: bisphenols, phthalates and metabolites in skin cryosections, MALDI imaging in negative ion mode. All 11 raw files are broadband MALDI FT-ICR imaging runs; every deposited .mis file names the same method, \"Broad_98_1000_minimum_500shots_22LP_200mz_1M_neg_03.19.2024.m\". No digestion step is described. Source text (PRIDE project record PXD068006, sampleProcessingProtocol): \"Samples were cryosectioned at 20um and thaw mounted onto ITO-coated glass slides for MALDI analysis.\" and (dataProcessingProtocol): \"Metabolites were tentitavely identified based on their accurate mass.\" The paper (PMC12663211) also reports a TMT phosphoproteomics experiment on 11 cultured-fibroblast samples; although its data availability statement gives this accession, no LC-MS run, search result or other file of that experiment is in the deposit. Blanks, controls and standards: the five AA files are the normal adult axilla controls of the imaging experiment (the HS files are the diseased skin samples), not controls of a proteomics experiment; no file is named as a blank.",
+      "unblock": "Annotate with a standard for this kind of data instead of SDRF-Proteomics.",
+      "unblock_by": "nobody",
+      "source_ids": [
+        "scope-1",
+        "scope-2",
+        "scope-3",
+        "scope-4"
+      ]
+    }
   ]
 }

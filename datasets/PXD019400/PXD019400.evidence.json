@@ -18,6 +18,21 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc6959994",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC6959994"
+    },
+    {
+      "id": "pmc6791824",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC6791824"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD019400"
     }
   ],
   "claims": [
@@ -53,9 +68,11 @@
       "location": "comment[cleavage agent details] rows 1-6",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc6959994",
+        "pmc6791824",
+        "search"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD019400 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC6959994) says of the BS3-crosslinked RSC: \"Sample processing and mass spectrometry data analyses were done as described before (Mashtalir et al., 2018).\" That cited protocol (PMC6791824) states: \"the samples were diluted 10-fold with 0.1 M ammonium bicarbonate and digested with trypsin (Promega, Madison, WI) at a ratio of 20:1\". In the deposited RSC-all.corrected.inter1.xls 5793 of 5886 peptides end in K or R."
     },
     {
       "id": "c5",

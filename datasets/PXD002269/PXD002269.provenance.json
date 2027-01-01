@@ -162,6 +162,87 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T14:27:39Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "4dc1f8d8676c70a3570ba827b02ecc16886235876061a90235fb3b174daeea9a",
+      "sha256_after": "f8c69bbdc48039d954ce4eebeef707db0bad3f2a1c53d5111598fa74e1e8437a",
+      "evidence_sha256": "59c1409035e010802b13c8b27f74dafcd0577608cb611760d8901a3aab03a73f",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 16,
+        "runs": [
+          "20081006_Orbi6_VaLu_SA_HuH7cells_12hr_gfp_neg_01.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_12hr_gfp_neg_02.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_12hr_gfp_neg_03.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_12hr_gfp_pos_01.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_12hr_gfp_pos_02_081008141731.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_12hr_gfp_pos_03_081008170446.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_2hr_gfp_neg_01.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_2hr_gfp_pos_01.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_2hr_gfp_pos_02.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_2hr_gfp_pos_03.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_dex_pos_01.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_dex_pos_02.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_dex_pos_03.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_noninfected_01.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_noninfected_02.RAW",
+          "20081006_Orbi6_VaLu_SA_HuH7cells_noninfected_03.RAW"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 16
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:40:46Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "f8c69bbdc48039d954ce4eebeef707db0bad3f2a1c53d5111598fa74e1e8437a",
+      "sha256_after": "f8c69bbdc48039d954ce4eebeef707db0bad3f2a1c53d5111598fa74e1e8437a",
+      "evidence_sha256": "59c1409035e010802b13c8b27f74dafcd0577608cb611760d8901a3aab03a73f",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

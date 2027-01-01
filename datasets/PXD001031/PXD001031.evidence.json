@@ -63,9 +63,9 @@
       "location": "comment[cleavage agent details] rows 1-10",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc4192290"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD001031 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC4192290), which cites PXD001031, states for the secretome samples: \"Samples were then subjected to in-gel tryptic digestion with incubation (modified sequencing grade; Promega, Madison, WI, USA) overnight at 37°C.\" PRIDE mentions the same in-gel digestion without the enzyme."
     },
     {
       "id": "c5",

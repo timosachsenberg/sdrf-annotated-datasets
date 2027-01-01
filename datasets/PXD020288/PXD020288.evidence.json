@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD020288/PXD020288.sdrf.tsv",
-  "artifact_sha256": "61f14f6297819007e713a9e40b6ce6cca6ddc946ce641225b10783043a5c456f",
+  "artifact_sha256": "b9d674b04158a233e9aab2799c026b599a0340c113efbab873df4101761c76bc",
   "dataset": "PXD020288",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc8719618",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC8719618"
     }
   ],
   "claims": [
@@ -60,11 +65,12 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-10",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "value": "not applicable",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc8719618"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD020288 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. CE-MS profiling of naturally occurring urinary peptides; neither PRIDE nor the publication (PMC8719618) describes a digestion. PRIDE sample processing protocol: \"lyophilisates were resuspended in HPLC-grade water to a final protein concentration of 0.8 mg/ml\" directly before CE-MS. The publication states that sequence data \"were searched against the UniProt human database without enzyme specificity\" and lists natural fragments such as the collagen peptide GpAGATGDRGEAGAAGPAGpAGP."
     },
     {
       "id": "c6",

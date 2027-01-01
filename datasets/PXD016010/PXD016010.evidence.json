@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD016010/PXD016010.sdrf.tsv",
-  "artifact_sha256": "d5a34a761876070aa12cfe9d6dcf98f156bd969f3764385f730f20e743ed429f",
+  "artifact_sha256": "a8625d967267e5e0ef37382924c398b16c055f55ed0c82d10b101694f6a6fc6e",
   "dataset": "PXD016010",
   "sources": [
     {
@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD016010 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit f615fce)"
+    },
+    {
+      "id": "pmid32629195",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/MED/32629195"
     }
   ],
   "claims": [
@@ -65,11 +70,13 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-5",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "value": "not applicable",
       "source_ids": [
-        "pride"
+        "pride",
+        "files",
+        "pmid32629195"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD016010 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The samples were not digested. PRIDE describes \"a mass spectrometry based top-down proteomic approach\"; gingival crevicular fluid was washed from the paper cones with 0.2% formic acid and analysed by LC-MS/MS, and no protease is mentioned. The deposited search reports give \"Enzyme Name:  No-Enzyme (Unspecific)\" and contain long forms such as SDKPDMAEIEKFDKSKLKKTETQEKNPLPSKETIEQEKQAGES (thymosin beta-4). The abstract (PMID 32629195) also calls the approach top-down."
     },
     {
       "id": "c6",

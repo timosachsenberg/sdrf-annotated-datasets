@@ -91,9 +91,9 @@
       "location": "comment[cleavage agent details] rows 1-7",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "publication"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD002578 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC4638034), which names this accession, states: \"The proteins were subjected to in-gel trypsin digestion.\" and \"The dried gel pieces were rehydrated with 20 ml of 50 mm ammonium bicarbonate containing 0.2 mg modified trypsin (Promega, Madison, WI) for 45 min on ice.\" The PRIDE project record names trypsin only as the Mascot search enzyme."
     },
     {
       "id": "c6",

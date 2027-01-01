@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD024329/PXD024329.sdrf.tsv",
-  "artifact_sha256": "1451cdf1a6d2920b23f6bf189051e1c9f453730e19456ec5d36146d85a11039b",
+  "artifact_sha256": "e196171a9261f8562eb7fb7afd1ee7a88d6abf0c032c6d7aa0e171da7a515d2a",
   "dataset": "PXD024329",
   "sources": [
     {
@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD024329 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit a8709f5)"
+    },
+    {
+      "id": "pmc8831508",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC8831508"
     }
   ],
   "claims": [
@@ -67,9 +72,10 @@
       "location": "comment[cleavage agent details] rows 1-12",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc8831508"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD024329 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"In brief, trypsin digestion was done over night at 37°C.\" The publication (PMC8831508) states in the section \"Quantitative proteomics of the ubiquitome and the translatome\", to which this deposit belongs: \"In brief, after overnight trypsin digestion the supernatant was acidified\". The wording \"trypsin and LysC\" appears only in the section \"Global proteomics for quantification of protein steady state levels\", which describes another deposit."
     },
     {
       "id": "c6",
@@ -88,15 +94,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD024329 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-12",
-      "value": "NT=Lys-C;AC=MS:1001309",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"Enzyme specificity was set as C-terminal to arginine and lysine as expected using trypsin and LysC as proteases\". This establishes NT=Lys-C;AC=MS:1001309.",
-      "id": "c8"
     },
     {
       "id": "ms2-analyzer-orbitrap",

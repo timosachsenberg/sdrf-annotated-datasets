@@ -281,6 +281,88 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "014b6ac20a4ad4255a97ceaa35d0e147d9b37b079759bd7c10496c971dca1a55",
+      "sha256_after": "69ae1729fdd12bf5bd7e3bc4a57c4e4c7763a920bb8f41e3c7a58ac3fe281496",
+      "evidence_sha256": "5442a5345f85c5bcda4e1ab1a316f143ed73b1e81366d1c068901cde0972f8c7",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 108,
+        "runs": [
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_01.raw",
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_02.raw",
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_03.raw",
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_04.raw",
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_05.raw",
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_06.raw",
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_07.raw",
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_08.raw",
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_09.raw",
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_10.raw",
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_11.raw",
+          "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_12.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=glutamyl endopeptidase;AC=MS:1001917",
+            "cells": 108,
+            "runs": [
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_01.raw",
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_02.raw",
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_03.raw",
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_04.raw",
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_05.raw",
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_06.raw",
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_07.raw",
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_08.raw",
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_09.raw",
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_10.raw",
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_11.raw",
+              "CySoL_H293T_RNF14_sol_GluC_FWG_FWG12_50uM_3h_rep1_12.raw"
+            ]
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:32Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "69ae1729fdd12bf5bd7e3bc4a57c4e4c7763a920bb8f41e3c7a58ac3fe281496",
+      "sha256_after": "69ae1729fdd12bf5bd7e3bc4a57c4e4c7763a920bb8f41e3c7a58ac3fe281496",
+      "evidence_sha256": "5442a5345f85c5bcda4e1ab1a316f143ed73b1e81366d1c068901cde0972f8c7",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD025375/PXD025375.sdrf.tsv",
-  "artifact_sha256": "06be161a55faff9c38a03744ef130db9afd18b4cc31f90b5336b05f8839ce7f4",
+  "artifact_sha256": "314a3589d8cef611c485dc04fce078a2c8bdc282bebc5089183fa1df808ae917",
   "dataset": "PXD025375",
   "sources": [
     {
@@ -56,11 +56,22 @@
     {
       "id": "c4",
       "location": "comment[cleavage agent details] rows 1-9",
-      "value": "not applicable",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD025375 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE: \"the samples for MS were prepared by In-gel digestion of proteins, followed by StageTip purification of peptides in the Proteomics facility at CECAD, Cologne, adhering to the facility protocol.\" No protease is named. The deposited proteinGroups.txt identifies porcine trypsin (CON__P00761, 2 to 3 peptides per sample) and lysyl endopeptidase (CON__P15636, 12 peptides, 7 to 11 per sample) in all 9 samples, including the three bead-only controls. The order of addition is not stated."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-9",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. PRIDE: \"the samples for MS were prepared by In-gel digestion of proteins, followed by StageTip purification of peptides in the Proteomics facility at CECAD, Cologne, adhering to the facility protocol.\" No protease is named. The deposited proteinGroups.txt identifies porcine trypsin (CON__P00761, 2 to 3 peptides per sample) and lysyl endopeptidase (CON__P15636, 12 peptides, 7 to 11 per sample) in all 9 samples, including the three bead-only controls. The order of addition is not stated."
     },
     {
       "id": "c5",

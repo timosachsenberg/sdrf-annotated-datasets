@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD009721/PXD009721.sdrf.tsv",
-  "artifact_sha256": "a787d81b6456b57846f1d279af210b37b209ee7f636b336ac2d3b4e49b304da6",
+  "artifact_sha256": "b981e407f9b2863e0e8de359b8db6ef6c47590a6c2416a582e299c4dcb57d0f3",
   "dataset": "PXD009721",
   "sources": [
     {
@@ -55,12 +55,33 @@
     },
     {
       "id": "c4",
-      "location": "comment[cleavage agent details] rows 1-14",
+      "location": "comment[cleavage agent details] rows 1-7",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Taken from the search setting; PRIDE names only the method: \"Sample aliquots containing 50 ug total protein were processed using MED FASP method.\" The deposited summary.txt lists Enzyme \"LysC/P\" for these 7 runs (_L_ in the file name). In the deposited evidence.txt 94 to 97% of the distinct peptides of each of these runs end in K. MED FASP digests consecutively and measures the fraction of each enzyme separately; this is the Lys-C fraction."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 8-14",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. PRIDE names only the method: \"processed using MED FASP method\". The deposited summary.txt lists Enzyme \"Trypsin/P\" for these 7 runs (_T_ in the file name), and 32 to 36% of their distinct peptides end in R. Lys-C is added because MED FASP digests the same sample consecutively, first with Lys-C and then with trypsin, and because the deposited evidence.txt identifies lysyl endopeptidase (CON__P15636, 3 to 6 peptides per run) in all 7 runs."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] (second column) rows 8-14",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD009721 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE names only the method: \"processed using MED FASP method\". The deposited summary.txt lists Enzyme \"Trypsin/P\" for these 7 runs (_T_ in the file name), and 32 to 36% of their distinct peptides end in R. Lys-C is added because MED FASP digests the same sample consecutively, first with Lys-C and then with trypsin, and because the deposited evidence.txt identifies lysyl endopeptidase (CON__P15636, 3 to 6 peptides per run) in all 7 runs."
     },
     {
       "id": "c5",

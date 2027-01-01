@@ -23,6 +23,16 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD021821 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD021821"
+    },
+    {
+      "id": "pmc8597198",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC8597198"
     }
   ],
   "claims": [
@@ -58,9 +68,11 @@
       "location": "comment[cleavage agent details] rows 1-22",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "search",
+        "pride",
+        "pmc8597198"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD021821 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. In 12 sections of 3 MB each from the deposited Spectronaut_Report.xls (2.7 GB, not read in full), 7347 of 7430 distinct sequences in the column \"PEP.StrippedSequence\" end in K (3701) or R (3646), as expected for trypsin. The PRIDE record refers to the Biognosys pipeline without naming an enzyme, and the paper (PMC8597198) does not name one for the proteomics. An additional Lys-C step cannot be excluded."
     },
     {
       "id": "c5",

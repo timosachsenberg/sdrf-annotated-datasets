@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD009092/PXD009092.sdrf.tsv",
-  "artifact_sha256": "2d65e8c13200e6a8b8617f48b1ad09ec2604827f038d104787607fa3e7a30967",
+  "artifact_sha256": "d263e8a42082bc9833b429b16dce5c2c04882a9386ec5c0188e9bede6105ce2f",
   "dataset": "PXD009092",
   "sources": [
     {
@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD009092 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc8897557",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC8897557"
     }
   ],
   "claims": [
@@ -65,11 +70,13 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-18",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "value": "not applicable",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc8897557",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD009092 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "No protease was added for MS: the runs measure peptides cleaved in the cell by the proteasome (MAPP). PRIDE sample processing protocol: \"The method inhibits proteases throughout sample processing to ensure retention of native peptide characteristics.\" The publication (PMC8897557) states that peptides \"were then eluted, separated from proteins, and analyzed by MS\". The deposited summary.txt (SEARCH.7z) lists all 18 runs with an empty enzyme field and mode \"Unspecific\"; only 795 of the 10,673 sequences in peptides.txt end in K or R."
     },
     {
       "id": "c6",

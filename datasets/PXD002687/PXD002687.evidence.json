@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc4200515",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4200515"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-64",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc4200515",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD002687 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC4200515), to which the PRIDE record refers for details (doi:10.1038/ncomms5919), states: \"Trypsin (2 μg Sequencing Grade Modified Trypsin (Promega) dissolved in 50 mM AMBIC) was added to the beads and the samples were placed on a shaker and digested overnight at 37 °C.\" The PRIDE record describes the same step as \"on-bead proteolytic digestion\"."
     },
     {
       "id": "c6",

@@ -28,6 +28,21 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD065938 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc13586619",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13586619"
+    },
+    {
+      "id": "pmc2877580",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC2877580"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD065938"
     }
   ],
   "claims": [
@@ -81,9 +96,12 @@
       "location": "comment[cleavage agent details] rows 1-26",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc13586619",
+        "pmc2877580",
+        "search",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD065938 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The paper (PMC13586619) states for the Cajal body samples \"Proteins were separated by SDS–PAGE, followed by in-gel digestion\" and cites an earlier publication for it (PMC2877580), which states: \"gel pieces were swollen at room temperature by adding 13 ng/μL sequencing-grade trypsin (Promega) in 20 mM ABC\". PRIDE says of the TurboID samples only \"Samples were in gel digested\"; for them trypsin is taken from the search setting. mqpar.xml in each of the three deposited MaxQuant archives (Exp1_LFQ_R04R15, Exp2_TurboID_R01R04, Exp3_TurboID_R05R14) has \"<string>Trypsin/P</string>\"; the three searches cover 12, 4 and 10 raw files."
     },
     {
       "id": "c7",

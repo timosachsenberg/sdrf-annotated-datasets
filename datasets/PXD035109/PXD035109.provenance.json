@@ -184,6 +184,120 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:21Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "8a928d809bdb2766f96958994ce3845f2f87f3a408f677058b851ffbd5aac7cc",
+      "sha256_after": "580b9edd5e3561113f629d4f5bf26770d989e95c469dedbbb13d4646bfb80acb",
+      "evidence_sha256": "38cf51806698fafd65fd8dc9f449842183e6bb606f0dee05cf6096ddfcaca58b",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 58,
+        "runs": [
+          "QX18270FD.raw",
+          "QX18272FD.raw",
+          "QX18274FD.raw",
+          "QX18276FD.raw",
+          "QX18278FD.raw",
+          "QX18280FD.raw",
+          "QX18282FD.raw",
+          "QX18284FD.raw",
+          "QX18286FD.raw",
+          "QX18288FD.raw",
+          "QX18290FD.raw",
+          "QX18292FD.raw",
+          "QX18569FD.raw",
+          "QX18571FD.raw",
+          "QX18573FD.raw",
+          "QX18574FD.raw",
+          "QX18575FD.raw",
+          "QX18578FD.raw",
+          "QX18579FD.raw",
+          "QX18580FD.raw",
+          "QX18582FD.raw",
+          "QX18583FD.raw",
+          "QX18584FD.raw",
+          "QX18587FD.raw",
+          "QX18588FD.raw",
+          "QX18589FD.raw",
+          "QX18591FD.raw",
+          "QX18592FD.raw",
+          "QX18593FD.raw",
+          "QX18596FD.raw",
+          "QX18597FD.raw",
+          "QX18598FD.raw",
+          "QX18600FD.raw",
+          "QX18601FD.raw",
+          "QX18602FD.raw",
+          "QX18605FD.raw",
+          "QX18606FD.raw",
+          "QX18607FD.raw",
+          "QX18609FD.raw",
+          "QX18610FD.raw",
+          "QX18611FD.raw",
+          "QX20648FD.raw",
+          "QX20652FD.raw",
+          "QX20656FD.raw",
+          "QX20660FD.raw",
+          "QX20664FD.raw",
+          "QX23124FD.raw",
+          "QX23127FD.raw",
+          "QX23130FD.raw",
+          "QX23133FD.raw",
+          "QX23136FD.raw",
+          "QX23139FD.raw",
+          "QX23148FD.raw",
+          "QX23151FD.raw",
+          "QX23154FD.raw",
+          "QX23157FD.raw",
+          "QX23160FD.raw",
+          "QX23163FD.raw"
+        ],
+        "reason": {
+          "claim": "c4"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "not applicable",
+            "cells": 58
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:31Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "580b9edd5e3561113f629d4f5bf26770d989e95c469dedbbb13d4646bfb80acb",
+      "sha256_after": "580b9edd5e3561113f629d4f5bf26770d989e95c469dedbbb13d4646bfb80acb",
+      "evidence_sha256": "38cf51806698fafd65fd8dc9f449842183e6bb606f0dee05cf6096ddfcaca58b",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

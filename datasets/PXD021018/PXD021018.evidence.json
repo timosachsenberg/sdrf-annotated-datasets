@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD021018/PXD021018.sdrf.tsv",
-  "artifact_sha256": "e62842450969571ae3c98dd240acd277f5da893b6d44b0118a51dadf22658143",
+  "artifact_sha256": "a46024f5ab9b2855ae520e17aa45ee1628318a862b9c7479c8248f397f8ba353",
   "dataset": "PXD021018",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc7756589",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC7756589"
     }
   ],
   "claims": [
@@ -60,11 +65,24 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-22",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
+        "pmc7756589",
+        "files",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD021018 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC7756589), which lists PXD021018 (brain microvessels), states: \"Digestion protocols were based upon endopeptidase Lys‐C, followed by trypsin.\" PRIDE names only trypsin: \"Protein digestion was achieved by adding trypsin (trypsin/protein ratio 1:25) followed by overnight incubation at 37 °C.\" The deposited results support the publication: brainevidence.txt (175,835 rows, 22 runs) identifies the contaminant lysyl endopeptidase (CON__P15636) with 10 peptide sequences, and it is found in all 22 runs."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-22",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pmc7756589",
+        "files",
+        "pride"
+      ],
+      "evidence": "The publication (PMC7756589), which lists PXD021018 (brain microvessels), states: \"Digestion protocols were based upon endopeptidase Lys‐C, followed by trypsin.\" PRIDE names only trypsin: \"Protein digestion was achieved by adding trypsin (trypsin/protein ratio 1:25) followed by overnight incubation at 37 °C.\" The deposited results support the publication: brainevidence.txt (175,835 rows, 22 runs) identifies the contaminant lysyl endopeptidase (CON__P15636) with 10 peptide sequences, and it is found in all 22 runs."
     },
     {
       "id": "c6",

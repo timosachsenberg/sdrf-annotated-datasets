@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD065356 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc13005043",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13005043"
     }
   ],
   "claims": [
@@ -58,9 +63,20 @@
       "location": "comment[cleavage agent details] rows 1-10",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc13005043",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD065356 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC13005043), which names this accession, states in its mass spectrometry sample preparation: \"60 μL of digestion buffer containing LysC (NEB, P8109S) was added to the filter.\" and \"Following LysC digestion, the urea concentration was diluted to 1–1.5 M by adding 25 mM ammonium bicarbonate, and trypsin (Promega, V5113) was added at 2% of the total protein content\". The PRIDE project record mentions only \"tryptic digestion overnight\"."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-10",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pmc13005043",
+        "pride"
+      ],
+      "evidence": "The publication (PMC13005043), which names this accession, states in its mass spectrometry sample preparation: \"60 μL of digestion buffer containing LysC (NEB, P8109S) was added to the filter.\" and \"Following LysC digestion, the urea concentration was diluted to 1–1.5 M by adding 25 mM ammonium bicarbonate, and trypsin (Promega, V5113) was added at 2% of the total protein content\". The PRIDE project record mentions only \"tryptic digestion overnight\"."
     },
     {
       "id": "c5",
@@ -79,15 +95,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD065356 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-10",
-      "value": "NT=Lys-C;AC=MS:1001309",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"For enzymatic digestion, 60 μL of digestion buffer containing LysC (NEB, P8109S) was added to the filter\". This establishes NT=Lys-C;AC=MS:1001309.",
-      "id": "c7"
     },
     {
       "id": "dissociation-hcd",

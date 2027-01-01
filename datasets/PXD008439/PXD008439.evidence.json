@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc7030939",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC7030939"
     }
   ],
   "claims": [
@@ -62,9 +67,20 @@
       "location": "comment[cleavage agent details] rows 1-8",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc7030939",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD008439 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC7030939), which names PXD008439 as its dataset, states: \"Mass-spec grade Lys-C-tripsin mixture (Promega, Madison, WI) was added at 1:100 ratio and incubated at 37\u00b0C for 1 hour. This was followed by the addition of trypsin (Promega, Madison, WI) at 1:25 ratio\". The PRIDE record mentions only trypsin (\"digested in solution using trypsin\")."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-8",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pmc7030939",
+        "pride"
+      ],
+      "evidence": "The publication (PMC7030939), which names PXD008439 as its dataset, states: \"Mass-spec grade Lys-C-tripsin mixture (Promega, Madison, WI) was added at 1:100 ratio and incubated at 37\u00b0C for 1 hour. This was followed by the addition of trypsin (Promega, Madison, WI) at 1:25 ratio\". The PRIDE record mentions only trypsin (\"digested in solution using trypsin\")."
     },
     {
       "id": "c6",
@@ -83,15 +99,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD008439 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-8",
-      "value": "NT=Lys-C;AC=MS:1001309",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"Next, Mass-spec grade Lys-C-tripsin mixture (Promega, Madison, WI) was added at 1:100 ratio and incubated at 37\u00b0C for 1 hour\". This establishes NT=Lys-C;AC=MS:1001309.",
-      "id": "c8"
     },
     {
       "location": "factor value[treatment] rows 1-4",

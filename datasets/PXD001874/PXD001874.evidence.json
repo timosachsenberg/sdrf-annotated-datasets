@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD001874/PXD001874.sdrf.tsv",
-  "artifact_sha256": "2366608e53eb5dd889eea6b830fe27fd2a983507f748e3f46f009e679c3d4bea",
+  "artifact_sha256": "568e43fac4288daf3ec9433f513140f37ed5fcd80895486f54fbf77fdff3057f",
   "dataset": "PXD001874",
   "sources": [
     {
@@ -28,6 +28,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD001874 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmid26028250",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/MED/26028250"
     }
   ],
   "claims": [
@@ -60,12 +65,34 @@
     },
     {
       "id": "c4",
-      "location": "comment[cleavage agent details] rows 1-122",
+      "location": "comment[cleavage agent details] rows 1-4, 7-10, 13-16, 19-22, 25-28, 31-34, 37-39, 43-44, 47-50, 53-56, 59-60, 63-64, 67-68, 71-72, 75-76, 79-82, 85-88, 91-92, 97-98, 101-104, 107-110, 113-114, 119-120",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "files",
+        "pride",
+        "pmid26028250"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD001874 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE sample processing protocol names only \"Filter aided sample preparation (FASP)\" and no enzyme. The deposited search.zip/summary.txt lists Protease \"Lys-C\" for all 71 runs with an L label in the file name (for example 20120814_EXQ4_JRW_SA_B21_0_L1). These are the Lys-C fractions of a consecutive Lys-C and trypsin digestion on the filter, measured separately from the T fractions."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 5-6, 11-12, 17-18, 23-24, 29-30, 35-36, 40-42, 45-46, 51-52, 57-58, 61-62, 65-66, 69-70, 73-74, 77-78, 83-84, 89-90, 93-96, 99-100, 105-106, 111-112, 115-118, 121-122",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "files",
+        "pmid26028250"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. The deposited summary.txt lists Protease \"Trypsin/P\" for these 51 runs (47 T, 4 TAPEG_C). Lys-C before trypsin rests on the design: experimentalDesignTemplate.txt joins L and T runs of one sample, and the deposited legend calls the TAPEG samples \"thiol enrichment\". The first author's TAPEG method paper (PMID:26028250, abstract) states: \"Consecutive digestion with endoproteinase LysC and trypsin allows isolation of two fractions of nonderivatized peptides\", with \"a third fraction\" of cysteine peptides released afterwards."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] (second column) rows 5-6, 11-12, 17-18, 23-24, 29-30, 35-36, 40-42, 45-46, 51-52, 57-58, 61-62, 65-66, 69-70, 73-74, 77-78, 83-84, 89-90, 93-96, 99-100, 105-106, 111-112, 115-118, 121-122",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "files",
+        "pmid26028250"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. The deposited summary.txt lists Protease \"Trypsin/P\" for these 51 runs (47 T, 4 TAPEG_C). Lys-C before trypsin rests on the design: experimentalDesignTemplate.txt joins L and T runs of one sample, and the deposited legend calls the TAPEG samples \"thiol enrichment\". The first author's TAPEG method paper (PMID:26028250, abstract) states: \"Consecutive digestion with endoproteinase LysC and trypsin allows isolation of two fractions of nonderivatized peptides\", with \"a third fraction\" of cysteine peptides released afterwards."
     },
     {
       "id": "c5",

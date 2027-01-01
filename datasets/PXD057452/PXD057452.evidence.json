@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD057452/PXD057452.sdrf.tsv",
-  "artifact_sha256": "041400a9d61e82a0ff09632f8d68a65652326a1fd6678d3226077eebcee07424",
+  "artifact_sha256": "a7f7d2b2dae5d2f16b166a5e44e39e97d16446bd1b5385389963160bce372321",
   "dataset": "PXD057452",
   "sources": [
     {
@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD057452 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc12695635",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12695635"
     }
   ],
   "claims": [
@@ -58,9 +63,11 @@
       "location": "comment[cleavage agent details] rows 1-40",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc12695635",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD057452 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"trypsin (Promega, V115A) was added at 1:100 (w/w) ratio for overnight at 37 °C\". The deposited FragPipe workflow of the infection experiment sets \"stricttrypsin\" and no second enzyme. The publication (PMC12695635) states \"The search enzyme was set to Semi-ArgC\" only for the separate N-terminomics search (deposited as PXD057454), where the blocked proteins were also digested with trypsin. File_Descriptions.txt lists 38 of the 40 runs as the infection (30) and over-expression (8) proteomes. It does not list Seq84748 and Seq84749 (rows 9-10); trypsin is assigned to them because PRIDE gives one digestion protocol for the whole dataset."
     },
     {
       "id": "c5",
@@ -79,15 +86,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD057452 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-40",
-      "value": "NT=Arg-C;AC=MS:1001303",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"The search enzyme was set to Semi-ArgC, allowing for up to two missed cleavages\". This establishes NT=Arg-C;AC=MS:1001303.",
-      "id": "c7"
     },
     {
       "id": "ms2-analyzer-orbitrap",

@@ -18,6 +18,21 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc6054632",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC6054632"
+    },
+    {
+      "id": "pmc11398858",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC11398858"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD054126"
     }
   ],
   "claims": [
@@ -62,9 +77,12 @@
       "location": "comment[cleavage agent details] rows 1-8",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc6054632",
+        "pmc11398858",
+        "search",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD054126 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The PRIDE record and the publication (PMC11398858) describe on-bead digestion and LC-MS analysis \"according to the previously described methods\" and cite Tank et al. 2018. The cited protocol (PMC6054632) states: \"digested overnight at 37 °C by adding 1.1 µg of sequencing grade, modified porcine trypsin (Promega, V5113)\", there for dissolved protein pellets. The deposited search file PRF_F_2021_G_NUNE_538_51281_51290_1_8.msf (first 8 MB read) agrees: \"Enzyme: Trypsin[Full] MaxMissedCleavages: 2\"."
     },
     {
       "id": "c6",

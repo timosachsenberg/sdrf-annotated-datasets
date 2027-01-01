@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD003769/PXD003769.sdrf.tsv",
-  "artifact_sha256": "890dfe279683a3dd613a960b266243023b241ba082f1cfd91a0a96f29828d2e6",
+  "artifact_sha256": "9b272510bc9b279b423de44aa1426250424e8fc83edeac836c6140d7a4be631f",
   "dataset": "PXD003769",
   "sources": [
     {
@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD003769 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc5491621",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC5491621"
     }
   ],
   "claims": [
@@ -65,11 +70,22 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-36",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "pmc5491621"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"Endoproteinase LysC and trypsin were applied for digestion based on a previous protocol (Hoehenwarter et al., 2008).\" The publication (PMC5491621) has the same sentence. One digestion protocol is described for all grape berry samples."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-36",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc5491621"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD003769 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"Endoproteinase LysC and trypsin were applied for digestion based on a previous protocol (Hoehenwarter et al., 2008).\" The publication (PMC5491621) has the same sentence. One digestion protocol is described for all grape berry samples."
     },
     {
       "id": "c6",

@@ -208,6 +208,157 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "599570b0cda25f66163ccad7d49630fce217fc554e5dfbcbd0e0270c290a0f25",
+      "sha256_after": "011ec49611ff3e0fdc7c55474ea27d048bd4838178af11f79861948db65dc918",
+      "evidence_sha256": "1cfcc38f4973f515093c99686c5d0d24e92440171153a591ddf9af63cfa34d44",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 144,
+        "runs": [
+          "20160630_QEp7_JRW_SA_L_Q100.raw",
+          "20160630_QEp7_JRW_SA_L_Q101.raw",
+          "20160630_QEp7_JRW_SA_L_Q102.raw",
+          "20160630_QEp7_JRW_SA_L_Q103.raw",
+          "20160630_QEp7_JRW_SA_L_Q104.raw",
+          "20160630_QEp7_JRW_SA_L_Q105.raw",
+          "20160630_QEp7_JRW_SA_L_Q106.raw",
+          "20160630_QEp7_JRW_SA_L_Q107.raw",
+          "20160630_QEp7_JRW_SA_L_Q108.raw",
+          "20160630_QEp7_JRW_SA_L_Q109.raw",
+          "20160630_QEp7_JRW_SA_L_Q110.raw",
+          "20160630_QEp7_JRW_SA_L_Q111.raw",
+          "20160630_QEp7_JRW_SA_L_Q76.raw",
+          "20160630_QEp7_JRW_SA_L_Q77.raw",
+          "20160630_QEp7_JRW_SA_L_Q78.raw",
+          "20160630_QEp7_JRW_SA_L_Q79.raw",
+          "20160630_QEp7_JRW_SA_L_Q80.raw",
+          "20160630_QEp7_JRW_SA_L_Q81.raw",
+          "20160630_QEp7_JRW_SA_L_Q82.raw",
+          "20160630_QEp7_JRW_SA_L_Q83.raw",
+          "20160630_QEp7_JRW_SA_L_Q84.raw",
+          "20160630_QEp7_JRW_SA_L_Q85.raw",
+          "20160630_QEp7_JRW_SA_L_Q86.raw",
+          "20160630_QEp7_JRW_SA_L_Q87.raw",
+          "20160630_QEp7_JRW_SA_L_Q88.raw",
+          "20160630_QEp7_JRW_SA_L_Q89.raw",
+          "20160630_QEp7_JRW_SA_L_Q90.raw",
+          "20160630_QEp7_JRW_SA_L_Q91.raw",
+          "20160630_QEp7_JRW_SA_L_Q92.raw",
+          "20160630_QEp7_JRW_SA_L_Q93.raw",
+          "20160630_QEp7_JRW_SA_L_Q94.raw",
+          "20160630_QEp7_JRW_SA_L_Q95.raw",
+          "20160630_QEp7_JRW_SA_L_Q96.raw",
+          "20160630_QEp7_JRW_SA_L_Q97_160711090557.raw",
+          "20160630_QEp7_JRW_SA_L_Q98.raw",
+          "20160630_QEp7_JRW_SA_L_Q99.raw",
+          "20160630_QEp7_JRW_SA_T_Q100.raw",
+          "20160630_QEp7_JRW_SA_T_Q101.raw",
+          "20160630_QEp7_JRW_SA_T_Q102.raw",
+          "20160630_QEp7_JRW_SA_T_Q103.raw",
+          "20160630_QEp7_JRW_SA_T_Q104.raw",
+          "20160630_QEp7_JRW_SA_T_Q105.raw",
+          "20160630_QEp7_JRW_SA_T_Q106.raw",
+          "20160630_QEp7_JRW_SA_T_Q107.raw",
+          "20160630_QEp7_JRW_SA_T_Q108.raw",
+          "20160630_QEp7_JRW_SA_T_Q109.raw",
+          "20160630_QEp7_JRW_SA_T_Q110.raw",
+          "20160630_QEp7_JRW_SA_T_Q111.raw",
+          "20160630_QEp7_JRW_SA_T_Q76.raw",
+          "20160630_QEp7_JRW_SA_T_Q77.raw",
+          "20160630_QEp7_JRW_SA_T_Q78.raw",
+          "20160630_QEp7_JRW_SA_T_Q79.raw",
+          "20160630_QEp7_JRW_SA_T_Q80.raw",
+          "20160630_QEp7_JRW_SA_T_Q81.raw",
+          "20160630_QEp7_JRW_SA_T_Q82.raw",
+          "20160630_QEp7_JRW_SA_T_Q83.raw",
+          "20160630_QEp7_JRW_SA_T_Q84.raw",
+          "20160630_QEp7_JRW_SA_T_Q85.raw",
+          "20160630_QEp7_JRW_SA_T_Q86.raw",
+          "20160630_QEp7_JRW_SA_T_Q87.raw",
+          "20160630_QEp7_JRW_SA_T_Q88.raw",
+          "20160630_QEp7_JRW_SA_T_Q89.raw",
+          "20160630_QEp7_JRW_SA_T_Q90.raw",
+          "20160630_QEp7_JRW_SA_T_Q91.raw",
+          "20160630_QEp7_JRW_SA_T_Q92.raw",
+          "20160630_QEp7_JRW_SA_T_Q93.raw",
+          "20160630_QEp7_JRW_SA_T_Q94.raw",
+          "20160630_QEp7_JRW_SA_T_Q95.raw",
+          "20160630_QEp7_JRW_SA_T_Q96.raw",
+          "20160630_QEp7_JRW_SA_T_Q97.raw",
+          "20160630_QEp7_JRW_SA_T_Q98.raw",
+          "20160630_QEp7_JRW_SA_T_Q99.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-3"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 72
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Trypsin;AC=MS:1001251",
+            "cells": 36
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "not applicable",
+            "cells": 36
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:29Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "011ec49611ff3e0fdc7c55474ea27d048bd4838178af11f79861948db65dc918",
+      "sha256_after": "011ec49611ff3e0fdc7c55474ea27d048bd4838178af11f79861948db65dc918",
+      "evidence_sha256": "1cfcc38f4973f515093c99686c5d0d24e92440171153a591ddf9af63cfa34d44",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

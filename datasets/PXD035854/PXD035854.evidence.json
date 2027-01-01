@@ -28,6 +28,11 @@
       "id": "pride-record",
       "kind": "repository",
       "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD035854"
+    },
+    {
+      "id": "pmc9974866",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC9974866"
     }
   ],
   "claims": [
@@ -72,9 +77,10 @@
       "location": "comment[cleavage agent details] rows 1-59",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc9974866",
+        "pride-record"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD035854 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC9974866) states for the immunoprecipitated biopsy samples: \"Peptides were produced through trypsin digestion of the immune complexes adhered to protein G beads post-immunoprecipitation\", with data-dependent acquisition \"for the 59 case cohort\", which matches the 59 raw files. The deposited combined/txt/summary.txt (in combined.zip) gives Enzyme \"Trypsin/P\" for all 59 raw files."
     },
     {
       "id": "c6",

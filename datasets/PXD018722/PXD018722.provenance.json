@@ -174,6 +174,93 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "0796b5ba6599103174a51f8f84f1c1a22bdb72d460907f3b91e1375609317184",
+      "sha256_after": "f588dc012abc69fd24d784b072bef2f15acae18221fbad7333a11079361f25af",
+      "evidence_sha256": "2f495eaa57a4d91329030594ab50f75fb49bb2cac490192d25aad490eb398895",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 31,
+        "runs": [
+          "Seq61406_HFX.raw",
+          "Seq61407_HFX.raw",
+          "Seq61408_HFX.raw",
+          "Seq61409_HFX.raw",
+          "Seq61410_HFX.raw",
+          "Seq61411_HFX.raw",
+          "Seq61412_QE3.raw",
+          "Seq61413_QE3.raw",
+          "Seq61414_QE3.raw",
+          "Seq61415_QE3.raw",
+          "Seq61416_QE3.raw",
+          "Seq61417_QE3.raw",
+          "Seq61418_QE3.raw",
+          "Seq61419_QE3.raw",
+          "Seq61420_QE3.raw",
+          "Seq61421_QE3.raw",
+          "Seq62249_QE3.raw",
+          "Seq62250_QE3.raw",
+          "Seq62251_QE3.raw",
+          "Seq62252_QE3.raw",
+          "Seq62253_QE3_b.raw",
+          "Seq62254_QE3.raw",
+          "Seq62255_QE3.raw",
+          "Seq62256_QE3.raw",
+          "Seq62257_QE3.raw",
+          "Seq64455_QE3.raw",
+          "Seq64456_QE3.raw",
+          "Seq64457_QE3.raw",
+          "Seq64458_QE3.raw",
+          "Seq64459_QE3.raw",
+          "Seq64460_QE3.raw"
+        ],
+        "reason": {
+          "claim": "c6"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "not applicable",
+            "cells": 31
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:30Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "f588dc012abc69fd24d784b072bef2f15acae18221fbad7333a11079361f25af",
+      "sha256_after": "f588dc012abc69fd24d784b072bef2f15acae18221fbad7333a11079361f25af",
+      "evidence_sha256": "2f495eaa57a4d91329030594ab50f75fb49bb2cac490192d25aad490eb398895",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

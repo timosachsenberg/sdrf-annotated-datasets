@@ -18,6 +18,16 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc12731200",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12731200"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD063444"
     }
   ],
   "claims": [
@@ -53,9 +63,11 @@
       "location": "comment[cleavage agent details] rows 1-37",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc12731200",
+        "search"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD063444 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Not confirmed: no accessible source names the enzyme. The PRIDE record and the paper (PMC12731200) state only \"Samples were digested following a filter-aided sample preparation (FASP) protocol\", citing the FASP publication (PMID 19377485), whose abstract names no enzyme and whose full text was not accessible. The PEAKS search description gives no enzyme, and the deposited PEAKS ANOVA table is a protein table without peptide sequences or search settings."
     },
     {
       "id": "c5",

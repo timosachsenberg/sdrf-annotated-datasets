@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD026726/PXD026726.sdrf.tsv",
-  "artifact_sha256": "ad3b147be0d25e12139f6fed88b1dd4e4922a2391d9441543cc4395aa06afa6c",
+  "artifact_sha256": "79f93db2f7fe9eabb7d10a9c56927c5bb47dd1a6484eccc347037ae7f39f1fb6",
   "dataset": "PXD026726",
   "sources": [
     {
@@ -69,12 +69,36 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-126",
+      "location": "comment[cleavage agent details] rows 1-63",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc8392495",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD026726 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"MED FASP with consecutive digestion using LysC and trypsin\". The publication (PMC8392495) states: \"proteins were consecutively digested overnight with endoproteinase Lys-C (Wako Chemicals, Neuss, Germany) and then with trypsin (Promega, Madison, WI, USA) for 3 h.\" The two digests were measured separately. The deposited summary.txt (txt.zip) states Enzyme = \"LysC/P\" for all 63 runs with _SA_L_JJ in the name."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 64-126",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "pmc8392495",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"MED FASP with consecutive digestion using LysC and trypsin\". The publication (PMC8392495) states: \"proteins were consecutively digested overnight with endoproteinase Lys-C (Wako Chemicals, Neuss, Germany) and then with trypsin (Promega, Madison, WI, USA) for 3 h.\" These 63 runs (_SA_T_JJ in the name) are the trypsin digests made after the Lys-C step; the deposited summary.txt (txt.zip) states Enzyme = \"Trypsin/P\" for all of them."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] (second column) rows 64-126",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "pmc8392495",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"MED FASP with consecutive digestion using LysC and trypsin\". The publication (PMC8392495) states: \"proteins were consecutively digested overnight with endoproteinase Lys-C (Wako Chemicals, Neuss, Germany) and then with trypsin (Promega, Madison, WI, USA) for 3 h.\" These 63 runs (_SA_T_JJ in the name) are the trypsin digests made after the Lys-C step; the deposited summary.txt (txt.zip) states Enzyme = \"Trypsin/P\" for all of them."
     },
     {
       "id": "c6",

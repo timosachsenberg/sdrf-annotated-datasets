@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD068766/PXD068766.sdrf.tsv",
-  "artifact_sha256": "7deae83b63095f8b08bc7cb421c34335543c2f2f31baf4b991a889e8ed7cc4c8",
+  "artifact_sha256": "6c78c4fb37882ef169d15fd24e17381413fb3c3e05cefc300c17841b328efadd",
   "dataset": "PXD068766",
   "sources": [
     {
@@ -96,12 +96,31 @@
     },
     {
       "id": "c8",
-      "location": "comment[cleavage agent details] rows 1-101",
+      "location": "comment[cleavage agent details] rows 1-68, 72-101",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pmc13334448"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD068766 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC13334448), which names PXD068766, states: \"Proteolysis was performed with LysC, 2 hours, 37 °C (900 rpm) followed by Trypsin, 18 hours, 37 °C (900 rpm).\" For another set of EV and cell lysate samples it gives \"50 mM Ammonium Bicarbonate, 1 : 50 TrypLysC, 18 hours, 37 °C\", so both protocols use the same two enzymes."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-68, 72-101",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pmc13334448"
+      ],
+      "evidence": "The publication of this dataset (PMC13334448), which names PXD068766, states: \"Proteolysis was performed with LysC, 2 hours, 37 °C (900 rpm) followed by Trypsin, 18 hours, 37 °C (900 rpm).\" For another set of EV and cell lysate samples it gives \"50 mM Ammonium Bicarbonate, 1 : 50 TrypLysC, 18 hours, 37 °C\", so both protocols use the same two enzymes."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] rows 69-71",
+      "value": "not applicable",
+      "source_ids": [
+        "pride",
+        "pmc13334448"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. By their names (FAIMS_Blank_5ul) these three runs are blank injections without a protein sample; the publication (PMC13334448) describes digestion only for ascites, non-captured and EV fractions and for cell lysates."
     },
     {
       "id": "c9",

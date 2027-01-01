@@ -69,7 +69,7 @@
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD023975 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE record states for the Comet search: \"trypsin as proteolytic enzyme with full specificity\". The accessible sources do not name the digestion enzyme: the sample protocol only says \"In-gel proteolytic digestion and peptide extraction were performed as described\", and the full text of the publication (PMID 34044169) is not openly available."
     },
     {
       "id": "c6",

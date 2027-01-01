@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD059313"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-3",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "search"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD059313 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; PRIDE states for the DIA-NN search: \"Trypsin/P was specified as cleavage enzyme allowing up to xx missing cleavages.\" The accessible sources do not name the digestion enzyme: the sample protocol ends with protein extraction and concentration measurement, and no publication was found. In the three deposited Results archives (report.tsv) 99.6 to 99.7 % of the identified peptide sequences end in K or R."
     },
     {
       "id": "c6",

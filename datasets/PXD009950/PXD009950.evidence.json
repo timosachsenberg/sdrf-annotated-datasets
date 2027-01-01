@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD009950/PXD009950.sdrf.tsv",
-  "artifact_sha256": "179051500e5d0379b1c29eff05bac8471231f2b48dbca195876044c9f420a6c0",
+  "artifact_sha256": "58f096e5171cf67fdff9f104329f79e0c0fa93a2afeb96806ed5bfc51b950e03",
   "dataset": "PXD009950",
   "sources": [
     {
@@ -56,11 +56,12 @@
     {
       "id": "c4",
       "location": "comment[cleavage agent details] rows 1-10",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "value": "not applicable",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD009950 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. No protease digestion for MS is described: the digests are the reactions under study. PRIDE sample processing protocol: \"Hemoglobin and serum albumin samples were digested with purified enzymes or whole Porphyromonas gingivalis cells in the presence or absence of GlyGly. Digests were cleaned up by solid phase extraction (SepPak C-18) and analysed by LC-MS/MS\". The studied proteases are the gingipains Kgp, RgpA and RgpB. The PRIDE description also mentions \"trypsin-digested controls\"; no deposited file or legend marks a run as such a control, so it cannot be excluded that one of the 10 runs is a control reaction."
     },
     {
       "id": "c5",

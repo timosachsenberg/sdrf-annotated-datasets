@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD018005/PXD018005.sdrf.tsv",
-  "artifact_sha256": "0eee597eca7451fa19e709fe52278fdb8f75958b5f86619e7b24484b83e3ce67",
+  "artifact_sha256": "ae4a53ab5dadfe52da707d6bb0797a8c805f5fcc8092d76208b87a1a60f480c1",
   "dataset": "PXD018005",
   "sources": [
     {
@@ -28,6 +28,11 @@
       "id": "pride-record",
       "kind": "repository",
       "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD018005"
+    },
+    {
+      "id": "pmc8759595",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC8759595"
     }
   ],
   "claims": [
@@ -69,12 +74,25 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-8",
+      "location": "comment[cleavage agent details] rows 1, 3, 5, 7",
+      "value": "NT=Thermolysin;AC=MS:1003979",
+      "source_ids": [
+        "pride",
+        "files",
+        "pmc8759595"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"Proteins were either digested on-bead with sequencing grade trypsin (1:50) (Promega, Walldorf, Germany) for 4 h at 800 rpm or 42°C or thermolysine (1:50)\". Runs were assigned from the deposited searches: searchGUI_input.txt of the search ACBD5_thermolys (\"Thermolysin, Specific, 4 missed cleavages.\") lists exactly these four runs, and their mzid files give Enzyme \"None\". Few of their peptides end in K or R (for example 80 of 426 in 022902 and 31 of 204 in 023587)."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 2, 4, 6, 8",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files",
+        "pmc8759595"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD018005 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"Proteins were either digested on-bead with sequencing grade trypsin (1:50) (Promega, Walldorf, Germany) for 4 h at 800 rpm or 42°C or thermolysine (1:50)\". These four runs are not in the deposited thermolysin search. The mzid files of 022903, 022920 and 023588 name Trypsin, and 2160 of 2173, 60 of 61 and 1399 of 1408 peptides end in K or R. For 023611 the mzid gives \"None\", but its Mascot .dat file has CLE=Trypsin, and all three peptides with a score of at least 35 there end in K or R."
     },
     {
       "id": "c6",

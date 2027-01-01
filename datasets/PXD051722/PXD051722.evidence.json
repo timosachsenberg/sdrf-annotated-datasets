@@ -18,6 +18,16 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD051722"
+    },
+    {
+      "id": "pmc12461424",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12461424"
     }
   ],
   "claims": [
@@ -62,9 +72,11 @@
       "location": "comment[cleavage agent details] rows 1-7",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "search",
+        "pride",
+        "pmc12461424"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD051722 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; all seven deposited mzid files, one per run, give <Enzyme id=\"Trypsin\" missedCleavages=\"2\">. The accessible sources do not name the digestion enzyme: PRIDE and the publication (PMC12461424) only say that digestion \"was carried out by S-Trap sample processing technology\" and that samples were \"digested overnight at 37\". The trypsin named in the publication detaches cells from a well plate and is not evidence for this step."
     },
     {
       "id": "c6",

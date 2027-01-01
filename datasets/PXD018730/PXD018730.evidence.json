@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc7661135",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC7661135"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-24",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc7661135",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD018730 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC7661135), which cites PXD018730, states: \"Proteins were sliced and in-gel digested overnight with trypsin (Promega, Madison, WI, USA).\" The deposited file EXPERIMENTALPROCEDURES.docx says the same: \"All bands were sliced and in-gel digested overnight with trypsin (Promega, Madison, WI, USA).\""
     },
     {
       "id": "c6",

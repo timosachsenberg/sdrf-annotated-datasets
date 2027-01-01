@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc11191273",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC11191273"
     }
   ],
   "claims": [
@@ -62,9 +67,9 @@
       "location": "comment[cleavage agent details] rows 1-14",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc11191273"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD036642 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the publication of this dataset (PMC11191273), which names PXD036642, states for the MaxQuant search: \"Trypsin/P was specified as cleavage enzyme allowing up to 4 missing cleavages.\" The accessible sources do not name the digestion enzyme: the paper describes lysis and protein quantification and then the analysis of \"The peptides\" without a digestion step, and the PRIDE record names no enzyme."
     },
     {
       "id": "c6",

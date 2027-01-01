@@ -134,6 +134,79 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:19Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "a3c6dd62cd60db9e3eb9b442e0b6a2aaa6f0a986156e652c76ba73722e3eddaf",
+      "sha256_after": "3d98c9d5cb0b4b4f475afebdd63c5d784b6426b0f6bb98da7a454a15c2bd2676",
+      "evidence_sha256": "4c1cea395e09587293fdb027f2b3a6154fd45bb7aa6c69f0db5b48dd2acd8ef4",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 8,
+        "runs": [
+          "2021-09-13_MS_GG_Proteomics_Urine_KO_01.raw",
+          "2021-09-13_MS_GG_Proteomics_Urine_KO_02.raw",
+          "2021-09-13_MS_GG_Proteomics_Urine_KO_03.raw",
+          "2021-09-13_MS_GG_Proteomics_Urine_KO_04.raw",
+          "2021-09-13_MS_GG_Proteomics_Urine_WT_01.raw",
+          "2021-09-13_MS_GG_Proteomics_Urine_WT_02.raw",
+          "2021-09-13_MS_GG_Proteomics_Urine_WT_03.raw",
+          "2021-09-13_MS_GG_Proteomics_Urine_WT_04.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 8
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:32Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "3d98c9d5cb0b4b4f475afebdd63c5d784b6426b0f6bb98da7a454a15c2bd2676",
+      "sha256_after": "3d98c9d5cb0b4b4f475afebdd63c5d784b6426b0f6bb98da7a454a15c2bd2676",
+      "evidence_sha256": "4c1cea395e09587293fdb027f2b3a6154fd45bb7aa6c69f0db5b48dd2acd8ef4",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD005744/PXD005744.sdrf.tsv",
-  "artifact_sha256": "d9640c2345fa6fe1ce2e82caeac139e26a4161ea17ad393b3ca36197480edad3",
+  "artifact_sha256": "fdaec43a65e51bb02e27cfff44c42fd9cf5cd7cd48696704cdaa44c1f6e42443",
   "dataset": "PXD005744",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc6063931",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC6063931"
     }
   ],
   "claims": [
@@ -51,11 +56,32 @@
     {
       "id": "c4",
       "location": "comment[cleavage agent details] rows 1",
-      "value": "NT=unspecific cleavage;AC=MS:1001956",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc6063931",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD005744 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC6063931), which names PXD005744, states: \"The MELD consists in two parallel 2 h digestions both using an optimized protease mixture. The mixtures are composed of the same proteases (Trypsin, Chymotrypsin and GluC) but in different relative quantities.\" The two digests were pooled before LC-MS/MS, so the single run contains all three enzymes. PRIDE says only \"Optimized multi-enzymatic digestion\"."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1",
+      "value": "NT=Chymotrypsin;AC=MS:1001306",
+      "source_ids": [
+        "pmc6063931",
+        "pride"
+      ],
+      "evidence": "The publication (PMC6063931), which names PXD005744, states: \"The MELD consists in two parallel 2 h digestions both using an optimized protease mixture. The mixtures are composed of the same proteases (Trypsin, Chymotrypsin and GluC) but in different relative quantities.\" The two digests were pooled before LC-MS/MS, so the single run contains all three enzymes. PRIDE says only \"Optimized multi-enzymatic digestion\"."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] (third column) rows 1",
+      "value": "NT=glutamyl endopeptidase;AC=MS:1001917",
+      "source_ids": [
+        "pmc6063931",
+        "pride"
+      ],
+      "evidence": "The publication (PMC6063931), which names PXD005744, states: \"The MELD consists in two parallel 2 h digestions both using an optimized protease mixture. The mixtures are composed of the same proteases (Trypsin, Chymotrypsin and GluC) but in different relative quantities.\" The two digests were pooled before LC-MS/MS, so the single run contains all three enzymes. PRIDE says only \"Optimized multi-enzymatic digestion\"."
     },
     {
       "id": "c5",

@@ -63,9 +63,9 @@
       "location": "comment[cleavage agent details] rows 1-70",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc7411631"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD018511 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC7411631), which names this accession, states for the automated FASP protocol that proteins were reduced, alkylated \"and digested with trypsin at an enzyme: protein ratio of 1:50 (w/w) (37 °C, 18 h)\". All 70 deposited fractions come from this one digest. The PRIDE project record says only \"Sample preparation: FASP\"."
     },
     {
       "id": "c5",

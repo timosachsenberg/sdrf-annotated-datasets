@@ -23,6 +23,16 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD036468 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc10200066",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10200066"
+    },
+    {
+      "id": "pmc7667684",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC7667684"
     }
   ],
   "claims": [
@@ -76,9 +86,20 @@
       "location": "comment[cleavage agent details] rows 1-449",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pmc10200066",
+        "pmc7667684"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD036468 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC10200066), which cites PXD036468, states for the pre-DRE samples: \"We added 10 µg Lys-C and 10 µg Trypsin for urinary protein digestion of each sample.\" For post-DRE samples it refers to earlier work of the group; that cited protocol (PMC7667684) states: \"Proteins were digested (1:40 enzyme/protein) by Lys-C for one hour (30 cycles) followed by trypsin digestion for another six hours\". Both enzymes therefore apply to every run."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-449",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pmc10200066",
+        "pmc7667684"
+      ],
+      "evidence": "The publication (PMC10200066), which cites PXD036468, states for the pre-DRE samples: \"We added 10 µg Lys-C and 10 µg Trypsin for urinary protein digestion of each sample.\" For post-DRE samples it refers to earlier work of the group; that cited protocol (PMC7667684) states: \"Proteins were digested (1:40 enzyme/protein) by Lys-C for one hour (30 cycles) followed by trypsin digestion for another six hours\". Both enzymes therefore apply to every run."
     },
     {
       "id": "c7",

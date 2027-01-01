@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD045085/PXD045085.sdrf.tsv",
-  "artifact_sha256": "836f734acb215327cf81503d6035808bfaf290e00fef1dd6f28abda625522180",
+  "artifact_sha256": "e712d091336b15e9d3c58eae27d13ffd24d72ed6452bb3da4d5024258f1fb167",
   "dataset": "PXD045085",
   "sources": [
     {
@@ -59,12 +59,33 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-64",
+      "location": "comment[cleavage agent details] rows 1-32",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD045085 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: proteins were digested by a modified FASP procedure \"resulting in two fractions after sequential proteolysis with first Lys-C (Wako Chemicals) followed by trypsin (Promega)\". The two fractions were measured separately. The deposited rawfile_sample_grouping_overview.xlsx lists the 32 runs GRF7778* in the column \"raw file LysC\", so these are the Lys-C fractions."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 33-64",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "The deposited rawfile_sample_grouping_overview.xlsx lists the 32 runs GRF7779* in the column \"raw file trypsin\". They are the second fraction of the consecutive FASP digest (PRIDE sample processing protocol: \"sequential proteolysis with first Lys-C (Wako Chemicals) followed by trypsin (Promega)\"), so this protein had been treated with both enzymes. The submitters searched the fractions with \"enzyme trypsin or Lys-C, respectively\"."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] (second column) rows 33-64",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "The deposited rawfile_sample_grouping_overview.xlsx lists the 32 runs GRF7779* in the column \"raw file trypsin\". They are the second fraction of the consecutive FASP digest (PRIDE sample processing protocol: \"sequential proteolysis with first Lys-C (Wako Chemicals) followed by trypsin (Promega)\"), so this protein had been treated with both enzymes. The submitters searched the fractions with \"enzyme trypsin or Lys-C, respectively\"."
     },
     {
       "id": "c6",

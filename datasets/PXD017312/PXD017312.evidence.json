@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD017312/PXD017312.sdrf.tsv",
-  "artifact_sha256": "1d44deb07eaa772f3dd7afbe09ea435ea02c2d4173a8eff8702a40b290745389",
+  "artifact_sha256": "32d1cea358a7db79d11a0d936a769dd7586764e9ad27c59c99502d35b911d986",
   "dataset": "PXD017312",
   "sources": [
     {
@@ -18,6 +18,21 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "src-www-ebi-ac-uk-pride-archive-projects-pxd",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD001468"
+    },
+    {
+      "id": "pmc4515955",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4515955"
+    },
+    {
+      "id": "pmc7483226",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC7483226"
     }
   ],
   "claims": [
@@ -60,11 +75,26 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-24",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "src-www-ebi-ac-uk-pride-archive-projects-pxd",
+        "pmc4515955",
+        "pmc7483226"
+      ],
+      "evidence": "Taken from the original dataset of this re-analysis. PRIDE sample processing protocol: \"The mass spectrum data files were downloaded in mzXML format from PRIDE, PXD001468.\" The PRIDE protocol of PXD001468 states: \"Protein pellets from HEK293 cells were resuspended in 4 M urea, which was then digested overnight at room temperature with Lys-C (1:200 enzyme to protein ratio) followed by dilution to 1.5M urea and 4 hour digestion with trypsin (1:200 enzyme to protein ratio).\" The publication (PMC7483226) states that \"all 24 files from a HEK293 cell proteome-wide dataset\" were used, so the Lys-C-only mouse samples of PXD001468 are not included."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-24",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "src-www-ebi-ac-uk-pride-archive-projects-pxd",
+        "pmc4515955",
+        "pmc7483226"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD017312 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the original dataset of this re-analysis. PRIDE sample processing protocol: \"The mass spectrum data files were downloaded in mzXML format from PRIDE, PXD001468.\" The PRIDE protocol of PXD001468 states: \"Protein pellets from HEK293 cells were resuspended in 4 M urea, which was then digested overnight at room temperature with Lys-C (1:200 enzyme to protein ratio) followed by dilution to 1.5M urea and 4 hour digestion with trypsin (1:200 enzyme to protein ratio).\" The publication (PMC7483226) states that \"all 24 files from a HEK293 cell proteome-wide dataset\" were used, so the Lys-C-only mouse samples of PXD001468 are not included."
     },
     {
       "id": "c6",

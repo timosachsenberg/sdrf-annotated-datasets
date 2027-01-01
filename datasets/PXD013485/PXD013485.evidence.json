@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD013485/PXD013485.sdrf.tsv",
-  "artifact_sha256": "99b95202e9d49de571457111e83d564f0489e2ae0cf156433c4a7e4c1b1842a6",
+  "artifact_sha256": "73a221acb2f5c8cdca079273412ce8dfd82bf7ef823d3bb5985ee971d6cad1a6",
   "dataset": "PXD013485",
   "sources": [
     {
@@ -67,9 +67,20 @@
       "location": "comment[cleavage agent details] rows 1-288",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD013485 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"50ug protein digested using trypsin/rLysC after SP3 clean-up\". rLysC is recombinant Lys-C. The deposited summary.txt lists Trypsin/P, which is the search setting. One protocol is given for the complete set of 288 samples, so the value holds for all 288 runs."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-288",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"50ug protein digested using trypsin/rLysC after SP3 clean-up\". rLysC is recombinant Lys-C. The deposited summary.txt lists Trypsin/P, which is the search setting. One protocol is given for the complete set of 288 samples, so the value holds for all 288 runs."
     },
     {
       "id": "c6",

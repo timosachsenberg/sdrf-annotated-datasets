@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD005609"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-9",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "search",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD005609 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; all nine deposited mzIdentML files name \"Trypsin\" (MS:1001251) as the enzyme, with one missed cleavage. The accessible sources do not name the digestion enzyme: the PRIDE project record describes the protein extraction, the analysis of protein spots on gels and a Mascot search of \"the masses obtained in the peptide mass fingerprint\" but not the digestion. No publication was found."
     },
     {
       "id": "c6",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD021675/PXD021675.sdrf.tsv",
-  "artifact_sha256": "4c32bfa6042427b4261c55f7a2831990899049543b844ebe56681c6ed468e9c7",
+  "artifact_sha256": "1bbded6863230bab2d4c274655c4410c0f94cd1d5f5bc8846876e4614c066b3c",
   "dataset": "PXD021675",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc7797785",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC7797785"
     }
   ],
   "claims": [
@@ -62,9 +67,11 @@
       "location": "comment[cleavage agent details] rows 1-7",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc7797785",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD021675 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"the gel spots obtained from a 2D-electrophoresis were reduced, alkylated and digested with sequencing grade trypsin (Roche Molecular Biochemicals)\". All seven deposited Mascot files state \"CLE=Trypsin\" with \"SEARCH=PMF\". The sentence in the publication (PMC7797785) on \"digestion with trypsin, chymotrypsin and LysC\" describes the TripleTOF 5600 analysis of albumin conjugates, which the paper places in PXD021727. This deposit holds the seven MALDI-TOF spectra H8 to H14."
     },
     {
       "id": "c6",
@@ -83,24 +90,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD021675 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-7",
-      "value": "NT=Chymotrypsin;AC=MS:1001306",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"After sample digestion with trypsin, chymotrypsin and LysC, collision-induced dissociation (CID) fragmentation was performed using a TripleTOF 5600 Q-TOF mass spectrometer (SCIEX) for peptide sequencing and protein matching (MASCOT)\". This establishes NT=Chymotrypsin;AC=MS:1001306.",
-      "id": "c8"
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-7",
-      "value": "NT=Lys-C;AC=MS:1001309",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"After sample digestion with trypsin, chymotrypsin and LysC, collision-induced dissociation (CID) fragmentation was performed using a TripleTOF 5600 Q-TOF mass spectrometer (SCIEX) for peptide sequencing and protein matching (MASCOT)\". This establishes NT=Lys-C;AC=MS:1001309.",
-      "id": "c9"
     }
   ],
   "limitations": [

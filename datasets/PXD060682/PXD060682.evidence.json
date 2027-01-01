@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD060682/PXD060682.sdrf.tsv",
-  "artifact_sha256": "e488ee45d2cfdee47e09e6f56ae111f84e2d23485873df55dd2d35fb638a1be6",
+  "artifact_sha256": "4cf012123196aedd4188d69d78d65dc2d910ebed49a54a6cb3f7ff466a7fa717",
   "dataset": "PXD060682",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc13575134",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13575134"
     }
   ],
   "claims": [
@@ -62,9 +67,20 @@
       "location": "comment[cleavage agent details] rows 1-12",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc13575134"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD060682 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"Beads from pulldown experiments were incubated overnight at 37°C with 20 μL of 50 mM NH4HCO3 buffer containing 1 µg of sequencing-grade trypsin/Lys C mix.\" The publication (PMC13575134) states the same and names the supplier: \"sequencing-grade trypsin/Lys C mix (Promega, Madison, WI, USA)\". All samples are pulldowns or bead controls with this protocol."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-12",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "pmc13575134"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"Beads from pulldown experiments were incubated overnight at 37°C with 20 μL of 50 mM NH4HCO3 buffer containing 1 µg of sequencing-grade trypsin/Lys C mix.\" The publication (PMC13575134) states the same and names the supplier: \"sequencing-grade trypsin/Lys C mix (Promega, Madison, WI, USA)\". All samples are pulldowns or bead controls with this protocol."
     },
     {
       "id": "c6",

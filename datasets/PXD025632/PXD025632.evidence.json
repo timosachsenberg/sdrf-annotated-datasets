@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD025632/PXD025632.sdrf.tsv",
-  "artifact_sha256": "02c044c71a081e3f696e9fd1a9c5b802260db9dc9edd3ce35c16eb4c029c5fa7",
+  "artifact_sha256": "ae1c909aef52be6eb8f83354ccbcf80b49928288d9eed161fde190bc94e3a4cb",
   "dataset": "PXD025632",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc8604824",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC8604824"
     }
   ],
   "claims": [
@@ -60,11 +65,24 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-6",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files",
+        "pmc8604824"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. PRIDE sample processing protocol: \"Samples were processed using the Preomics iST sample preparation kit\", with no enzyme named; the Trypsin-EDTA in the protocol only detached the cells. The deposited proteinGroups.txt identifies the added proteases as contaminants: lysyl endopeptidase (CON__P15636, 10 peptides, score 323.31, 69 to 114 MS/MS in each of the 6 samples) and porcine trypsin (CON__P00761, 5 peptides, 5 to 10 MS/MS in each). The deposited summary.txt lists \"Trypsin/P\" as the search enzyme. All 6 runs had the same preparation."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-6",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files",
+        "pmc8604824"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD025632 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE sample processing protocol: \"Samples were processed using the Preomics iST sample preparation kit\", with no enzyme named; the Trypsin-EDTA in the protocol only detached the cells. The deposited proteinGroups.txt identifies the added proteases as contaminants: lysyl endopeptidase (CON__P15636, 10 peptides, score 323.31, 69 to 114 MS/MS in each of the 6 samples) and porcine trypsin (CON__P00761, 5 peptides, 5 to 10 MS/MS in each). The deposited summary.txt lists \"Trypsin/P\" as the search enzyme. All 6 runs had the same preparation."
     },
     {
       "id": "c6",

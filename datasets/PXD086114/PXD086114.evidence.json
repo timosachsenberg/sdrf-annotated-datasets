@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD086114"
     }
   ],
   "claims": [
@@ -53,9 +58,10 @@
       "location": "comment[cleavage agent details] rows 1-2",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "search",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD086114 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the deposited DIA-NN log report.log.txt states \"In silico digest will involve cuts at K*,R*\", which is trypsin specificity; the log does not use the name of an enzyme. The accessible sources do not name the digestion enzyme: the sample protocol in the PRIDE project record ends with the protein pellet dissolved in DB buffer and does not mention a digestion. The linked publication (10.1038/S44286-026-00474-0) was not accessible."
     },
     {
       "id": "c5",

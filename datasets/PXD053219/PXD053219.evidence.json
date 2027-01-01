@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD053219 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 53f4e9b)"
+    },
+    {
+      "id": "pmc12012171",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12012171"
     }
   ],
   "claims": [
@@ -67,9 +72,9 @@
       "location": "comment[cleavage agent details] rows 1-6",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc12012171"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD053219 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC12012171) states in its Proteomics section on IgE/DNP-BSA stimulated BMMCs: \"Sequencing-grade modified trypsin (Promega) was used to enzymatically digest the protein.\" The paper names PXD053219 as its dataset."
     },
     {
       "id": "c6",

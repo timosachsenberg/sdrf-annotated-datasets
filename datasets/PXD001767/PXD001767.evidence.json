@@ -23,6 +23,16 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD001767 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc4762628",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4762628"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD001767"
     }
   ],
   "claims": [
@@ -67,9 +77,11 @@
       "location": "comment[cleavage agent details] rows 1-234",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc4762628",
+        "pride",
+        "search"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD001767 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC4762628), which names PXD001767, states for the HBH-ubiquitin purifications on streptavidin beads: \"Proteins were reduced with 3 mm Tris(2-carboxyethyl)phosphine hydrochloride, alkylated with 10 mm chloroacetamide, and digested with trypsin (0.4 μg of Trypsin Gold, Promega).\" PRIDE describes the same step without the enzyme: \"Proteins were digested off streptavidin beads after reduction (TCEP) and alkylation (chloroacetamide)\". Six of the 18 deposited mzid files were read up to their Enzymes element, and all six give Trypsin as search setting. In the 18 deposited mztab files 92.1 to 98.4 % of the peptide sequences end in K or R."
     },
     {
       "id": "c6",

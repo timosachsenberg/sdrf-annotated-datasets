@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD019008"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-65",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "search"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD019008 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Not confirmed: no accessible source names the enzyme. The PRIDE record states: \"samples were reduced, alkylated and digested as previously described (doi:10.1016/J.JPROT.2010.06.003)\". The abstract of that cited protocol speaks only of \"protein digestion\"; its full text and that of the dataset paper (PMID 33106355) were not accessible. The deposited PLGS protein table that was opened (one of 13 csv files) has protein-level columns only, without peptide sequences or an enzyme."
     },
     {
       "id": "c6",

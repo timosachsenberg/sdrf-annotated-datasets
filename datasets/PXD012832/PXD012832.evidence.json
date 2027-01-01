@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD012832/PXD012832.sdrf.tsv",
-  "artifact_sha256": "05048a340d48b8c37914a9d387e75fd59a376bde6470f3fa7acf9df34a4fe99c",
+  "artifact_sha256": "7cbf9ef417c1e5bd4fe7e111ee336590c3b8954b18f355403aa718b71f4da67c",
   "dataset": "PXD012832",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc6565705",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC6565705"
     }
   ],
   "claims": [
@@ -68,12 +73,45 @@
     },
     {
       "id": "c6",
-      "location": "comment[cleavage agent details] rows 1-113",
+      "location": "comment[cleavage agent details] rows 1-8, 18-25, 35-42, 52-112",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "pmc6565705",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"Lysyl Endopeptidase (Wako Diagnostics) was added to lysates of 100 μg of proteins in a final enzyme/protein ratio of 1: 200 (w/w). The mixtures were then incubated at 37 °C for 4 hours. Peptides were then subjected to the digestion by trypsin in a final enzyme/protein ratio of 1: 50 (w/w) for 12h at 37 °C.\" The publication (PMC6565705) gives the same steps. Applies to the 85 Celspik runs. The deposited Sample_Names.xlsx lists 84 of them as bacterial samples; 004_Celspik8_PRM_B19.raw is missing from that list and is assigned by its name, which follows the other Celspik8 runs."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-8, 18-25, 35-42, 52-112",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc6565705",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD012832 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"Lysyl Endopeptidase (Wako Diagnostics) was added to lysates of 100 μg of proteins in a final enzyme/protein ratio of 1: 200 (w/w). The mixtures were then incubated at 37 °C for 4 hours. Peptides were then subjected to the digestion by trypsin in a final enzyme/protein ratio of 1: 50 (w/w) for 12h at 37 °C.\" The publication (PMC6565705) gives the same steps. Applies to the 85 Celspik runs. The deposited Sample_Names.xlsx lists 84 of them as bacterial samples; 004_Celspik8_PRM_B19.raw is missing from that list and is assigned by its name, which follows the other Celspik8 runs."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] rows 9-17, 26-34, 43-51",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pmc6565705",
+        "files"
+      ],
+      "evidence": "The publication (PMC6565705) states for the synthetic quantified peptides with a cleavable C-terminal tag (SpikeTides_TQ): \"The mixture was then digested with trypsin for 12 h at 37 °C.\" Lys-C is not named for this step. The deposited Sample_Names.xlsx lists the 27 pepQUAN runs as \"SpikeMix 1+SpikeMix 2+ 129 SpikeTides ™_TQ peptides\" for \"peptide concentration determination\"."
+    },
+    {
+      "id": "cleavage-agent-4",
+      "location": "comment[cleavage agent details] rows 113",
+      "value": "not applicable",
+      "source_ids": [
+        "files",
+        "pmc6565705"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. C16_001_SpikeMix-02.raw is missing from Sample_Names.xlsx; by its name and its export folder \"TestSpikeeMix-19072016\" it is a test of the synthetic heavy SpikeMix peptides, which are bought as finished peptides and need no digestion. In the deposited mzid most first-rank matches above threshold carry heavy arginine (+10.008) or heavy lysine (+8.014) at the C-terminus."
     },
     {
       "id": "c7",

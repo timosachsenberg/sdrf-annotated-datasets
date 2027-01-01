@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD075844/PXD075844.sdrf.tsv",
-  "artifact_sha256": "d37165b86580b366ae83e969d69675c04f335a3824c24b1ec6d79b871795f61a",
+  "artifact_sha256": "b7c8367246da08f308bab2f7ba50f54eb4a6aba88d4d5e4c2aa8f6b675e48585",
   "dataset": "PXD075844",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc10289631",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10289631"
     }
   ],
   "claims": [
@@ -60,11 +65,13 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-34",
-      "value": "not applicable",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc10289631",
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD075844 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE names no enzyme: the protocol is \"fully described in a previous paper (DOI: 10.1097/HS9.0000000000000901.)\", followed by reduction, alkylation and digestion into peptides. That paper (PMC10289631) states: \"Eluted bead-free proteins were alkylated by incubating the samples with iodoacetamide (Sigma-Aldrich) and were subsequently subjected to digestion using trypsin (Promega, Madison, WI)\". All 24 deposited Spectrum Mill tables (DDA and DIA, GSC-1 to GSC-6) give the enzyme as \"Trypsin\" in every row."
     },
     {
       "id": "c6",

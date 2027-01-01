@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD058061"
     }
   ],
   "claims": [
@@ -53,9 +58,11 @@
       "location": "comment[cleavage agent details] rows 1-3",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "search",
+        "files",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD058061 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. The PRIDE record says \"proteins were digested with mass spectrometry-grade AspN protease\", but the data contradict this. The mzIdentML files of runs C and E set \"Trypsin\" and hold 2153 and 2119 matches with XCorr above 2.5; ENO1 peptides with uncut internal Asp such as FTASAGIQVVGDDLTVTNPK occur 102 times in run E. hypoxia.raw has no spectrum-level search result; in its last 70 MB, precursor masses match 71% of ENO1 tryptic peptide ions (shuffled sequences 48%) but 40% of Asp-N ions (41%)."
     },
     {
       "id": "c5",

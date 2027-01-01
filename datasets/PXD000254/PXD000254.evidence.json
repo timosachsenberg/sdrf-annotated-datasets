@@ -78,7 +78,7 @@
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD000254 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE project record lists for the Andromeda search \"full tryptic specificity, up to two missed cleavage sites\". The accessible sources do not name the digestion enzyme: the sample processing protocol of the record is \"Not available\", and the full text of the publication (PMID 23975139) was not accessible. The deposited search archives were not opened."
     },
     {
       "id": "c7",

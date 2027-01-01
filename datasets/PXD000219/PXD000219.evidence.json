@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD000219/PXD000219.sdrf.tsv",
-  "artifact_sha256": "dbc3ffdd9db39eb48677b77a57f54cb399fc1cfc45cccf7125a2765cf47e9f82",
+  "artifact_sha256": "f502a7f6125c60c46cdf6ee66c357a4aa7092d6314b3f690a9a26b7d86f411d6",
   "dataset": "PXD000219",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc3790303",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC3790303"
     }
   ],
   "claims": [
@@ -62,9 +67,20 @@
       "location": "comment[cleavage agent details] rows 1-36",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc3790303",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD000219 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication linked in the PRIDE record (PMC3790303) states for the infected HeLa lysates: \"Lys-C endopeptidase (Wako, Osaka, Japan) was added to a final enzyme/protein ratio of 1:200 (w/w) and incubated for 4 h at 37 °C\", and then \"digested overnight at 37 °C with sequencing-grade modified trypsin (Promega, Madison, WI)\". This is the only digest described; the phosphopeptides were enriched from it afterwards, and the paper also reports \"not enriched samples\" for the protein abundances."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-36",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pmc3790303",
+        "pride"
+      ],
+      "evidence": "The publication linked in the PRIDE record (PMC3790303) states for the infected HeLa lysates: \"Lys-C endopeptidase (Wako, Osaka, Japan) was added to a final enzyme/protein ratio of 1:200 (w/w) and incubated for 4 h at 37 °C\", and then \"digested overnight at 37 °C with sequencing-grade modified trypsin (Promega, Madison, WI)\". This is the only digest described; the phosphopeptides were enriched from it afterwards, and the paper also reports \"not enriched samples\" for the protein abundances."
     },
     {
       "id": "c6",

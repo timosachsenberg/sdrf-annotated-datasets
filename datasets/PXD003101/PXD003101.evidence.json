@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD003101/PXD003101.sdrf.tsv",
-  "artifact_sha256": "0608c7b1c08f4a4c5d311cbfc838f3a532cd4c1ba14d5e4a176c3b0a6819d838",
+  "artifact_sha256": "031c3a3aeb17cdaf90695f0ff477ac02b9d00ef5d88f314fbac8e5d561cfa460",
   "dataset": "PXD003101",
   "sources": [
     {
@@ -60,11 +60,12 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-15",
-      "value": "not applicable",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD003101 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the protocol does not name the enzyme. PRIDE sample processing protocol: \"the protein extract was digested using the FASP protocol with certain adjustment\". The deposited ProteinPilot file 20141105_XY_yeast_MutAnalysis_TH_orf_trans_all_modif_mutFocus.group (stored with the two half-bytes of each byte swapped) states \"<UI_DIGESTION>Trypsin</UI_DIGESTION>\" in all 24 search blocks in its first 5.6 MB, which name the input files 20130823_xiongy_fenji_1 to _6.wiff. The 15 runs are fractions of one digest."
     },
     {
       "id": "c6",

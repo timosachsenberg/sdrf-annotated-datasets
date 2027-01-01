@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD005222/PXD005222.sdrf.tsv",
-  "artifact_sha256": "7f2e50fad7dfb059bbaafb262e28680c3dc4a4217f89de4274663bad7946aa71",
+  "artifact_sha256": "d4e9190f1903ad38343ccf17d174ee9054b5e63ca2e7974a69dcf2e39a6096f6",
   "dataset": "PXD005222",
   "sources": [
     {
@@ -59,12 +59,23 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-12",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "location": "comment[cleavage agent details] rows 7-12",
+      "value": "not applicable",
       "source_ids": [
+        "files",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD005222 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. The 6 runs named AngII are targeted measurements of an angiotensin II standard, a peptide that needs no digestion. The deposited *MRMSearch.txt file of each run states \"Experiment type: Targeted MRM Analysis\" and \"Targeted Peptide: Angiotensin II (Sequence: DRVYIHPF), 2+ charge state\". PRIDE project description: \"CE-nanoESI-HRMS allowed us to detect 260 zmol angiotensin II (lower limit of detection)\"."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 1-6",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"The issue was isolated, lysed, reduced, alkylated, purified (acetone precipitation), and trypsin-digested.\" This applies to the 6 mouse cortex runs (file names with NoDMSO or 5pcDMSO). The deposited MaxQuant summary.txt files of five of these runs were read and state the enzyme \"Trypsin/P\"."
     },
     {
       "id": "c6",

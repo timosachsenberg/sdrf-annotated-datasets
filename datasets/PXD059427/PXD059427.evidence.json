@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD059427/PXD059427.sdrf.tsv",
-  "artifact_sha256": "f60a41d26fbec6cabb71ba0c6d2fb7780ab036f66625ed62e6d63508f731fe8a",
+  "artifact_sha256": "2def79293ba6fe35cdbe462e184101d7ad1014dae1e8169bed1106f3dfb15333",
   "dataset": "PXD059427",
   "sources": [
     {
@@ -28,6 +28,11 @@
       "id": "pride-record",
       "kind": "repository",
       "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD059427"
+    },
+    {
+      "id": "pmc12340942",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12340942"
     }
   ],
   "claims": [
@@ -60,12 +65,80 @@
     },
     {
       "id": "c4",
-      "location": "comment[cleavage agent details] rows 1-7",
+      "location": "comment[cleavage agent details] rows 1",
+      "value": "NT=Thermolysin;AC=MS:1003979",
+      "source_ids": [
+        "pride",
+        "pmc12340942",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"3 μg sample was then digested by one of the following proteases trypsin, chymotrypsin, α-lytic protease, thermolysin, elastase, gluC, lysC and lysN\". Each run therefore received one enzyme, assigned here by the file name (TL = thermolysin). The deposited PEAKS de novo table supports this: of 854 distinct sequences with ALC of at least 85 in this run, 381 start with L, 121 with V and 102 with F."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 2",
+      "value": "NT=AlphaLP;AC=MS:1003434",
+      "source_ids": [
+        "pride",
+        "pmc12340942",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"3 μg sample was then digested by one of the following proteases trypsin, chymotrypsin, α-lytic protease, thermolysin, elastase, gluC, lysC and lysN\". Each run therefore received one enzyme, assigned here by the file name (aLP = α-lytic protease). The deposited PEAKS de novo table supports this: of 903 distinct sequences with ALC of at least 85 in this run, 642 end in S, T, V or A. The PSI-MS term AlphaLP (MS:1003434) has the exact synonym \"alpha-lytic protease\"."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] rows 3",
+      "value": "NT=Chymotrypsin;AC=MS:1001306",
+      "source_ids": [
+        "pride",
+        "pmc12340942",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"3 μg sample was then digested by one of the following proteases trypsin, chymotrypsin, α-lytic protease, thermolysin, elastase, gluC, lysC and lysN\". Each run therefore received one enzyme, assigned here by the file name (chym = chymotrypsin). The deposited PEAKS de novo table supports this: of 1013 distinct sequences with ALC of at least 85 in this run, 803 end in Y, F, L or W."
+    },
+    {
+      "id": "cleavage-agent-4",
+      "location": "comment[cleavage agent details] rows 4",
+      "value": "NT=leukocyte elastase;AC=MS:1001915",
+      "source_ids": [
+        "pride",
+        "pmc12340942",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"3 μg sample was then digested by one of the following proteases trypsin, chymotrypsin, α-lytic protease, thermolysin, elastase, gluC, lysC and lysN\". Each run therefore received one enzyme, assigned here by the file name (elast = elastase). The source of the elastase is not stated; the PSI-MS elastase term is used. The deposited PEAKS de novo table fits: of 883 distinct sequences with ALC of at least 85 in this run, 551 end in L, A or V."
+    },
+    {
+      "id": "cleavage-agent-5",
+      "location": "comment[cleavage agent details] rows 5",
+      "value": "NT=Lys-N;AC=MS:1003093",
+      "source_ids": [
+        "files",
+        "pride",
+        "pmc12340942"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. PRIDE: \"digested by one of the following proteases trypsin, [...] gluC, lysC and lysN\". The file name says lysC, but the data show a Lys-N digest: in the deposited PEAKS de novo table, 487 of 813 distinct sequences of this run (ALC of at least 85) start with K, and K is not among the six most frequent last residues. In three 6 MB parts of the raw file the Lys y1 ion (m/z 147.113) was found 28 times, against 314 times in the run named lysN. The names of the two runs appear to be swapped."
+    },
+    {
+      "id": "cleavage-agent-6",
+      "location": "comment[cleavage agent details] rows 6",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "files",
+        "pride",
+        "pmc12340942"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. PRIDE: \"digested by one of the following proteases trypsin, [...] gluC, lysC and lysN\". The file name says lysN, but the data show a Lys-C digest: in the deposited PEAKS de novo table, 918 of 1016 distinct sequences of this run (ALC of at least 85) end in K and only 12 in R. In three 6 MB parts of the raw file the Lys y1 ion (m/z 147.113) was found 314 times and the Arg y1 ion (m/z 175.119) 11 times. The names of the two runs appear to be swapped."
+    },
+    {
+      "id": "cleavage-agent-7",
+      "location": "comment[cleavage agent details] rows 7",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc12340942",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD059427 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"3 μg sample was then digested by one of the following proteases trypsin, chymotrypsin, α-lytic protease, thermolysin, elastase, gluC, lysC and lysN\". Each run therefore received one enzyme, assigned here by the file name (tryp = trypsin). The deposited PEAKS de novo table supports this: of 1284 distinct sequences with ALC of at least 85 in this run, 1229 end in K or R."
     },
     {
       "id": "c5",
@@ -84,42 +157,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD059427 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-7",
-      "value": "NT=Chymotrypsin;AC=MS:1001306",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"The antibody was digested with a panel of 7 proteases in parallel (trypsin, chymotrypsin, α-lytic protease, thermolysin, elastase, lysC, and lysN) to generate overlapping peptides for the LC–MS/MS analysis, using an in-solution digestion protocol\". This establishes NT=Chymotrypsin;AC=MS:1001306.",
-      "id": "c7"
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-7",
-      "value": "NT=Glu-C;AC=MS:1001917",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"3 μg sample was then digested by one of the following proteases trypsin, chymotrypsin, α-lytic protease, thermolysin, elastase, gluC, lysC and lysN in a 1:50 ratio (w:w) in a total volume of 100 uL of 50 mM ammonium bicarbonate at 37 °C overnight\". This establishes NT=Glu-C;AC=MS:1001917.",
-      "id": "c8"
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-7",
-      "value": "NT=Lys-C;AC=MS:1001309",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"The antibody was digested with a panel of 7 proteases in parallel (trypsin, chymotrypsin, α-lytic protease, thermolysin, elastase, lysC, and lysN) to generate overlapping peptides for the LC–MS/MS analysis, using an in-solution digestion protocol\". This establishes NT=Lys-C;AC=MS:1001309.",
-      "id": "c9"
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-7",
-      "value": "NT=Lys-N;AC=MS:1003093",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"The antibody was digested with a panel of 7 proteases in parallel (trypsin, chymotrypsin, α-lytic protease, thermolysin, elastase, lysC, and lysN) to generate overlapping peptides for the LC–MS/MS analysis, using an in-solution digestion protocol\". This establishes NT=Lys-N;AC=MS:1003093.",
-      "id": "c10"
     },
     {
       "id": "ms2-analyzer-orbitrap",

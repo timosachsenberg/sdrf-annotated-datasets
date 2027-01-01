@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD050998/PXD050998.sdrf.tsv",
-  "artifact_sha256": "f31d36789a89f73484cead8087c1a9cd00bd6bd1de05b81735db325bcf5614b7",
+  "artifact_sha256": "59b52f06de9c065cb389c55bc68febfa0e15a1b09b0e268a336f01f86a0f3b4d",
   "dataset": "PXD050998",
   "sources": [
     {
@@ -64,7 +64,16 @@
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD050998 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"diluted tenfold with 25 mM ammonium bicarbonate pH 8.0, and digested with trypsin/LyC (Promega, Madison, WI, USA) at a 1:50 ratio overnight at 37 °C\". \"LyC\" is read as a misspelling of Lys-C, since Promega sells a Trypsin/Lys-C mix. One protocol is given for all 24 runs. The database search used trypsin: \"Digestion options included trypsin as the enzyme\"."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-24",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"diluted tenfold with 25 mM ammonium bicarbonate pH 8.0, and digested with trypsin/LyC (Promega, Madison, WI, USA) at a 1:50 ratio overnight at 37 °C\". \"LyC\" is read as a misspelling of Lys-C, since Promega sells a Trypsin/Lys-C mix. One protocol is given for all 24 runs. The database search used trypsin: \"Digestion options included trypsin as the enzyme\"."
     },
     {
       "id": "c6",

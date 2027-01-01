@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc11782568",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC11782568"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-26",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc11782568"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD059395 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE record states among the SpectroMine search parameters: \"Trypsin was used as proteases. A maximum of 2 missed cleavage(s) was allowed.\" The accessible sources do not name the digestion enzyme: the PRIDE record and the publication (PMC11782568) only list \"reduction, alkylation, protein digestion, SDC cleanup and peptide desalting\"."
     },
     {
       "id": "c6",

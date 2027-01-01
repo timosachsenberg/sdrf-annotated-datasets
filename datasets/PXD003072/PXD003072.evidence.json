@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD003072/PXD003072.sdrf.tsv",
-  "artifact_sha256": "4a74a25763c1450344a69e6437f9a86c282fde91a60635969fa74a488b6ce141",
+  "artifact_sha256": "48016a493549b677eaf5156c05fc874fc057d835b91a5f991ed8b17eff5d5e14",
   "dataset": "PXD003072",
   "sources": [
     {
@@ -18,6 +18,16 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "src-www-ebi-ac-uk-pride-archive-projects-pxd",
+      "kind": "repository",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD000603"
+    },
+    {
+      "id": "pmc3918476",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC3918476"
     }
   ],
   "claims": [
@@ -51,11 +61,14 @@
     {
       "id": "c4",
       "location": "comment[cleavage agent details] rows 1-12",
-      "value": "not applicable",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "src-www-ebi-ac-uk-pride-archive-projects-pxd",
+        "pmc3918476",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD003072 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the original dataset of this re-analysis. PRIDE data processing protocol: \"The 12 lung cancer (LC1-LC12) samples of the PXD000603 were used.\" The PRIDE record of PXD000603 states: \"Only peptides resulting from trypsin digestion were considered.\" Its publication (PMC3918476) states: \"Tryptic digestion was conducted based on the filter-aided sample preparation protocol (FASP)\". The deposited merge1-mascot-LC1.pepXML and merge1-mascot-LC10.pepXML name sample_enzyme \"trypsin\" (two files read). All 12 runs are these lung cancer samples."
     },
     {
       "id": "c5",

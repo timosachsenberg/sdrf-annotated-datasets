@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD076436/PXD076436.sdrf.tsv",
-  "artifact_sha256": "5b9e9bbfd6e2af0cabf5893bd3702e0c5402158761bbb8544b8b1f543cae49ab",
+  "artifact_sha256": "72447b0e91f67372e445907dc2b994f5f2f3b783674338191d226c69ab8d5525",
   "dataset": "PXD076436",
   "sources": [
     {
@@ -51,11 +51,12 @@
     {
       "id": "c4",
       "location": "comment[cleavage agent details] rows 1-6",
-      "value": "not applicable",
+      "value": "NT=Chymotrypsin;AC=MS:1001306",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD076436 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"For enzymatic hydrolysis, 5ng/μL rChymoSelect (Promega) in 50mM Tris-HCl pH=7.5 was added to the gel pieces and incubated for 1 hour at 25°C.\" rChymoSelect is a recombinant chymotrypsin. PRIDE data processing protocol: \"Custom cleavage rules were set for rChymoSelect (specific cleavage C-terminal to FLY)\". The deposited fragger.params agrees (enzyme \"rchymoselect\", cut \"FLY\"), and 13857 of 14071 peptides in combined_peptide.tsv end in F, L or Y. The search covers all 6 runs."
     },
     {
       "id": "c5",

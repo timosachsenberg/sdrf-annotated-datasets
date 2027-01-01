@@ -162,6 +162,87 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:21Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "9a979e3c48023190874f3e8666eb2ecf9ceaeea0b276c9bea98b6bea4b3ac7f5",
+      "sha256_after": "c89e61df2efe3fe5c68023db62f428709752c558f201798c148e5940bd0fcbe7",
+      "evidence_sha256": "66482a29d633b54d430c0e8acbef3f3aae5c2b0fc283b5f237677a638612537d",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 16,
+        "runs": [
+          "Ck_NRPS-4-1.raw",
+          "Ck_NRPS-4-10.raw",
+          "Ck_NRPS-4-11.raw",
+          "Ck_NRPS-4-12.raw",
+          "Ck_NRPS-4-13.raw",
+          "Ck_NRPS-4-14.raw",
+          "Ck_NRPS-4-15.raw",
+          "Ck_NRPS-4-16.raw",
+          "Ck_NRPS-4-2.raw",
+          "Ck_NRPS-4-3.raw",
+          "Ck_NRPS-4-4.raw",
+          "Ck_NRPS-4-5.raw",
+          "Ck_NRPS-4-6.raw",
+          "Ck_NRPS-4-7.raw",
+          "Ck_NRPS-4-8.raw",
+          "Ck_NRPS-4-9.raw"
+        ],
+        "reason": {
+          "claim": "c5"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": "comment[cleavage agent details]",
+            "to": null,
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": "NT=Lys-C;AC=MS:1001309",
+            "to": null,
+            "cells": 16
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:30Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "c89e61df2efe3fe5c68023db62f428709752c558f201798c148e5940bd0fcbe7",
+      "sha256_after": "c89e61df2efe3fe5c68023db62f428709752c558f201798c148e5940bd0fcbe7",
+      "evidence_sha256": "66482a29d633b54d430c0e8acbef3f3aae5c2b0fc283b5f237677a638612537d",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

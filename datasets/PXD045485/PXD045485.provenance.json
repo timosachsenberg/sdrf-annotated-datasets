@@ -39,6 +39,27 @@
         "findings": []
       },
       "note": "Independent mechanical gate: parse_sdrf validate-sdrf with OLS cache only, sdrf_review --baseline, schema check, and claim-value-occurs-in-column checks."
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:40:46Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "4e8db59b8c8eaa752de03300e7410dbe6f3d051395f9715b9f714f71048eb450",
+      "sha256_after": "4e8db59b8c8eaa752de03300e7410dbe6f3d051395f9715b9f714f71048eb450",
+      "evidence_sha256": "4ae5fcc90ae4dd9064743bdd258bb6290552ae5acd122cc5b7550a42f54d2073",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

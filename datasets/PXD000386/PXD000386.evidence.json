@@ -58,9 +58,9 @@
       "location": "comment[cleavage agent details] rows 1-108",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD000386 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the MaxQuant parameter file combined/txt/mqpar.xml in the deposited MaxQuantOutput.zip lists 108 raw files and sets \"<protease>Trypsin\". The accessible sources do not name the digestion enzyme: the PRIDE record only says that gel-separated extracts \"were cut into 17-20 slices\", and the full text of the publication (PMID 23793238) is not openly available."
     },
     {
       "id": "c5",

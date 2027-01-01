@@ -123,6 +123,183 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T14:27:39Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "f60a41d26fbec6cabb71ba0c6d2fb7780ab036f66625ed62e6d63508f731fe8a",
+      "sha256_after": "2def79293ba6fe35cdbe462e184101d7ad1014dae1e8169bed1106f3dfb15333",
+      "evidence_sha256": "6e9eb31b056cb0bda284da3521f08712f8a6a194cbe332354d909fac6bc55775",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 34,
+        "runs": [
+          "20190722_F1_Ag5_3117030_SA_131-2a_TL.raw",
+          "20190722_F1_Ag5_3117030_SA_131-2a_aLP.raw",
+          "20190722_F1_Ag5_3117030_SA_131-2a_chym.raw",
+          "20190722_F1_Ag5_3117030_SA_131-2a_elast.raw",
+          "20190722_F1_Ag5_3117030_SA_131-2a_lysC.raw",
+          "20190722_F1_Ag5_3117030_SA_131-2a_lysN.raw",
+          "20190722_F1_Ag5_3117030_SA_131-2a_tryp.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-7"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=AlphaLP;AC=MS:1003434",
+            "cells": 1,
+            "runs": [
+              "20190722_F1_Ag5_3117030_SA_131-2a_aLP.raw"
+            ]
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=Chymotrypsin;AC=MS:1001306",
+            "cells": 1,
+            "runs": [
+              "20190722_F1_Ag5_3117030_SA_131-2a_chym.raw"
+            ]
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 1,
+            "runs": [
+              "20190722_F1_Ag5_3117030_SA_131-2a_lysN.raw"
+            ]
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=Lys-N;AC=MS:1003093",
+            "cells": 1,
+            "runs": [
+              "20190722_F1_Ag5_3117030_SA_131-2a_lysC.raw"
+            ]
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=Thermolysin;AC=MS:1003979",
+            "cells": 1,
+            "runs": [
+              "20190722_F1_Ag5_3117030_SA_131-2a_TL.raw"
+            ]
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=leukocyte elastase;AC=MS:1001915",
+            "cells": 1,
+            "runs": [
+              "20190722_F1_Ag5_3117030_SA_131-2a_elast.raw"
+            ]
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": "comment[cleavage agent details]",
+            "to": null,
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": "NT=Chymotrypsin;AC=MS:1001306",
+            "to": null,
+            "cells": 7
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 2,
+            "header": true,
+            "from": "comment[cleavage agent details]",
+            "to": null,
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 2,
+            "from": "NT=Glu-C;AC=MS:1001917",
+            "to": null,
+            "cells": 7
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 3,
+            "header": true,
+            "from": "comment[cleavage agent details]",
+            "to": null,
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 3,
+            "from": "NT=Lys-C;AC=MS:1001309",
+            "to": null,
+            "cells": 7
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 4,
+            "header": true,
+            "from": "comment[cleavage agent details]",
+            "to": null,
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 4,
+            "from": "NT=Lys-N;AC=MS:1003093",
+            "to": null,
+            "cells": 7
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:40:46Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "2def79293ba6fe35cdbe462e184101d7ad1014dae1e8169bed1106f3dfb15333",
+      "sha256_after": "2def79293ba6fe35cdbe462e184101d7ad1014dae1e8169bed1106f3dfb15333",
+      "evidence_sha256": "6e9eb31b056cb0bda284da3521f08712f8a6a194cbe332354d909fac6bc55775",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

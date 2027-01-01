@@ -39,6 +39,95 @@
         "findings": []
       },
       "note": "Independent mechanical gate: parse_sdrf validate-sdrf with OLS cache only, sdrf_review --baseline, schema check, and claim-value-occurs-in-column checks."
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:19Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "836f734acb215327cf81503d6035808bfaf290e00fef1dd6f28abda625522180",
+      "sha256_after": "e712d091336b15e9d3c58eae27d13ffd24d72ed6452bb3da4d5024258f1fb167",
+      "evidence_sha256": "55aabafea2866caec4df56fd15b0e64bd13ba3fcf88b7ab0faccf2f7c569fe73",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 32,
+        "runs": [
+          "GRF7778A11MA3-40-288292.raw",
+          "GRF7778A12MA4-40-288293.raw",
+          "GRF7778A13MA3-40-288410.raw",
+          "GRF7778A14MA3-40-288411.raw",
+          "GRF7778A15MA3-40-288427.raw",
+          "GRF7778A16MA3-40-288424.raw",
+          "GRF7778A17MA3-40-288421.raw",
+          "GRF7778A18MA3-40-288428.raw",
+          "GRF7778A20MA4-40-288430.raw",
+          "GRF7778A21MA3-40-288435.raw",
+          "GRF7778A22MA3-40-288436.raw",
+          "GRF7778A23MA3-40-288437.raw",
+          "GRF7778A24MA3-40-288438.raw",
+          "GRF7778A25MA3-40-288439.raw",
+          "GRF7778A26MA3-40-288440.raw",
+          "GRF7778A27MA3-40-288441.raw",
+          "GRF7778A29MA4-40-288443.raw",
+          "GRF7778A2MA3-40-288251.raw",
+          "GRF7778A30MA3-40-288444.raw",
+          "GRF7778A31MA3-40-288445.raw",
+          "GRF7778A32MA3-40-288446.raw",
+          "GRF7778A33MA3-40-288449.raw",
+          "GRF7778A34MA3-40-288450.raw",
+          "GRF7778A35MA3-40-288501.raw",
+          "GRF7778A36MA3-40-288502.raw",
+          "GRF7778A3MA4-40-288252.raw",
+          "GRF7778A4MA3-40-288273.raw",
+          "GRF7778A5MA3-40-288274.raw",
+          "GRF7778A6MA3-40-288275.raw",
+          "GRF7778A7MA3-40-288276.raw",
+          "GRF7778A8MA3-40-288278.raw",
+          "GRF7778A9MA3-40-288285.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-3"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "not applicable",
+            "cells": 32
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:32Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "e712d091336b15e9d3c58eae27d13ffd24d72ed6452bb3da4d5024258f1fb167",
+      "sha256_after": "e712d091336b15e9d3c58eae27d13ffd24d72ed6452bb3da4d5024258f1fb167",
+      "evidence_sha256": "55aabafea2866caec4df56fd15b0e64bd13ba3fcf88b7ab0faccf2f7c569fe73",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

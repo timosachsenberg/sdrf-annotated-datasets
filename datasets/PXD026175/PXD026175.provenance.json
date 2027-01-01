@@ -138,6 +138,74 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:19Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "cb7d678245677cb729860161b8e0254a9efd72f35183f3d208d2df41d4602f5c",
+      "sha256_after": "abac18b33e6ca9b7796c496328f0b7a1d1211b6edae7001049e9d85844791024",
+      "evidence_sha256": "031e3f15b2f0e230975f5b2f21f0c0da6685d2fcc9ee4302753d05b59545a483",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 12,
+        "runs": [
+          "LCA_RM_20191002_cyto_eosinophil_F5_01.raw",
+          "LCA_RM_20191002_cyto_eosinophil_F5_02.raw",
+          "LCA_RM_20191002_cyto_eosinophil_F6_01.raw",
+          "LCA_RM_20191002_cyto_eosinophil_F6_02.raw",
+          "RM_20190929_cyto_eosinophil_F1_01.raw",
+          "RM_20190929_cyto_eosinophil_F1_02.raw",
+          "RM_20190929_cyto_eosinophil_F2_01.raw",
+          "RM_20190929_cyto_eosinophil_F2_02.raw",
+          "RM_20190929_cyto_eosinophil_F3_01.raw",
+          "RM_20190929_cyto_eosinophil_F3_02.raw",
+          "RM_20190929_cyto_eosinophil_F4_01.raw",
+          "RM_20190929_cyto_eosinophil_F4_02.raw"
+        ],
+        "reason": {
+          "claim": "c5"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "NT=unspecific cleavage;AC=MS:1001956",
+            "to": "not applicable",
+            "cells": 12
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:31Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "abac18b33e6ca9b7796c496328f0b7a1d1211b6edae7001049e9d85844791024",
+      "sha256_after": "abac18b33e6ca9b7796c496328f0b7a1d1211b6edae7001049e9d85844791024",
+      "evidence_sha256": "031e3f15b2f0e230975f5b2f21f0c0da6685d2fcc9ee4302753d05b59545a483",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

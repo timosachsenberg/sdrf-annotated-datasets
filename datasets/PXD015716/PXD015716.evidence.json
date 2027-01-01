@@ -28,6 +28,11 @@
       "id": "pride-record",
       "kind": "repository",
       "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD015716"
+    },
+    {
+      "id": "pmc12049389",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12049389"
     }
   ],
   "claims": [
@@ -63,9 +68,10 @@
       "location": "comment[cleavage agent details] rows 1-123",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc12049389"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD015716 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE record states for the SEQUEST search: \"trypsin (after KR/), maximum two omitted cleavage sites\", and the paper (PMC12049389) repeats \"trypsin (KR)\". The accessible sources do not name the digestion enzyme: the paper says \"proteins were digested into peptides using 1D-SDS-PAGE\", and its supplementary methods refer to an earlier publication (PMID 28050635), whose full text was not accessible."
     },
     {
       "id": "c5",

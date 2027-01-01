@@ -23,6 +23,16 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD054271 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc13478752",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13478752"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD054271"
     }
   ],
   "claims": [
@@ -58,9 +68,11 @@
       "location": "comment[cleavage agent details] rows 1-16",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc13478752",
+        "search"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD054271 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE record and the paper (PMC13478752) state: \"Trypsin/P was chosen as cleavage specificity allowing two missed cleavages.\" The deposited summary.txt also gives Enzyme \"Trypsin/P\". The accessible sources do not name the digestion enzyme: the paper says that peptide mixtures \"were prepared and measured as previously described\", citing PMID 28925401, whose full text was not accessible."
     },
     {
       "id": "c5",

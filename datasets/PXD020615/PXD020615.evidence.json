@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD020615/PXD020615.sdrf.tsv",
-  "artifact_sha256": "70d5c747b355f49b78581a914e51b6a31299ffde92a8245c9fb09ff136802b1c",
+  "artifact_sha256": "7f0d3e2b14a85b780e88c7af9fa3a1bc887acca2fb2ee478b618fd96f20dcd6b",
   "dataset": "PXD020615",
   "sources": [
     {
@@ -18,6 +18,16 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc7493829",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC7493829"
+    },
+    {
+      "id": "pmc7728713",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC7728713"
     }
   ],
   "claims": [
@@ -51,11 +61,13 @@
     {
       "id": "c4",
       "location": "comment[cleavage agent details] rows 1",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "value": "NT=IdeS",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc7493829",
+        "pmc7728713"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD020615 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"the ADC sample was diluted in 50 mM Tris-HCl buffer, followed by digestion and deglycosylation using IdeS\". The publication (PMC7728713), which cites this accession, states: \"Adcetris was digested by IdeS\". The cited method paper (PMC7493829) states: \"IdeS cleaves BV below the hinge region followed by a reduction step to produce subunits around 25 kDa\". PSI-MS has no term for IdeS, so no accession is given. The single run is a middle-down analysis of these subunits."
     },
     {
       "id": "c5",

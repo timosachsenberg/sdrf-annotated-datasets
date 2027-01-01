@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc10096587",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10096587"
     }
   ],
   "claims": [
@@ -53,9 +58,10 @@
       "location": "comment[cleavage agent details] rows 1-5",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc10096587"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD029743 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE project record says of the Mascot search: \"Semi-trypsin was designated as the protease with two missing cleavages was allowed.\" The publication (PMC10096587) repeats this sentence. The accessible sources do not name the digestion enzyme; they say only that the GFP immunoprecipitates of nuclear fractions were subjected to proteomic analysis."
     },
     {
       "id": "c5",

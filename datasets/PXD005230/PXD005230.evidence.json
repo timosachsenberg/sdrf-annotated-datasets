@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD005230/PXD005230.sdrf.tsv",
-  "artifact_sha256": "599570b0cda25f66163ccad7d49630fce217fc554e5dfbcbd0e0270c290a0f25",
+  "artifact_sha256": "011ec49611ff3e0fdc7c55474ea27d048bd4838178af11f79861948db65dc918",
   "dataset": "PXD005230",
   "sources": [
     {
@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD005230 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc6075443",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC6075443"
     }
   ],
   "claims": [
@@ -64,12 +69,36 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-72",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "location": "comment[cleavage agent details] rows 1-36",
+      "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
+        "files",
+        "pmc6075443",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD005230 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC6075443) states: \"Proteins were first cleaved overnight LysC, and in the second step digested with trypsin for 2h\" and \"Aliquots of peptides obtained by each cleavage were separately analyzed by LC-MS/MS\". The deposited summary.txt (Brainaging.zip) lists Enzyme \"LysC/P\" for all 36 runs with _L_ in the file name, which are the peptides of the first cleavage."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 37-72",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pmc6075443",
+        "files",
+        "pride"
+      ],
+      "evidence": "The publication (PMC6075443) states: \"Proteins were first cleaved overnight LysC, and in the second step digested with trypsin for 2h\" and \"Aliquots of peptides obtained by each cleavage were separately analyzed by LC-MS/MS\". The deposited summary.txt (Brainaging.zip) lists Enzyme \"Trypsin/P\" for all 36 runs with _T_ in the file name. These hold the peptides released by trypsin from protein already cut by Lys-C, so both enzymes are given."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] (second column) rows 37-72",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pmc6075443",
+        "files",
+        "pride"
+      ],
+      "evidence": "The publication (PMC6075443) states: \"Proteins were first cleaved overnight LysC, and in the second step digested with trypsin for 2h\" and \"Aliquots of peptides obtained by each cleavage were separately analyzed by LC-MS/MS\". The deposited summary.txt (Brainaging.zip) lists Enzyme \"Trypsin/P\" for all 36 runs with _T_ in the file name. These hold the peptides released by trypsin from protein already cut by Lys-C, so both enzymes are given."
     },
     {
       "id": "c6",

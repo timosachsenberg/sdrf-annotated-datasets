@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD019095/PXD019095.sdrf.tsv",
-  "artifact_sha256": "9a979e3c48023190874f3e8666eb2ecf9ceaeea0b276c9bea98b6bea4b3ac7f5",
+  "artifact_sha256": "c89e61df2efe3fe5c68023db62f428709752c558f201798c148e5940bd0fcbe7",
   "dataset": "PXD019095",
   "sources": [
     {
@@ -28,6 +28,11 @@
       "id": "pride-record",
       "kind": "repository",
       "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD019095"
+    },
+    {
+      "id": "pmc7610847",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC7610847"
     }
   ],
   "claims": [
@@ -72,9 +77,10 @@
       "location": "comment[cleavage agent details] rows 1-16",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc7610847"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD019095 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"50 µg of protein was transferred to new reaction tubes and protein digestion was carried out overnight at 30 °C with 1 µg trypsin (Promega).\" The publication (PMC7610847) states the same and lists a \"full tryptic search with two missed cleavage sites\". No other protease is named in the protocol; Lys-C occurs only in the title of a cited reference."
     },
     {
       "id": "c6",
@@ -93,15 +99,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD019095 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-16",
-      "value": "NT=Lys-C;AC=MS:1001309",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"8b00216 55 Glatter T Large-scale quantitative assessment of different in-solution protein digestion protocols reveals superior cleavage efficiency of tandem Lys-C/trypsin proteolysis over trypsin digestion J Proteome Res 2012 11 5145 5156 23017020 10\". This establishes NT=Lys-C;AC=MS:1001309.",
-      "id": "c8"
     },
     {
       "id": "collision-energy-27",

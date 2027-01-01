@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc6581740",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC6581740"
     }
   ],
   "claims": [
@@ -62,9 +67,9 @@
       "location": "comment[cleavage agent details] rows 1-48",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc6581740"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD010862 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC6581740), which names PXD010862, states for the affinity-purified samples: \"Proteins were digested overnight at 37°C by addition of 1 μg trypsin (2.5 μL Promega, sequence-grade, V5113).\""
     },
     {
       "id": "c6",

@@ -18,6 +18,16 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD070926"
+    },
+    {
+      "id": "pmc13772916",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13772916"
     }
   ],
   "claims": [
@@ -62,9 +72,11 @@
       "location": "comment[cleavage agent details] rows 1-6",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "search",
+        "pride",
+        "pmc13772916"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD070926 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; three of the six deposited SEQUEST parameter files (111582, 111583 and 111586_sequest.params) were read and each gives \"enzyme_info = Trypsin 1 1 KR P\". The accessible sources do not name the digestion enzyme: the PRIDE project record and the publication (PMC13772916) say only that gel bands were cut and sent to the Taplin Biological Mass Spectrometry Facility."
     },
     {
       "id": "c6",

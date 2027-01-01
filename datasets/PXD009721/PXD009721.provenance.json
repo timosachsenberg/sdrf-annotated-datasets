@@ -140,6 +140,117 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:21Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "a787d81b6456b57846f1d279af210b37b209ee7f636b336ac2d3b4e49b304da6",
+      "sha256_after": "b981e407f9b2863e0e8de359b8db6ef6c47590a6c2416a582e299c4dcb57d0f3",
+      "evidence_sha256": "e9e43c9fba5e155a964d0e0271f3d31c106b1e37ba1eec52388fa2ca7ff4ab0e",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 28,
+        "runs": [
+          "20160504_QEp7_JRW_SA_L_L52.raw",
+          "20160504_QEp7_JRW_SA_L_L54.raw",
+          "20160504_QEp7_JRW_SA_L_L56.raw",
+          "20160504_QEp7_JRW_SA_L_L58.raw",
+          "20160504_QEp7_JRW_SA_L_L70.raw",
+          "20160504_QEp7_JRW_SA_L_L72.raw",
+          "20160504_QEp7_JRW_SA_L_L74.raw",
+          "20160504_QEp7_JRW_SA_T_L53.raw",
+          "20160504_QEp7_JRW_SA_T_L55.raw",
+          "20160504_QEp7_JRW_SA_T_L57.raw",
+          "20160504_QEp7_JRW_SA_T_L59.raw",
+          "20160504_QEp7_JRW_SA_T_L71.raw",
+          "20160504_QEp7_JRW_SA_T_L73.raw",
+          "20160504_QEp7_JRW_SA_T_L75.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-3"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 14
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Trypsin;AC=MS:1001251",
+            "cells": 7,
+            "runs": [
+              "20160504_QEp7_JRW_SA_T_L53.raw",
+              "20160504_QEp7_JRW_SA_T_L55.raw",
+              "20160504_QEp7_JRW_SA_T_L57.raw",
+              "20160504_QEp7_JRW_SA_T_L59.raw",
+              "20160504_QEp7_JRW_SA_T_L71.raw",
+              "20160504_QEp7_JRW_SA_T_L73.raw",
+              "20160504_QEp7_JRW_SA_T_L75.raw"
+            ]
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "not applicable",
+            "cells": 7,
+            "runs": [
+              "20160504_QEp7_JRW_SA_L_L52.raw",
+              "20160504_QEp7_JRW_SA_L_L54.raw",
+              "20160504_QEp7_JRW_SA_L_L56.raw",
+              "20160504_QEp7_JRW_SA_L_L58.raw",
+              "20160504_QEp7_JRW_SA_L_L70.raw",
+              "20160504_QEp7_JRW_SA_L_L72.raw",
+              "20160504_QEp7_JRW_SA_L_L74.raw"
+            ]
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:29Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "b981e407f9b2863e0e8de359b8db6ef6c47590a6c2416a582e299c4dcb57d0f3",
+      "sha256_after": "b981e407f9b2863e0e8de359b8db6ef6c47590a6c2416a582e299c4dcb57d0f3",
+      "evidence_sha256": "e9e43c9fba5e155a964d0e0271f3d31c106b1e37ba1eec52388fa2ca7ff4ab0e",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

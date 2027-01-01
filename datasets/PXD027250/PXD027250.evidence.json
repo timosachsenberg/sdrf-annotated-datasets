@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD027250/PXD027250.sdrf.tsv",
-  "artifact_sha256": "5a5a7a2de3028806ad5bac24cdde65e23bed30c35fa23310eb5c53454339dc16",
+  "artifact_sha256": "3624bec83381ccb3d00190294b5ec4db2724e9908673377aa5df03eaaf92cd10",
   "dataset": "PXD027250",
   "sources": [
     {
@@ -18,6 +18,16 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc10228771",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10228771"
+    },
+    {
+      "id": "pmc4322573",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4322573"
     }
   ],
   "claims": [
@@ -60,11 +70,13 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-11",
-      "value": "not applicable",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc10228771",
+        "pmc4322573"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD027250 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE, the publication (PMC10228771) and its S1 File describe SWATH MS of peptides from cell line lysates but name no digestion enzyme. Trypsin rests on the library used for peptide identification: PRIDE states \"analysed using openSWATH (version 2.0.0) using the pan human library\". The library paper (PMC4322573) states that samples were reduced and alkylated \"before overnight trypsinization\"; some library samples got Lys-C and trypsin, so the library holds tryptic peptides. An additional Lys-C step in these 11 runs cannot be excluded."
     },
     {
       "id": "c6",

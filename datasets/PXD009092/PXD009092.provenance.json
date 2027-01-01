@@ -154,6 +154,80 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "2d65e8c13200e6a8b8617f48b1ad09ec2604827f038d104787607fa3e7a30967",
+      "sha256_after": "d263e8a42082bc9833b429b16dce5c2c04882a9386ec5c0188e9bede6105ce2f",
+      "evidence_sha256": "3095574a10574dae3b5c217ff91e68a740d32e052fcbfcff6c8e1132d3ca5dab",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 18,
+        "runs": [
+          "QEP2_YMER_184_1_170516.raw",
+          "QEP2_YMER_185_1_170516.raw",
+          "QEP2_YMER_186_1_170516.raw",
+          "QEP2_YMER_187_1_170516.raw",
+          "QEP2_YMER_188_1_170516.raw",
+          "QEP2_YMER_189_1_170516.raw",
+          "QEP2_YMER_190_1_170516.raw",
+          "QEP2_YMER_191_1_170516.raw",
+          "QEP2_YMER_192_1_170516.raw",
+          "QEP2_YMER_196_1_170516.raw",
+          "QEP2_YMER_197_1_170516.raw",
+          "QEP2_YMER_198_1_170516.raw",
+          "QEP2_YMER_199_1_170516.raw",
+          "QEP2_YMER_200_1_170516.raw",
+          "QEP2_YMER_201_1_170516.raw",
+          "QEP2_YMER_267_1_170516.raw",
+          "QEP2_YMER_268_1_170516.raw",
+          "QEP2_YMER_269_1_170516.raw"
+        ],
+        "reason": {
+          "claim": "c5"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "not applicable",
+            "cells": 18
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:29Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "d263e8a42082bc9833b429b16dce5c2c04882a9386ec5c0188e9bede6105ce2f",
+      "sha256_after": "d263e8a42082bc9833b429b16dce5c2c04882a9386ec5c0188e9bede6105ce2f",
+      "evidence_sha256": "3095574a10574dae3b5c217ff91e68a740d32e052fcbfcff6c8e1132d3ca5dab",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

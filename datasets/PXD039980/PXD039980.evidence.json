@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD039980/PXD039980.sdrf.tsv",
-  "artifact_sha256": "8c89319bcad4c11834787cf2970845ccb8c8233bee69fa5f0090d5e6845cde81",
+  "artifact_sha256": "2b417c01f5d8c73ab1048e14a824281d0c10b5d96e706ff13aaa52124466e026",
   "dataset": "PXD039980",
   "sources": [
     {
@@ -50,12 +50,23 @@
     },
     {
       "id": "c4",
-      "location": "comment[cleavage agent details] rows 1-3",
+      "location": "comment[cleavage agent details] rows 3",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD039980 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE data processing protocol: \"We prepared reduced, alkylated and trypsinised samples\", digested \"with 40 ng/µL sequencing grade trypsin (Sigma Aldrich, St. Louis, MO, USA)\". The run is assigned by its name (RAT = reduced, alkylated, trypsinised). The deposited 20191010_AW_AS_RAT_PeptideSummary.txt supports this: 259 of 294 distinct peptides with a confidence of at least 95 end in K or R."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 1-2",
+      "value": "not applicable",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE data processing protocol: \"Non-trypsinised samples were prepared by omitting the digestion step, and untreated venom was also analysed.\" The runs are assigned by their names (RA = reduced and alkylated only, N = untreated venom). The deposited 20191010_AW_AS_RA_PeptideSummary.txt supports this for RA: only 9 of 71 distinct peptides with a confidence of at least 95 end in K or R. No result file is deposited for N."
     },
     {
       "id": "c5",

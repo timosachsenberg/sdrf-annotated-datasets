@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD023316/PXD023316.sdrf.tsv",
-  "artifact_sha256": "531becfc2f19266fb922753bd94c2a7dd9bc67b3898c9a42d64849a56224e6f9",
+  "artifact_sha256": "6aae8d053af6c5bd38855e8763069dd8ff5b65f48a104e28946a873fafbd5858",
   "dataset": "PXD023316",
   "sources": [
     {
@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD023316 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc8520722",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC8520722"
     }
   ],
   "claims": [
@@ -65,11 +70,11 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-75",
-      "value": "not applicable",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc8520722"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD023316 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC8520722) states: \"After mass spectrometry trypsin (Promega, V5072) cleavage, each TMT label (ThermoFisher 90406) was attached to each sample ( n = 19).\" The labelled samples were mixed and divided into 15 components by HPLC, which are the runs of this dataset. The PRIDE record describes lysis and measurement but not the digestion."
     },
     {
       "id": "c6",

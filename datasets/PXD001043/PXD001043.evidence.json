@@ -72,9 +72,9 @@
       "location": "comment[cleavage agent details] rows 1-84",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc4332148"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD001043 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC4332148), which names this accession, states for the gel bands of the purified proteasome complexes: \"Trypsin (Promega) digestion was performed over night at 37°C. The resulting peptides were extracted from the gel by three steps\". The PRIDE project record does not name the enzyme."
     },
     {
       "id": "c6",

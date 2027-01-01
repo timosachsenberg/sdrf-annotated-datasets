@@ -235,6 +235,27 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 6,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:29Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "7e74f5b697b572bfd481903f075d4566f453bc34804cd2d603dcee53bd2db789",
+      "sha256_after": "7e74f5b697b572bfd481903f075d4566f453bc34804cd2d603dcee53bd2db789",
+      "evidence_sha256": "5ecd1ffd809cb1eeac1e39400454168aca3aac3d2b513c9676a2d16935fec371",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

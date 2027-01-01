@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD071649/PXD071649.sdrf.tsv",
-  "artifact_sha256": "6d32fa49ee1c16c347a6380b51e30505fc99fe2438b770718d216cdfe3fa57d0",
+  "artifact_sha256": "a9500e38eb5f0bcd46bd5771d779a11430330fe130762ed846ae09397ab562ea",
   "dataset": "PXD071649",
   "sources": [
     {
@@ -23,6 +23,16 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD071649 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc12837255",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12837255"
+    },
+    {
+      "id": "pmc7866049",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC7866049"
     }
   ],
   "claims": [
@@ -67,9 +77,22 @@
       "location": "comment[cleavage agent details] rows 1-35",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc12837255",
+        "pmc7866049"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD071649 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE and the publication (PMC12837255) say only \"After enzymatic digestion\" following SP3, and PRIDE refers for the analysis to an earlier paper (J Clin Med 2021, 10, 407; PMC7866049). That paper used the same SP3 workflow with 100 µg of protein and states: \"Enzymatic digestion was performed with trypsin/LysC (2 micrograms) overnight at 37 °C\". PRIDE data processing protocol: the search engines were used \"to identify tryptic peptides\"."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-35",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "pmc12837255",
+        "pmc7866049"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. PRIDE and the publication (PMC12837255) say only \"After enzymatic digestion\" following SP3, and PRIDE refers for the analysis to an earlier paper (J Clin Med 2021, 10, 407; PMC7866049). That paper used the same SP3 workflow with 100 µg of protein and states: \"Enzymatic digestion was performed with trypsin/LysC (2 micrograms) overnight at 37 °C\". PRIDE data processing protocol: the search engines were used \"to identify tryptic peptides\"."
     },
     {
       "id": "c6",

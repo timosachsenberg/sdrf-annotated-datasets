@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc3776814",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC3776814"
     }
   ],
   "claims": [
@@ -53,9 +58,9 @@
       "location": "comment[cleavage agent details] rows 1-48",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc3776814"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD000038 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC3776814), which names PXD000038, states: \"Trypsin digestion used molecular biology grade porcine trypsin (5 µg; 37°C; 16 h\". The PRIDE record gives no sample or data processing protocol."
     },
     {
       "id": "c5",

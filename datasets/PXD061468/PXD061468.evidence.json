@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD061468/PXD061468.sdrf.tsv",
-  "artifact_sha256": "e8102ace2bdfd6d474d8d5ddfbb4ba2ee17bbf6cd9b8bb08d94631e23b70027f",
+  "artifact_sha256": "9a11c6a5d7de683d9903d53b796083305a16a384dd085e368fece95df34d07bc",
   "dataset": "PXD061468",
   "sources": [
     {
@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD061468 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc12206504",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12206504"
     }
   ],
   "claims": [
@@ -67,9 +72,11 @@
       "location": "comment[cleavage agent details] rows 1-3",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files",
+        "pmc12206504"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD061468 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the protocol does not say which enzyme each sample got. PRIDE sample processing protocol: \"Dynein HC and cilia samples were digested with trypsin and/or endoproteinase Asp-N\", a statement that the publication (PMC12206504) makes for samples of many organisms in several deposits. The deposited MaxQuant summary.txt files state \"Trypsin/P\", \"Specific\" for all 3 runs, with 7550 (uni1), 8072 (uni1CE) and 9927 (UniDOC_tryp) peptide sequences identified. The third file name also contains \"tryp\". Nothing in the deposit ties Asp-N to a run."
     },
     {
       "id": "c6",

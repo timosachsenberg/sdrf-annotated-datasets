@@ -39,6 +39,102 @@
         "findings": []
       },
       "note": "Independent mechanical gate: parse_sdrf validate-sdrf with OLS cache only, sdrf_review --baseline, schema check, and claim-value-occurs-in-column checks."
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:21Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "1d44deb07eaa772f3dd7afbe09ea435ea02c2d4173a8eff8702a40b290745389",
+      "sha256_after": "32d1cea358a7db79d11a0d936a769dd7586764e9ad27c59c99502d35b911d986",
+      "evidence_sha256": "ef1d80d877ee1b5751ebe89489ec82992ffd623e9655d9b9182cb520a4f56924",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 48,
+        "runs": [
+          "b1906_293T_proteinID_01A_QE3_122212.mzXML",
+          "b1922_293T_proteinID_02A_QE3_122212.mzXML",
+          "b1923_293T_proteinID_03A_QE3_122212.mzXML",
+          "b1924_293T_proteinID_04A_QE3_122212.mzXML",
+          "b1925_293T_proteinID_05A_QE3_122212.mzXML",
+          "b1926_293T_proteinID_06A_QE3_122212.mzXML",
+          "b1927_293T_proteinID_07A_QE3_122212.mzXML",
+          "b1928_293T_proteinID_08A_QE3_122212.mzXML",
+          "b1929_293T_proteinID_09A_QE3_122212.mzXML",
+          "b1930_293T_proteinID_10A_QE3_122212.mzXML",
+          "b1931_293T_proteinID_11A_QE3_122212.mzXML",
+          "b1932_293T_proteinID_12A_QE3_122212.mzXML",
+          "b1937_293T_proteinID_01B_QE3_122212.mzXML",
+          "b1938_293T_proteinID_02B_QE3_122212.mzXML",
+          "b1939_293T_proteinID_03B_QE3_122212.mzXML",
+          "b1940_293T_proteinID_04B_QE3_122212.mzXML",
+          "b1941_293T_proteinID_05B_QE3_122212.mzXML",
+          "b1942_293T_proteinID_06B_QE3_122212.mzXML",
+          "b1943_293T_proteinID_07B_QE3_122212.mzXML",
+          "b1944_293T_proteinID_08B_QE3_122212.mzXML",
+          "b1945_293T_proteinID_09B_QE3_122212.mzXML",
+          "b1946_293T_proteinID_10B_QE3_122212.mzXML",
+          "b1947_293T_proteinID_11B_QE3_122212.mzXML",
+          "b1948_293T_proteinID_12B_QE3_122212.mzXML"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 24
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Trypsin;AC=MS:1001251",
+            "cells": 24
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:30Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "32d1cea358a7db79d11a0d936a769dd7586764e9ad27c59c99502d35b911d986",
+      "sha256_after": "32d1cea358a7db79d11a0d936a769dd7586764e9ad27c59c99502d35b911d986",
+      "evidence_sha256": "ef1d80d877ee1b5751ebe89489ec82992ffd623e9655d9b9182cb520a4f56924",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

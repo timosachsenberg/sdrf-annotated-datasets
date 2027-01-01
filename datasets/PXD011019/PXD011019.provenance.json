@@ -152,6 +152,104 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "e387092f4b33e6b7f80798f976f7a8dd22bfd5a49b7f2a70bb9962e202829978",
+      "sha256_after": "7de7e70cc90546cffb053dedc3015218b14d6c88657a84576c40011b9dd69390",
+      "evidence_sha256": "94d6793854056269e648a4ee76599a2f6f703f330a1cf740a6d657ed5c50f9ec",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 52,
+        "runs": [
+          "160531_01_Orbi2_SK_SER_G180_T215_Eimre_P9.raw",
+          "160531_03_Orbi2_SK_SER_G180_T215_Eimre_P10.raw",
+          "160531_05_Orbi2_SK_SER_G180_T215_Eimre_P3.raw",
+          "160531_07_Orbi2_SK_SER_G180_T215_Eimre_P2.raw",
+          "160531_09_Orbi2_SK_SER_G180_T215_Eimre_P1.raw",
+          "160531_11_Orbi2_SK_SER_G180_T215_Eimre_P4.raw",
+          "160531_13_Orbi2_SK_SER_G180_T215_Eimre_P22.raw",
+          "160531_15_Orbi2_SK_SER_G180_T215_Eimre_P12.raw",
+          "160531_17_Orbi2_SK_SER_G180_T215_Eimre_P13.raw",
+          "160531_19_Orbi2_SK_SER_G180_T215_Eimre_P5.raw",
+          "160531_21_Orbi2_SK_SER_G180_T215_Eimre_P24.raw",
+          "160531_24_Orbi2_SK_SER_G180_T215_Eimre_P17.raw",
+          "160531_26_Orbi2_SK_SER_G180_T215_Eimre_P18.raw",
+          "160531_28_Orbi2_SK_SER_G180_T215_Eimre_P15.raw",
+          "160531_30_Orbi2_SK_SER_G180_T215_Eimre_P7.raw",
+          "160531_32_Orbi2_SK_SER_G180_T215_Eimre_P21.raw",
+          "160531_34_Orbi2_SK_SER_G180_T215_Eimre_P11.raw",
+          "160531_36_Orbi2_SK_SER_G180_T215_Eimre_P16.raw",
+          "160531_38_Orbi2_SK_SER_G180_T215_Eimre_P19.raw",
+          "160531_40_Orbi2_SK_SER_G180_T215_Eimre_P8.raw",
+          "160531_42_Orbi2_SK_SER_G180_T215_Eimre_P14.raw",
+          "160531_44_Orbi2_SK_SER_G180_T215_Eimre_P20.raw",
+          "160531_46_Orbi2_SK_SER_G180_T215_Eimre_P23.raw",
+          "160531_48_Orbi2_SK_SER_G180_T215_Eimre_P6.raw",
+          "160531_50_Orbi2_SK_SER_G180_T215_Eimre_P25.raw",
+          "160531_52_Orbi2_SK_SER_G180_T215_Eimre_P26.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 26
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Trypsin;AC=MS:1001251",
+            "cells": 26
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:29Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "7de7e70cc90546cffb053dedc3015218b14d6c88657a84576c40011b9dd69390",
+      "sha256_after": "7de7e70cc90546cffb053dedc3015218b14d6c88657a84576c40011b9dd69390",
+      "evidence_sha256": "94d6793854056269e648a4ee76599a2f6f703f330a1cf740a6d657ed5c50f9ec",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

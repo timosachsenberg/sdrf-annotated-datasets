@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc13721748",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13721748"
     }
   ],
   "claims": [
@@ -53,9 +58,9 @@
       "location": "comment[cleavage agent details] rows 1-32",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc13721748"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD068869 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC13721748), which names PXD068869, states: \"The samples were digested on-bead in 100μL of 100 mM EPPS, pH 8.5 and at 37°C with 0.5 μg trypsin overnight.\" The PRIDE record only says \"Proteins were eluted from beads by protease digestion\"."
     },
     {
       "id": "c5",

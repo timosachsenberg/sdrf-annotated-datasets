@@ -63,9 +63,11 @@
       "location": "comment[cleavage agent details] rows 1-75",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc6414203",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD012263 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the digestion enzyme is not named. The publication (PMC6414203) states: \"Enzyme: Trypsin (/P).\" and that samples were digested \"using either iST-NHS (PreOmics GmbH; time course and single time point experiments) or S-Trap (Protifi; SBP-ΔLNGFR control experiment) sample preparation kits, according to the manufacturers' instructions\". The deposited mzIdentML files of LNGFR-Ctrl and LNGFR_F-2 also name the enzyme \"Trypsin\" (two of three files read). The kit enzymes are not named, and Lys-C cannot be excluded."
     },
     {
       "id": "c5",

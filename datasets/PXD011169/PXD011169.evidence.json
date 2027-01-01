@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD011169/PXD011169.sdrf.tsv",
-  "artifact_sha256": "d6a5b1d762da9255ef4b69c523ee149919bc08e1bf0aaf776c441fade2764a5a",
+  "artifact_sha256": "4996cc7d894ac3ac11c992d4caec06d5a049b93d4b241b5d679b526d0b887880",
   "dataset": "PXD011169",
   "sources": [
     {
@@ -59,12 +59,48 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-69",
+      "location": "comment[cleavage agent details] rows 55-58, 62-69",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD011169 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The deposited summary.txt (benchmarkingtxt.zip) gives these 12 runs experiment names with the enzymes: \"Sonication TrypLysC 1hr\", \"TFA TrypLysC 1hr\", \"TFA TrypLysC ON\" and \"TFA agarose TrypLysC 1hr\". The deposited proteinGroups.txt identifies lysyl endopeptidase (CON__P15636) with 12 to 15 peptides in each of these four conditions, and with none in the conditions named \"Tryp\" or \"FASP\". PRIDE does not name the enzymes."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 55-58, 62-69",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "files"
+      ],
+      "evidence": "The deposited summary.txt (benchmarkingtxt.zip) gives these 12 runs experiment names with the enzymes: \"Sonication TrypLysC 1hr\", \"TFA TrypLysC 1hr\", \"TFA TrypLysC ON\" and \"TFA agarose TrypLysC 1hr\". The deposited proteinGroups.txt identifies lysyl endopeptidase (CON__P15636) with 12 to 15 peptides in each of these four conditions, and with none in the conditions named \"Tryp\" or \"FASP\". PRIDE does not name the enzymes."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] rows 1-48",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "files"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. The deposited summary.txt (hypercubetxt.zip) lists these 48 runs as a series of protein, volume, bead and enzyme amounts, with search enzyme Trypsin/P. The deposited proteinGroups.txt identifies porcine trypsin (CON__P00761) and lysyl endopeptidase (CON__P15636) in all 48 runs, the latter with 10 to 17 peptides per run. In the benchmarking series of this deposit the same protein is found only in conditions named \"TrypLysC\", with no peptide in the trypsin-only and FASP conditions, so its presence shows that Lys-C was added."
+    },
+    {
+      "id": "cleavage-agent-4",
+      "location": "comment[cleavage agent details] (second column) rows 1-48",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "files"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. The deposited summary.txt (hypercubetxt.zip) lists these 48 runs as a series of protein, volume, bead and enzyme amounts, with search enzyme Trypsin/P. The deposited proteinGroups.txt identifies porcine trypsin (CON__P00761) and lysyl endopeptidase (CON__P15636) in all 48 runs, the latter with 10 to 17 peptides per run. In the benchmarking series of this deposit the same protein is found only in conditions named \"TrypLysC\", with no peptide in the trypsin-only and FASP conditions, so its presence shows that Lys-C was added."
+    },
+    {
+      "id": "cleavage-agent-5",
+      "location": "comment[cleavage agent details] rows 49-54, 59-61",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "files"
+      ],
+      "evidence": "The deposited summary.txt (benchmarkingtxt.zip) names runs P3558_10 to 15 \"TFA Tryp 1hr\" or \"TFA Tryp ON\", and runs P3558_22 to 24 \"FASP\", with search enzyme Trypsin/P. For the three FASP runs trypsin is taken from the search setting. The deposited proteinGroups.txt identifies trypsin (CON__P00761) but no peptide of lysyl endopeptidase (CON__P15636) in these three conditions."
     },
     {
       "id": "c6",

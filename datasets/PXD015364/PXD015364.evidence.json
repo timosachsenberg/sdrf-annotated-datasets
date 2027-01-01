@@ -60,7 +60,7 @@
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD015364 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE record states that the spectra were searched with Mascot and X! Tandem \"with trypsin as the proteolytic enzyme\". The accessible sources do not name the digestion enzyme: the sample protocol in the PRIDE record does not describe the digestion, and the full text of the publication (doi 10.1016/j.foodres.2019.108838) is not openly available."
     },
     {
       "id": "c5",

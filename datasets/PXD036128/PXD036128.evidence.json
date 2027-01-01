@@ -28,6 +28,11 @@
       "id": "pride-record",
       "kind": "repository",
       "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD036128"
+    },
+    {
+      "id": "pmc12924454",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12924454"
     }
   ],
   "claims": [
@@ -72,9 +77,10 @@
       "location": "comment[cleavage agent details] rows 1-16",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc12924454",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD036128 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC12924454), which names this accession, states: \"Total protein (15 mg) for each sample was digested with trypsin, and 500 mg of total protein for each sample was digested with Lys/trypsin for IMAC analysis.\" The PRIDE project record describes this deposit as \"Phospho-Tyrosine analysis\" with enrichment by the \"Phosphotyrosine pY-1000 Motif Antibody\", so the runs are assigned to the trypsin digest and not to the separate IMAC analysis."
     },
     {
       "id": "c6",

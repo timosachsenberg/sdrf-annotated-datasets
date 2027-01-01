@@ -72,9 +72,9 @@
       "location": "comment[cleavage agent details] rows 1-104",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc7138395"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD016498 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC7138395), which names PXD016498, states in the section on protein digestion and peptide purification that sequence-modified trypsin from Promega \"was added to each sample and incubated on an end‐over‐end shaker for 12 h at 37 °C\"."
     },
     {
       "id": "c6",

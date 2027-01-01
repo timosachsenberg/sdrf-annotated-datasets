@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc11385383",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC11385383"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-12",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc11385383",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD053515 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. The publication (PMC11385383) states that the cell type analysis used \"the SP3-iST lysis of unpelleted nuclei protocol\", a PreOmics kit, with \"25 μL of resuspended DIGEST added to the beads\"; the kit enzymes are not named and Lys-C cannot be excluded. Trypsin rests on the deposited peptide tables: 8058 of 8182 entries for neurons, 3834 of 3931 for oligodendrocytes and 3735 of 3827 for microglia end in K or R. The sentence \"Trypsin (Promega, stock 0.1 μg μL–1)\" belongs to the freeze-thaw protocol that was only compared. The tables cover all 12 runs."
     },
     {
       "id": "c6",

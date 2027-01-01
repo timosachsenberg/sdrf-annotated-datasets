@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD057469/PXD057469.sdrf.tsv",
-  "artifact_sha256": "95fdfbd39feae98e4589629dd49f3a6f9ad17abe1ad20ce20783fd6867204688",
+  "artifact_sha256": "0e99b4c56b8b0d885825df764aea32b9f760debb737fad7b21c1377310599189",
   "dataset": "PXD057469",
   "sources": [
     {
@@ -65,11 +65,12 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-6",
-      "value": "NT=unspecific cleavage;AC=MS:1001956",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "files",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD057469 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE sample processing protocol: \"The eluted proteins were then separated by SDS-PAGE and subjected to in-gel digestion for subsequent LC-MS/MS analysis\", without naming the enzyme; the publication (PMC12167124) does not name it either. In the deposited modificationSpecificPeptides.txt 1,374 of 2,605 entries end in K and 1,209 in R (99% together), which fits trypsin. An additional Lys-C step cannot be excluded."
     },
     {
       "id": "c6",

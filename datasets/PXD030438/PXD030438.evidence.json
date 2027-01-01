@@ -54,9 +54,9 @@
       "location": "comment[cleavage agent details] rows 1-30",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc9111180"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD030438 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC9111180), which names PXD030438, states for the 2-D gel spots: \"Those spots selected in new gels were excised, digested with trypsin, and identified by matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF MS).\""
     },
     {
       "id": "c5",

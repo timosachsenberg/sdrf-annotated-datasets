@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD000293/PXD000293.sdrf.tsv",
-  "artifact_sha256": "e4ce27579a6fb254fb9bbf5a0fe29c5b6b8ab0a14bea1529572b4f4be50f0b97",
+  "artifact_sha256": "38fbb7e4e959d8516ef7f5500d51b7b0098bbdf596f4cf87aac53c6adebc03bd",
   "dataset": "PXD000293",
   "sources": [
     {
@@ -63,9 +63,20 @@
       "location": "comment[cleavage agent details] rows 1-119",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD000293 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"Proteins were then digested using Lys-C (1 μg Lys-C per 75 μg protein) and incubated for 4 h at 37 °C. The solution was then diluted to a final urea concentration of 2 M with 50 mM ammonium bicarbonate, and trypsin was added (1 μg trypsin per 100 μg protein) and incubated at 37 °C overnight.\" The protocol covers both the HeLa and the Jurkat lysates. The deposited mqpar.xml files of the HeLa and the Jurkat search both give the protease Trypsin/P."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-119",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"Proteins were then digested using Lys-C (1 μg Lys-C per 75 μg protein) and incubated for 4 h at 37 °C. The solution was then diluted to a final urea concentration of 2 M with 50 mM ammonium bicarbonate, and trypsin was added (1 μg trypsin per 100 μg protein) and incubated at 37 °C overnight.\" The protocol covers both the HeLa and the Jurkat lysates. The deposited mqpar.xml files of the HeLa and the Jurkat search both give the protease Trypsin/P."
     },
     {
       "id": "c5",

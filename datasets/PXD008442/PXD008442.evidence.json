@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD008442/PXD008442.sdrf.tsv",
-  "artifact_sha256": "6bd93fd268df22bfb0cc18b9162ee7763184c11cf96820e795e6f96e47e208b9",
+  "artifact_sha256": "85969020a989ed2f91c9fb132037946cebd944453e948b66cadb93b3061ce684",
   "dataset": "PXD008442",
   "sources": [
     {
@@ -60,11 +60,12 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-129",
-      "value": "not applicable",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "files",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD008442 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; PRIDE names no enzyme. The deposited ProteinProphet file SEARCH.prot.xml states sample_enzyme=\"trypsin\", and of its 63,034 distinct peptide sequences 32,135 end in R and 30,230 in K (99% together). PRIDE sample processing protocol confirms digestion: \"For all samples digested in-solution 1 µg peptides were injected\", with the other samples separated by SDS-PAGE into bands. An additional Lys-C step cannot be excluded, because the paper (PMID 29501846) has no open full text."
     },
     {
       "id": "c6",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD005837/PXD005837.sdrf.tsv",
-  "artifact_sha256": "25c3d0f988f74f398dddf5d21102295d9c0943deb2fc172f7b44e2f8b9f50e7a",
+  "artifact_sha256": "13f565d8a6128cd40baab4a95b9fa5b767560d2cc2322a6c4e988dc75e935f51",
   "dataset": "PXD005837",
   "sources": [
     {
@@ -60,11 +60,11 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-20",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "value": "not applicable",
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD005837 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Native neuropeptides, no protease added. PRIDE sample processing protocol: \"the peptides extracted from homogenized tissue using acidified methanol\", followed by a 0.45 µm filter, a 10 kDa centrifugal filter, lyophilisation and RP-HPLC fractionation; the protocol describes no digestion step. PRIDE data processing protocol: \"Search parameters were as follows: no enzyme was used\". All 20 runs are HPLC fractions of this one extract."
     },
     {
       "id": "c6",

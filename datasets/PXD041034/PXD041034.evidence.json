@@ -23,6 +23,11 @@
       "id": "channel_table",
       "kind": "deposited-file",
       "location": "ftp://massive-ftp.ucsd.edu/v05/MSV000091527/metadata/Study.txt"
+    },
+    {
+      "id": "pmc11083891",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC11083891"
     }
   ],
   "claims": [
@@ -184,9 +189,9 @@
       "location": "comment[cleavage agent details] rows 1-150",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "massive"
+        "pmc11083891"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the MassIVE project record and deposited file metadata for PXD041034 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC11083891, listed in the MassIVE record MSV000091527) states: \"For the proteomic analysis, 50 µg of each protein sample was separately digested with trypsin using the EasyPep mini digestion kit (Thermo Scientific, Waltham, MA, USA).\" It names no other protease."
     },
     {
       "id": "c19",

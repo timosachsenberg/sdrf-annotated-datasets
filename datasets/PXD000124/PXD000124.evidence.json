@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD000124 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit f615fce)"
+    },
+    {
+      "id": "pmc3708165",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC3708165"
     }
   ],
   "claims": [
@@ -58,9 +63,10 @@
       "location": "comment[cleavage agent details] rows 1-69",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc3708165",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD000124 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC3708165), which names PXD000124, states for the shotgun runs: \"1 mg of the protein sample was digested overnight at 37°C using sequencing-grade modified trypsin (Promega, Madison, WI)\", and for the N-terminal COFRADIC runs: \"Prior to tryptic digestion, all primary amines are modified by 13C2D3 acetylation\". The semi-ArgC/P setting used to search the COFRADIC runs fits trypsin on acetylated lysines and is not a second enzyme."
     },
     {
       "id": "c5",

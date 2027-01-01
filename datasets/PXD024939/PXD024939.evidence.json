@@ -72,9 +72,10 @@
       "location": "comment[cleavage agent details] rows 1-40",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pmc10076656",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD024939 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC10076656), which names PXD024939, states: \"on bead digestion/elution using 75 µL of 50 mM AMBIC buffer and LysC at 10 ng/µL. Digestion was carried out for 4 h at 37°C\". The deposited summary.txt gives the enzyme \"LysC\" with mode \"Specific\" for all 40 runs."
     },
     {
       "id": "c6",

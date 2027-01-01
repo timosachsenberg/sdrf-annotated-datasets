@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD003595/PXD003595.sdrf.tsv",
-  "artifact_sha256": "f39b53a70212736a8eb01753659384a30cffe91d6bce34875624924992b2f323",
+  "artifact_sha256": "7944099e9917c640ed2f242d4eba4a28608db82cf5bf9402318d4fb43689288a",
   "dataset": "PXD003595",
   "sources": [
     {
@@ -69,12 +69,22 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-72",
+      "location": "comment[cleavage agent details] rows 1-6, 13-18, 25-30, 37-42, 49-54, 61-66",
+      "value": "not applicable",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Endogenous urinary peptides, no protease added. PRIDE project description: \"We employed ultrafiltration to separate protein and peptide fractions, which were analyzed separately\". In the PRIDE sample processing protocol the filtrate was reduced, alkylated and desalted on an Oasis HLB cartridge, with no digestion step; only the retentate was digested. The peptidomic search used \"An unspecific enzyme search\". In the deposited peptides_PEP.txt only 420 of 4696 peptides end in K or R. Runs were assigned by the PEP token in the file names, which matches the deposited result files MaxQuantOutputPEP and MaxQuantOutputPROT (36 runs)."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 7-12, 19-24, 31-36, 43-48, 55-60, 67-72",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD003595 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol, for the retentate of the 10 kDa ultrafiltration (protein fraction): \"The samples were then digested with trypsin (50:1 protein/trypsin) overnight at 37˚C.\" PRIDE data processing protocol, proteomic analysis: \"Trypsin was selected as the digestion method.\" Runs were assigned by the PROT token in the file names, which matches the deposited result files MaxQuantOutputPROT and MaxQuantOutputPEP (36 runs)."
     },
     {
       "id": "c6",

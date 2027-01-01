@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD003149/PXD003149.sdrf.tsv",
-  "artifact_sha256": "3a517d1440e3e89e0beffd0a62cb3308430731c0b3be14130d8a77e0aac5402b",
+  "artifact_sha256": "08870359e1bc05ae8bcd5d8f8e39286d42d9fc7133fc4050bd2b524376e788c9",
   "dataset": "PXD003149",
   "sources": [
     {
@@ -18,6 +18,16 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc4794507",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4794507"
+    },
+    {
+      "id": "pmc3431679",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC3431679"
     }
   ],
   "claims": [
@@ -68,12 +78,36 @@
     },
     {
       "id": "c6",
-      "location": "comment[cleavage agent details] rows 1-5",
+      "location": "comment[cleavage agent details] rows 1-3",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc4794507",
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD003149 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC4794507) states: \"Proteolytic digestion was carried out with 1:25 w/w (enzyme:substrate) pre-mixed trypsin/Lys-C (1 μg/μL, Promega, mass spectrometry grade) at 37°C for 2 h.\" PRIDE names only the second stage: \"digestion was continued with trypsin overnight at 37C\". Applies to the three Q Exactive HF runs 20150929_SH_I1 to I3, the 2015 pulldowns from the ycf54 deletion strain (Mascot file path \"20150929 SH FLAGsll1214 deltaYcf54\")."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-3",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pmc4794507",
+        "pride",
+        "files"
+      ],
+      "evidence": "The publication (PMC4794507) states: \"Proteolytic digestion was carried out with 1:25 w/w (enzyme:substrate) pre-mixed trypsin/Lys-C (1 μg/μL, Promega, mass spectrometry grade) at 37°C for 2 h.\" PRIDE names only the second stage: \"digestion was continued with trypsin overnight at 37C\". Applies to the three Q Exactive HF runs 20150929_SH_I1 to I3, the 2015 pulldowns from the ycf54 deletion strain (Mascot file path \"20150929 SH FLAGsll1214 deltaYcf54\")."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] rows 4-5",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "files",
+        "pmc3431679",
+        "pmc4794507"
+      ],
+      "evidence": "Inferred, not stated by an accessible source for these two files. WT_1.baf and WT_2.baf record the acquisitions \"20110715 PJ SH 1214 I 3uL\" and \"20110715 PJ SH 1214 S 2uL\" of July 2011, and their Mascot path reads \"Previous sll1214 pulldowns\". The group's earlier paper on FLAG-Sll1214 pulldowns measured on the maXis (PMC3431679) states: \"the proteins were digested with 4 μg of trypsin (proteomics grade, Sigma) at 37 °C for 16 h\". The 2016 paper (PMC4794507) describes trypsin/Lys-C for wild type and mutant without mentioning the older runs."
     },
     {
       "id": "c7",

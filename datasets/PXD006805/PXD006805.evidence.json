@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc6126387",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC6126387"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-39",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc6126387",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD006805 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC6126387) states: \"Finally, proteins were digested at 37 °C overnight with trypsin at an enzyme to protein ratio of 1:100\" and \"Enzyme specificity was set to full tryptic digestion.\" No other protease is named. The deposited MaxQuant summary.txt lists \"Trypsin/P;LysC/P\" as the search enzymes, which is a search setting. The deposited proteinGroups.txt (in UC_cytology.zip) contains the contaminant entry of porcine trypsin (P00761, 3753 MS/MS) and no entry of the lysyl endopeptidase P15636. One FASP protocol covers all 39 runs."
     },
     {
       "id": "c6",

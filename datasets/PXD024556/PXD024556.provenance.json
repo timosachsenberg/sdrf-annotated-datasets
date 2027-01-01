@@ -150,6 +150,95 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "de5da9e6b470024525d37b778331fa440f79a6ced1fc96065ea776f7a8300670",
+      "sha256_after": "e8a9eb0e3e2160a09f3d819fad4658868b715bd48026d486bb5e40b1ba5b7be7",
+      "evidence_sha256": "07262a6e7dc6e43a6948bec80106190d4af5e5ad60734b953236ad0cc2bc4919",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 24,
+        "runs": [
+          "Candiano_0120_ImP_Eso_LP_10_2_18.raw",
+          "Candiano_0120_ImP_Eso_LP_11_2_19.raw",
+          "Candiano_0120_ImP_Eso_LP_12_2_20.raw",
+          "Candiano_0120_ImP_Eso_LP_1_1_07_20200109012823.raw",
+          "Candiano_0120_ImP_Eso_LP_2_1_08.raw",
+          "Candiano_0120_ImP_Eso_LP_3_2_15.raw",
+          "Candiano_0120_ImP_Eso_LP_4_1_09.raw",
+          "Candiano_0120_ImP_Eso_LP_5_2_16.raw",
+          "Candiano_0120_ImP_Eso_LP_6_1_10.raw",
+          "Candiano_0120_ImP_Eso_LP_7_2_17.raw",
+          "Candiano_0120_ImP_Eso_LP_8_1_11.raw",
+          "Candiano_0120_ImP_Eso_LP_9_1_12.raw",
+          "Candiano_0120_ImP_Eso_LP_T10_2_36.raw",
+          "Candiano_0120_ImP_Eso_LP_T11_2_37.raw",
+          "Candiano_0120_ImP_Eso_LP_T12_2_38.raw",
+          "Candiano_0120_ImP_Eso_LP_T1_1_25.raw",
+          "Candiano_0120_ImP_Eso_LP_T2_1_26.raw",
+          "Candiano_0120_ImP_Eso_LP_T3_1_27.raw",
+          "Candiano_0120_ImP_Eso_LP_T4_1_28.raw",
+          "Candiano_0120_ImP_Eso_LP_T5_1_29.raw",
+          "Candiano_0120_ImP_Eso_LP_T6_1_30.raw",
+          "Candiano_0120_ImP_Eso_LP_T7_2_33.raw",
+          "Candiano_0120_ImP_Eso_LP_T8_2_34.raw",
+          "Candiano_0120_ImP_Eso_LP_T9_2_35.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 24
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:30Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "e8a9eb0e3e2160a09f3d819fad4658868b715bd48026d486bb5e40b1ba5b7be7",
+      "sha256_after": "e8a9eb0e3e2160a09f3d819fad4658868b715bd48026d486bb5e40b1ba5b7be7",
+      "evidence_sha256": "07262a6e7dc6e43a6948bec80106190d4af5e5ad60734b953236ad0cc2bc4919",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

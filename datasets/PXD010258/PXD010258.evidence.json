@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD010258/PXD010258.sdrf.tsv",
-  "artifact_sha256": "7c6e0f1c3fe853dcdbfc49fd24a6520eb59c27d3b7d92e3b48072ca6a9cdee88",
+  "artifact_sha256": "4c01a2b1931a10f44cb016b357506ef10823e1b91992bfbbd7515b30a181ca57",
   "dataset": "PXD010258",
   "sources": [
     {
@@ -65,11 +65,12 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-18",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "value": "not applicable",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD010258 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Native plasma peptides, not digested for MS. PRIDE sample processing protocol: \"The supernatant, containing peptides, was lyophilized\" after protein precipitation, and the peptide solution was \"incubated for 30 min at 37°C using an Eppendorf Thermomixer R at 300 rpm with WT ACE, without ACE, or with acid-inactivated ACE\". Angiotensin-converting enzyme (ACE) is the peptidase under study, not a digestion enzyme. All nine deposited mzid files were searched with the enzyme setting \"Non-specific\"."
     },
     {
       "id": "c6",

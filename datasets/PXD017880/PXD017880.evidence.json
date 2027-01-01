@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD017880/PXD017880.sdrf.tsv",
-  "artifact_sha256": "43dee0514f8a483a4b3e79150b1c90e169a76065bd94887d782785aec84c13cc",
+  "artifact_sha256": "4f21655d1bae639fda1323af68f2194ffc7b52efa7277124ba00a746ee6e55d9",
   "dataset": "PXD017880",
   "sources": [
     {
@@ -72,9 +72,10 @@
       "location": "comment[cleavage agent details] rows 1",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD017880 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE data processing protocol: \"digested with trypsin (Promega), digested peptides were moved through the filter into a micro-centrifuge tube (low retention; Fisher), any undigested what remained on the Microcon filter was then digested with GluC\" and \"Each fraction was analyzed separately\". The single run, lg_QE_022719_Drake_Mann4_Pellet_Trypsin_b.raw, is the trypsin fraction by its name; both deposited Mascot files state CLE=Trypsin and the title \"Pellet-Trypsin-031419\". Glu-C was added only after this fraction had been collected."
     },
     {
       "id": "c6",

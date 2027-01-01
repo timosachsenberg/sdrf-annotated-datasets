@@ -39,6 +39,95 @@
         "findings": []
       },
       "note": "Independent mechanical gate: parse_sdrf validate-sdrf with OLS cache only, sdrf_review --baseline, schema check, and claim-value-occurs-in-column checks."
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "f31d36789a89f73484cead8087c1a9cd00bd6bd1de05b81735db325bcf5614b7",
+      "sha256_after": "59b52f06de9c065cb389c55bc68febfa0e15a1b09b0e268a336f01f86a0f3b4d",
+      "evidence_sha256": "e8997e4efc314c943e15e9985c46761c7a0f29fa56893fb7b9c112ea1e1f56d5",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 24,
+        "runs": [
+          "RAvendano_M1_r1_Slot1-12_1_8477.d",
+          "RAvendano_M1_r2_Slot1-12_1_8478.d",
+          "RAvendano_M10_r1_Slot1-17_1_8492.d",
+          "RAvendano_M10_r2_Slot1-17_1_8493.d",
+          "RAvendano_M11_r1_Slot1-18_1_8495.d",
+          "RAvendano_M11_r2_Slot1-18_1_8496.d",
+          "RAvendano_M12_r1_Slot1-27_1_8498.d",
+          "RAvendano_M12_r2_Slot1-27_1_8499.d",
+          "RAvendano_M2_r1_Slot1-13_1_8480.d",
+          "RAvendano_M2_r2_Slot1-13_1_8481.d",
+          "RAvendano_M3_r1_Slot1-14_1_8483.d",
+          "RAvendano_M3_r2_Slot1-14_1_8484.d",
+          "RAvendano_M4_r1_Slot1-2_1_8503.d",
+          "RAvendano_M4_r2_Slot1-2_1_8504.d",
+          "RAvendano_M5_r1_Slot1-3_1_8505.d",
+          "RAvendano_M5_r2_Slot1-3_1_8506.d",
+          "RAvendano_M6_r1_Slot1-4_1_8508.d",
+          "RAvendano_M6_r2_Slot1-4_1_8509.d",
+          "RAvendano_M7_r1_Slot1-5_1_8511.d",
+          "RAvendano_M7_r2_Slot1-5_1_8512.d",
+          "RAvendano_M8_r1_Slot1-15_1_8486.d",
+          "RAvendano_M8_r2_Slot1-15_1_8487.d",
+          "RAvendano_M9_r1_Slot1-16_1_8489.d",
+          "RAvendano_M9_r2_Slot1-16_1_8490.d"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 24
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:32Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "59b52f06de9c065cb389c55bc68febfa0e15a1b09b0e268a336f01f86a0f3b4d",
+      "sha256_after": "59b52f06de9c065cb389c55bc68febfa0e15a1b09b0e268a336f01f86a0f3b4d",
+      "evidence_sha256": "e8997e4efc314c943e15e9985c46761c7a0f29fa56893fb7b9c112ea1e1f56d5",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

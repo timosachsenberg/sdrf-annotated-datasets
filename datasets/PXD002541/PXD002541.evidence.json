@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD002541/PXD002541.sdrf.tsv",
-  "artifact_sha256": "1674b5e04dfb5d03f5e60ae21c28fd7afc27545451be7f50e95cfbc6464c3067",
+  "artifact_sha256": "d8a7e24efe63973b61b284beb535cc6f70a94ceb49c445760cf53182e63d5791",
   "dataset": "PXD002541",
   "sources": [
     {
@@ -28,6 +28,11 @@
       "id": "pride-record",
       "kind": "repository",
       "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD002541"
+    },
+    {
+      "id": "pmc4977271",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4977271"
     }
   ],
   "claims": [
@@ -72,9 +77,20 @@
       "location": "comment[cleavage agent details] rows 1-49",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pmc4977271",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD002541 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The supplement of the publication (PMC4977271, Document S1) states for \"HL-1 cell lysate and mRNA interactome capture samples\": \"incubated with 1 µg sequencing grade Lys-C/Trypsin (Promega) at 37 °C for 4 hr\", then diluted to <2 M urea and incubated overnight. This covers the 37 interactome runs and the 12 cell-lysate runs. The main text agrees: \"digested with Trypsin/Lys-C protease mix\". In the deposited peptides.txt, 19591 of 40690 peptides end in R and 20735 in K, which excludes Lys-C alone. The Lys-C only step belongs to RBDmap."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-49",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pmc4977271",
+        "files"
+      ],
+      "evidence": "The supplement of the publication (PMC4977271, Document S1) states for \"HL-1 cell lysate and mRNA interactome capture samples\": \"incubated with 1 µg sequencing grade Lys-C/Trypsin (Promega) at 37 °C for 4 hr\", then diluted to <2 M urea and incubated overnight. This covers the 37 interactome runs and the 12 cell-lysate runs. The main text agrees: \"digested with Trypsin/Lys-C protease mix\". In the deposited peptides.txt, 19591 of 40690 peptides end in R and 20735 in K, which excludes Lys-C alone. The Lys-C only step belongs to RBDmap."
     },
     {
       "id": "c6",

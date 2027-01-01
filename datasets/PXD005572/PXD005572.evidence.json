@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc5356008",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC5356008"
     }
   ],
   "claims": [
@@ -62,9 +67,9 @@
       "location": "comment[cleavage agent details] rows 1-6",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc5356008"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD005572 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC5356008), which names this accession, states: \"100 μg protein of each cell line lysate were applied for further tryptic digestion at 37 °C overnight after reduction and alkylation.\" and lists the reagent: \"Sequencing grade trypsin was purchased from Promega Corporation (Madison, USA).\" The PRIDE project record does not name the enzyme."
     },
     {
       "id": "c6",

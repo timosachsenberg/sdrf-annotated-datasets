@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD069119/PXD069119.sdrf.tsv",
-  "artifact_sha256": "acd8250527f94263904d4fa31482e86c925720969dcffb10464d92105f044d19",
+  "artifact_sha256": "274080ddd721959b133e2dd6696e9ef83c9a9cdf45a0dfa8e11a0147f8149e5f",
   "dataset": "PXD069119",
   "sources": [
     {
@@ -73,12 +73,21 @@
     },
     {
       "id": "c6",
-      "location": "comment[cleavage agent details] rows 1-60",
+      "location": "comment[cleavage agent details] rows 1-48",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD069119 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol for HOLSER: \"Limited trypsinolysis was carried out at an enzyme-to-substrate ratio of 1:1 (wt/wt) for a total duration of 4 min\" and \"For carrier proteome samples, trypsin digestion was carried out for 8 h.\" The TMT-labelled pool was concatenated into 48 fractions, which are the 48 runs 20250603_Super-PELSA_fra_*. No second protease is described for them."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 49-60",
+      "value": "NT=PepsinA;AC=MS:1001311",
+      "source_ids": [
+        "pride"
+      ],
+      "evidence": "PRIDE sample processing protocol for the HDX-MS of recombinant KPNA2 and FKBP3: \"Samples were digested using enzymeate BEH pepsin column (WATERS) followed by a 3-min desalting step\" and \"Peptic peptides were then separated\". The 12 runs are assigned by the protein name in the file name (FKBP3_*, KPNA2_*)."
     },
     {
       "id": "c7",

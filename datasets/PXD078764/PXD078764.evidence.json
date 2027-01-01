@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD078764/PXD078764.sdrf.tsv",
-  "artifact_sha256": "fd73ec318d6ae21f1676278a6e38f61e2ee4c1c5c6d6c58feab8f47f6d1fc604",
+  "artifact_sha256": "9707cfae5dc9c17e025b27e74615072bf1b51e4727899e73343a6402f5872fe7",
   "dataset": "PXD078764",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc13894196",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13894196"
     }
   ],
   "claims": [
@@ -69,11 +74,12 @@
     {
       "id": "c6",
       "location": "comment[cleavage agent details] rows 1-9",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "value": "not applicable",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc13894196"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD078764 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "No protein was digested for these runs. The publication (PMC13894196) states: \"We used the commercially available Pierce Peptide Retention Time Calibration (PRTC) mixture consisting of 15 synthetic peptides\". PRIDE data processing protocol: \"No enzyme specificity (as peptides are synthetic and known sequences)\". The \"tryptic C-terminus\" mentioned there is a filter on the sequences of the synthetic peptides, not a digestion. The same mixture was measured in all 9 runs on three instruments."
     },
     {
       "id": "c7",

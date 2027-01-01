@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD063531/PXD063531.sdrf.tsv",
-  "artifact_sha256": "102627d622a38245a9525d47b58038cb6ab1381afaee3e7ddee9272e0e722203",
+  "artifact_sha256": "9146061e156a81703a4da3cc848504d924669ec9edb8ec99751f2b568cbb44b2",
   "dataset": "PXD063531",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc12294386",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12294386"
     }
   ],
   "claims": [
@@ -59,12 +64,47 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-6",
+      "location": "comment[cleavage agent details] rows 2, 5",
+      "value": "not applicable",
+      "source_ids": [
+        "pride",
+        "pmc12294386",
+        "files"
+      ],
+      "evidence": "The publication (PMC12294386) states: \"The <3 kDa fraction, which was expected to contain native peptides produced during the original industrial enzymatic hydrolysis, was analyzed directly using a peptidomics approach without enzymatic digestion.\" PRIDE also speaks of \"the undigested <3 kDa fractions\". The deposited Peptides_PSMs_sequence_modified_PHP_P62.xlsx labels both files: \"3842_CT_BSAU003_4_L (<3kDa)\" and \"3842_CT_BSAU003_10_L (<3kDa)\". The enzyme of the industrial hydrolysis belongs to the product, not to the MS preparation."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 3, 6",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc12294386",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD063531 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"The 3–10 kDa samples were then digested overnight (16 hours) with 1 µg of Lys-C.\" The publication (PMC12294386) states the same: \"The 3–10 kDa fraction was digested overnight (16 h) at 37 °C using 1 µg of Lys-C endoproteinase\". The deposited Peptides_PSMs_sequence_modified_PHP_P62.xlsx labels both files: \"3842_CT_BSAU003_4_M (3 - 10kDa)\" and \"3842_CT_BSAU003_10_M (3 - 10kDa)\"."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] rows 1, 4",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "pmc12294386",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"the >10 kDa samples were first digested with 1 µg of Lys-C for 3 hours, followed by digestion with 1 µg of trypsin for 16 hours\". The publication (PMC12294386) gives the same order of enzymes. The deposited Peptides_PSMs_sequence_modified_PHP_P62.xlsx labels both files: \"3842_CT_BSAU003_4_H (>10kDa - Proteomics)\" and \"3842_CT_BSAU003_10_H (>10kDa)\"."
+    },
+    {
+      "id": "cleavage-agent-4",
+      "location": "comment[cleavage agent details] (second column) rows 1, 4",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "pmc12294386",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"the >10 kDa samples were first digested with 1 µg of Lys-C for 3 hours, followed by digestion with 1 µg of trypsin for 16 hours\". The publication (PMC12294386) gives the same order of enzymes. The deposited Peptides_PSMs_sequence_modified_PHP_P62.xlsx labels both files: \"3842_CT_BSAU003_4_H (>10kDa - Proteomics)\" and \"3842_CT_BSAU003_10_H (>10kDa)\"."
     },
     {
       "id": "c6",

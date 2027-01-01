@@ -60,7 +60,7 @@
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD079786 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; PRIDE states for the Sequest HT search: \"fragment mass tolerance of 0.5 Da, and trypsin as a digestion enzyme. Tryptic missed cleavages were restricted to a maximum of two\". The accessible sources do not name the enzyme of the digestion step: the sample protocol only says \"Proteins were extracted and digested using S-trap micro columns (ProtiFi, NY).\" No publication was found."
     },
     {
       "id": "c5",

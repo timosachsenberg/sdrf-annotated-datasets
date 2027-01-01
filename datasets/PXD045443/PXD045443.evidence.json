@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD045443/PXD045443.sdrf.tsv",
-  "artifact_sha256": "0e913c346c8df6bbfaf39bee09132c4c31245e0576a655f4d2e2a760c1252270",
+  "artifact_sha256": "1ad11cc250ade4a5fb27fc3c19fdc7311767b8f3d72ddc0d5630ce69b42c177d",
   "dataset": "PXD045443",
   "sources": [
     {
@@ -23,6 +23,16 @@
       "id": "channel_table",
       "kind": "deposited-file",
       "location": "https://ftp.pride.ebi.ac.uk/pride/data/archive/2023/12/PXD045443/ReadMe-PRIDE_Submission.txt"
+    },
+    {
+      "id": "pmc5994137",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC5994137"
+    },
+    {
+      "id": "pmc11046306",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC11046306"
     }
   ],
   "claims": [
@@ -92,11 +102,26 @@
     {
       "id": "c8",
       "location": "comment[cleavage agent details] rows 1-48",
-      "value": "not applicable",
+      "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
+        "pmc5994137",
+        "pmc11046306",
+        "files",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD045443 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source for these samples. PRIDE and the publication (PMC11046306) state: \"Samples were prepared essentially as previously described\" (refs 92, 93), \"Following lysis, protein precipitation, reduction/alkylation and digestion\". Cited protocol ref 93 (PMC5994137) states: \"digested by Lys-C overnight and trypsin for 6 h, both at a 1:100 protease-to-peptide ratio\". Trypsin is confirmed by the enzyme entry \"Trypsin\" in the two deposited mzIdentML files in which it was read (fractions F2A and F12A); Lys-C rests on the cited protocol."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-48",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pmc5994137",
+        "pmc11046306",
+        "files",
+        "pride"
+      ],
+      "evidence": "Inferred, not stated by an accessible source for these samples. PRIDE and the publication (PMC11046306) state: \"Samples were prepared essentially as previously described\" (refs 92, 93), \"Following lysis, protein precipitation, reduction/alkylation and digestion\". Cited protocol ref 93 (PMC5994137) states: \"digested by Lys-C overnight and trypsin for 6 h, both at a 1:100 protease-to-peptide ratio\". Trypsin is confirmed by the enzyme entry \"Trypsin\" in the two deposited mzIdentML files in which it was read (fractions F2A and F12A); Lys-C rests on the cited protocol."
     },
     {
       "id": "c9",

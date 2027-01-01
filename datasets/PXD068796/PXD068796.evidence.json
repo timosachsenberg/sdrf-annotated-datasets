@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD068796/PXD068796.sdrf.tsv",
-  "artifact_sha256": "5ded0782ebfa6f025937832cf379588330f5e52d0f5bc17ba34e9e52f482f219",
+  "artifact_sha256": "25947fe013a9a5c8257d9729e41adc82adae8ce5419cbf13258b8ae2df82b6dd",
   "dataset": "PXD068796",
   "sources": [
     {
@@ -58,9 +58,10 @@
       "location": "comment[cleavage agent details] rows 1-32",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD068796 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"All bands were digested in-gel using trypsin, by adding 5 μL 10 ng/μL trypsin or chymotrypsin in 50 mM ammonium bicarbonate\". The mention of chymotrypsin is an alternative that is not tied to any run. PRIDE data processing protocol: \"The search was performed using trypsin (full specificity) as the protease\". All 32 deposited pepXML files name the search enzyme \"stricttrypsin\". Six of them were read in full (Mock_Area1, 5 and 15; WT_Area17, 24 and 32): this search gives 204 to 662 first-rank matches per run with an expect value below 0.001."
     },
     {
       "id": "c5",

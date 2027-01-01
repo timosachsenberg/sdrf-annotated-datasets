@@ -194,6 +194,95 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "9427a73c08bebc1544b01d15c5a527c2eba5b13ba34d7d46a16cf864d05d773f",
+      "sha256_after": "e99cc5ba17aed7729efcb1e06782eda22c2b97a341c939f42450f41ee10aa214",
+      "evidence_sha256": "9ab388587fe7a245dc05b2206f509964789f2b9a9f73ea7a308d99d1b65bfa5b",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 24,
+        "runs": [
+          "Nuc2d1.RAW",
+          "Nuc2d2.RAW",
+          "Nuc2d3.RAW",
+          "Nuc4d1.RAW",
+          "Nuc4d2.RAW",
+          "Nuc4d3.RAW",
+          "NucABA1.RAW",
+          "NucABA2.RAW",
+          "NucABA3.RAW",
+          "NucFld1.RAW",
+          "NucFld2.RAW",
+          "NucFld3.RAW",
+          "Total2d1.RAW",
+          "Total2d2.RAW",
+          "Total2d3.RAW",
+          "Total4d1.RAW",
+          "Total4d2.RAW",
+          "Total4d3.RAW",
+          "TotalABA1II.RAW",
+          "TotalABA2II.RAW",
+          "TotalABA3.RAW",
+          "TotalFld1.RAW",
+          "TotalFld2.RAW",
+          "TotalFld3.RAW"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 24
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:28Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "e99cc5ba17aed7729efcb1e06782eda22c2b97a341c939f42450f41ee10aa214",
+      "sha256_after": "e99cc5ba17aed7729efcb1e06782eda22c2b97a341c939f42450f41ee10aa214",
+      "evidence_sha256": "9ab388587fe7a245dc05b2206f509964789f2b9a9f73ea7a308d99d1b65bfa5b",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

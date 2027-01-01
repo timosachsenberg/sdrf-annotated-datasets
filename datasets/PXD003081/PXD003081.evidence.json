@@ -68,9 +68,9 @@
       "location": "comment[cleavage agent details] rows 1-23",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc4773567"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD003081 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC4773567), which names PXD003081, states for the in-solution digest: \"Protein digestion by sequencing-grade trypsin (Promega, Madison, WI, USA) was carried out overnight at 37 °C.\" For the gel slices it states: \"after reduction and alkylation proteins were digested overnight at 37 °C using sequencing-grade trypsin\"."
     },
     {
       "id": "c5",

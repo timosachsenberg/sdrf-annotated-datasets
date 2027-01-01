@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD035625/PXD035625.sdrf.tsv",
-  "artifact_sha256": "b66bf112cbda4dbd5a171a271824aeceaf2a4dac65dac4bed63faf17dae392ad",
+  "artifact_sha256": "c2bfa2abe59707e5e0de7a75766b58fde0a4a001a5a5dc916a97fd710c3373e2",
   "dataset": "PXD035625",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc9878617",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC9878617"
     }
   ],
   "claims": [
@@ -51,11 +56,22 @@
     {
       "id": "c4",
       "location": "comment[cleavage agent details] rows 1-23",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "value": "NT=PepsinA;AC=MS:1001311",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc9878617"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD035625 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"50 μL of the quenched sample was injected onto immobilised pepsin and aspergillopepsin columns (Affipro) connected in series (20 °C).\" This online digestion of the HDX-MS experiment applies to all 23 runs, whose names contain \"hdx1\". Trypsin was not used for these runs: in the publication (PMC9878617) it appears only in the limited proteolysis experiments that were read out on SDS-PAGE. Aspergillopepsin is given without an accession because PSI-MS has no term for it."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-23",
+      "value": "NT=aspergillopepsin",
+      "source_ids": [
+        "pride",
+        "pmc9878617"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"50 μL of the quenched sample was injected onto immobilised pepsin and aspergillopepsin columns (Affipro) connected in series (20 °C).\" This online digestion of the HDX-MS experiment applies to all 23 runs, whose names contain \"hdx1\". Trypsin was not used for these runs: in the publication (PMC9878617) it appears only in the limited proteolysis experiments that were read out on SDS-PAGE. Aspergillopepsin is given without an accession because PSI-MS has no term for it."
     },
     {
       "id": "c5",

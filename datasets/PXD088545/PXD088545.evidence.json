@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD088545/PXD088545.sdrf.tsv",
-  "artifact_sha256": "a9c965d052bcd6019fcb947211f05dcc8d60fdfc493a6991a775fe2094efe950",
+  "artifact_sha256": "f897da244cdbc04f71afc20d72a274e466cb75bc84ae11f7f53a3f040add17f4",
   "dataset": "PXD088545",
   "sources": [
     {
@@ -60,11 +60,11 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-10",
-      "value": "NT=unspecific cleavage;AC=MS:1001956",
+      "value": "not applicable",
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD088545 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Native serum peptides, not digested for MS. PRIDE sample processing protocol: \"No enzymatic digestion, reduction, or alkylation was performed, as the analysis targeted endogenous peptides present in serum.\" The serum was filtered through a 10-kDa cutoff device and the peptide filtrate was measured. The words \"without specifying an enzyme (unspecific cleavage)\" in the same record describe the Sequest HT database search, not the sample."
     },
     {
       "id": "c6",

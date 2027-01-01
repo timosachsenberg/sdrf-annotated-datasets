@@ -67,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-17",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD005092 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE record states for the Mascot search: \"enzyme specificity was trypsin, 1 missed cleavage was possible\", and all 17 deposited Mascot XML files (F*.xml) hold \"<CLE>Trypsin</CLE>\". The accessible sources do not name the digestion enzyme: the sample protocol only says \"The lysate was then reduced, alkylated and digested overnight.\""
     },
     {
       "id": "c6",

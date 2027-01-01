@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD042995/PXD042995.sdrf.tsv",
-  "artifact_sha256": "9910c16554f706578274387823840a69d583c74d32c9d21b68908dc0720841c9",
+  "artifact_sha256": "9773ec48c974765d77f5a732c64f76477eec37c990945922129691b1acf17fd9",
   "dataset": "PXD042995",
   "sources": [
     {
@@ -70,11 +70,20 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-24",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"Pellet was resuspended in a digestion buffer: 50 μl of 6 M urea, 100 mM ABC, 1 μg of LycC/ Trypsin mix (Promega V5071), vortexed at 800 rpm at 37 °C for 4 h, then 300 μl of 25 mM ABC was added, samples were vortexed at 800 rpm at 37 °C overnight.\" \"LycC\" is a spelling error for Lys-C. The PRIDE data processing protocol lists \"digestion: trypsin semi specific\", which is the search setting. One protocol covers all 24 kidney runs."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-24",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD042995 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"Pellet was resuspended in a digestion buffer: 50 μl of 6 M urea, 100 mM ABC, 1 μg of LycC/ Trypsin mix (Promega V5071), vortexed at 800 rpm at 37 °C for 4 h, then 300 μl of 25 mM ABC was added, samples were vortexed at 800 rpm at 37 °C overnight.\" \"LycC\" is a spelling error for Lys-C. The PRIDE data processing protocol lists \"digestion: trypsin semi specific\", which is the search setting. One protocol covers all 24 kidney runs."
     },
     {
       "id": "c6",

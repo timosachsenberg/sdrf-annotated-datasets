@@ -201,6 +201,137 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:19Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "531becfc2f19266fb922753bd94c2a7dd9bc67b3898c9a42d64849a56224e6f9",
+      "sha256_after": "6aae8d053af6c5bd38855e8763069dd8ff5b65f48a104e28946a873fafbd5858",
+      "evidence_sha256": "fd807e5f901bf2f489de8a4fdf84a60d56228a7e4f841798256fe35af4a086b4",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 75,
+        "runs": [
+          "1-1.raw",
+          "1-10.raw",
+          "1-11.raw",
+          "1-12.raw",
+          "1-13.raw",
+          "1-14.raw",
+          "1-15.raw",
+          "1-2.raw",
+          "1-3.raw",
+          "1-4.raw",
+          "1-5.raw",
+          "1-6.raw",
+          "1-7.raw",
+          "1-8.raw",
+          "1-9.raw",
+          "3-1.raw",
+          "3-10.raw",
+          "3-11.raw",
+          "3-12.raw",
+          "3-13.raw",
+          "3-14.raw",
+          "3-15.raw",
+          "3-2.raw",
+          "3-3.raw",
+          "3-4.raw",
+          "3-5.raw",
+          "3-6.raw",
+          "3-7.raw",
+          "3-8.raw",
+          "3-9.raw",
+          "6-1.raw",
+          "6-10.raw",
+          "6-11.raw",
+          "6-12.raw",
+          "6-13.raw",
+          "6-14.raw",
+          "6-15.raw",
+          "6-2.raw",
+          "6-3.raw",
+          "6-4.raw",
+          "6-5_200904193016.raw",
+          "6-6.raw",
+          "6-7.raw",
+          "6-8.raw",
+          "6-9.raw",
+          "7-1.raw",
+          "7-10.raw",
+          "7-11.raw",
+          "7-12.raw",
+          "7-13.raw",
+          "7-14_200908181510.raw",
+          "7-15.raw",
+          "7-2.raw",
+          "7-3.raw",
+          "7-4.raw",
+          "7-5.raw",
+          "7-6.raw",
+          "7-7.raw",
+          "7-8.raw",
+          "7-9.raw",
+          "9-1.raw",
+          "9-10.raw",
+          "9-11.raw",
+          "9-12.raw",
+          "9-13.raw",
+          "9-14.raw",
+          "9-15.raw",
+          "9-2.raw",
+          "9-3.raw",
+          "9-4.raw",
+          "9-5.raw",
+          "9-6.raw",
+          "9-7.raw",
+          "9-8.raw",
+          "9-9.raw"
+        ],
+        "reason": {
+          "claim": "c5"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "not applicable",
+            "to": "NT=Trypsin;AC=MS:1001251",
+            "cells": 75
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:30Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "6aae8d053af6c5bd38855e8763069dd8ff5b65f48a104e28946a873fafbd5858",
+      "sha256_after": "6aae8d053af6c5bd38855e8763069dd8ff5b65f48a104e28946a873fafbd5858",
+      "evidence_sha256": "fd807e5f901bf2f489de8a4fdf84a60d56228a7e4f841798256fe35af4a086b4",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

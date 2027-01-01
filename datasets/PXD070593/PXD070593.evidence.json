@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD070593 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc13547411",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13547411"
     }
   ],
   "claims": [
@@ -67,9 +72,9 @@
       "location": "comment[cleavage agent details] rows 1-4",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc13547411"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD070593 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC13547411), which names this accession, states for the gel bands of the purified GFP fusion protein: \"In-gel digestion was performed with trypsin (0.01 µg/µL) overnight at 37 °C. The digested peptides were extracted with an acetonitrile gradient, lyophilized, and resuspended\". The PRIDE project record does not describe the digestion."
     },
     {
       "id": "c6",

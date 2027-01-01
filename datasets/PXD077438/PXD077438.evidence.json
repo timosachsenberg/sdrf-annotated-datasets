@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD077438/PXD077438.sdrf.tsv",
-  "artifact_sha256": "3206837ef5d50f009754ed68d70d7ec5ecce1d87cb6768d60f65891749f31e76",
+  "artifact_sha256": "963155828fbab0fe8ee61c2ecddaebbb923c288aa18207957949c45931f9a2aa",
   "dataset": "PXD077438",
   "sources": [
     {
@@ -59,12 +59,33 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-65",
+      "location": "comment[cleavage agent details] rows 1-12, 21-28",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD077438 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol, under the heading \"P138 and P182\" (total proteome): \"samples were incubated with Lys-C protease for 3 hrs at 25 \u00b0C at an enzyme:substrate ratio of 1:100\" and \"Afterwards, Trypsin was added to the samples at an enzyme:substrate ratio of 1:50 and incubated for 16 hrs at 25 \u00b0C.\" The 20 runs carry P138 (12) or P182 (8) in the file name, and the deposited DIA-NN logs of P138 and P182 list them."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-12, 21-28",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol, under the heading \"P138 and P182\" (total proteome): \"samples were incubated with Lys-C protease for 3 hrs at 25 \u00b0C at an enzyme:substrate ratio of 1:100\" and \"Afterwards, Trypsin was added to the samples at an enzyme:substrate ratio of 1:50 and incubated for 16 hrs at 25 \u00b0C.\" The 20 runs carry P138 (12) or P182 (8) in the file name, and the deposited DIA-NN logs of P138 and P182 list them."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] rows 13-20, 29-65",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE, for the GFP-Trap immunoprecipitations: \"For mass spectrometry analysis, bead-bound proteins were subjected to on-bead digestion using trypsin.\" The deposited IP_MS_raw_file_list.xlsx describes these five series as GFP-PARP11 or GFP control samples, and their deposited mqpar.xml files all give Trypsin/P. Runs 4328_05 to 08 are not in the list and are assigned by their series. Lys-C with Arg-C was used only \"For in vitro experiments\" on GST-PARP11; no run is labelled as such."
     },
     {
       "id": "c6",
@@ -83,15 +104,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD077438 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-65",
-      "value": "NT=Arg-C;AC=MS:1001303",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"For in vitro experiments, GST\u2013PARP11 reactions were digested using Lys-C and Arg-C, and peptides were cleaned using C18 prior to LC\u2013MS/MS analysis\". This establishes NT=Arg-C;AC=MS:1001303.",
-      "id": "c8"
     }
   ],
   "limitations": [

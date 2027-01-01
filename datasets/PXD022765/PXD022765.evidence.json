@@ -23,6 +23,16 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD022765 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc9284383",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC9284383"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD022765"
     }
   ],
   "claims": [
@@ -76,9 +86,10 @@
       "location": "comment[cleavage agent details] rows 1-23",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc9284383",
+        "search"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD022765 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC9284383), which cites PXD022765, states for the excised TRARG1 gel bands: \"rehydration in 100 mM NH4HCO3 containing 14 ng/µl trypsin (Promega) on ice for 1 h\". This covers the five 20171024_QEplus runs. Its main text has no digestion step for the 18 affinity enrichment runs (20190713_HFX4); their value is taken from the search setting \"Trypsin/P\", \"Specific\" in summary.txt of the deposited search_TRARG1-AE-MS.zip."
     },
     {
       "id": "c7",

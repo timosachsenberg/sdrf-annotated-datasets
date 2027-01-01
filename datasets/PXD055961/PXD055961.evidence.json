@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc13762703",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13762703"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-89",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc13762703"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD055961 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE record states in the database search description: \"Trypsin was identified as the digesting enzyme, with two missed cleaves.\" The publication (PMC13762703) states: \"Searches specified trypsin digestion and allowed two missed cleavages.\" The accessible sources do not name the digestion enzyme itself: the paper gives only \"the FASP Protein Digestion Kit (Abcam, Cat#ab270519\"."
     },
     {
       "id": "c6",

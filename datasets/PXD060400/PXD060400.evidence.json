@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD060400/PXD060400.sdrf.tsv",
-  "artifact_sha256": "e459a8afb217e5024ee493d99e0fd31c152d2f78b68f6ebfb38fb2186a30b73b",
+  "artifact_sha256": "301070cacc9600599ed668ea271569526b39d92dd09bd2ea516221b78b0a0116",
   "dataset": "PXD060400",
   "sources": [
     {
@@ -65,11 +65,12 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-19",
-      "value": "not applicable",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD060400 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE sample processing protocol: \"50µg per prep were lysed and digested using the EasyPep Kit (A40006, Thermo Scientific) according to the manufacturer’s instructions\"; the kit enzymes are not named and Lys-C cannot be excluded. Trypsin rests on the deposited Spectronaut report: in eight sections read from it (75445 rows from 11 of the 19 runs), 36746 of 37005 distinct peptides end in K or R. One protocol is given for all 19 runs."
     },
     {
       "id": "c6",

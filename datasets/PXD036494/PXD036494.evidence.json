@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD036494/PXD036494.sdrf.tsv",
-  "artifact_sha256": "648ef7eabefcbea3d867f535e6420c75bbf4c03018740d57d8c248a57be63b77",
+  "artifact_sha256": "09e57b23ca65a92ba650b514e02b1169591b9aed44d262a0c1ff3c34a62e1d41",
   "dataset": "PXD036494",
   "sources": [
     {
@@ -55,7 +55,16 @@
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD036494 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: the protein was reduced, alkylated, diluted \"and digested with Trypsin/LyC (Promega) in a 1:50 ratio overnight at 37°C\". \"LyC\" is read as Lys-C, as in the Trypsin/Lys-C mix of this supplier. The search was made \"assuming the digestion enzyme trypsin\", which also covers the Lys-C sites and does not exclude Lys-C. The protocol covers all 12 runs."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-12",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride"
+      ],
+      "evidence": "PRIDE sample processing protocol: the protein was reduced, alkylated, diluted \"and digested with Trypsin/LyC (Promega) in a 1:50 ratio overnight at 37°C\". \"LyC\" is read as Lys-C, as in the Trypsin/Lys-C mix of this supplier. The search was made \"assuming the digestion enzyme trypsin\", which also covers the Lys-C sites and does not exclude Lys-C. The protocol covers all 12 runs."
     },
     {
       "id": "c5",

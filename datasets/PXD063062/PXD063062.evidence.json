@@ -18,6 +18,16 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD063062"
+    },
+    {
+      "id": "pmc13848388",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13848388"
     }
   ],
   "claims": [
@@ -53,9 +63,11 @@
       "location": "comment[cleavage agent details] rows 1-24",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "search",
+        "pride",
+        "pmc13848388"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD063062 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the deposited fragpipe_2021-02-23_10-36-36.config gives \"msfragger.search_enzyme_name=stricttrypsin\" and \"msfragger.search_enzyme_cutafter=KR\". The accessible sources do not name the digestion enzyme: PRIDE and the publication (PMC13848388) only describe the \"micro spin column digestion method (ProtiFi)\". In the deposited combined_peptide.tsv 11695 of 11900 peptides end in K or R."
     },
     {
       "id": "c5",

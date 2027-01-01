@@ -146,6 +146,111 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T14:27:39Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "041400a9d61e82a0ff09632f8d68a65652326a1fd6678d3226077eebcee07424",
+      "sha256_after": "a7f7d2b2dae5d2f16b166a5e44e39e97d16446bd1b5385389963160bce372321",
+      "evidence_sha256": "db17b21ede6d5c9798253fd0169da1e1f801266318468a96ac4832bafd875c3d",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 40,
+        "runs": [
+          "Seq84740_88min_480Ex1.raw",
+          "Seq84741_88min_480Ex1.raw",
+          "Seq84742_88min_480Ex1.raw",
+          "Seq84743_88min_480Ex1.raw",
+          "Seq84744_88min_480Ex1.raw",
+          "Seq84745_88min_480Ex1.raw",
+          "Seq84746_88min_480Ex1.raw",
+          "Seq84747_88min_480Ex1.raw",
+          "Seq84748_88min_480Ex1.raw",
+          "Seq84749_88min_480Ex1.raw",
+          "Seq88186_88min_480Ex1.raw",
+          "Seq88187_88min_480Ex1.raw",
+          "Seq88188_88min_480Ex1.raw",
+          "Seq88189_88min_480Ex1.raw",
+          "Seq88190_88min_480Ex1.raw",
+          "Seq88191_88min_480Ex1.raw",
+          "Seq88192_88min_480Ex1.raw",
+          "Seq88193_88min_480Ex1.raw",
+          "Seq88194_88min_480Ex1.raw",
+          "Seq88195_88min_480Ex1.raw",
+          "Seq88196_88min_480Ex1.raw",
+          "Seq88197_88min_480Ex1.raw",
+          "Seq88198_88min_480Ex1.raw",
+          "Seq88199_88min_480Ex1.raw",
+          "Seq88200_88min_480Ex1.raw",
+          "Seq88201_88min_480Ex1.raw",
+          "Seq88202_88min_480Ex1.raw",
+          "Seq88203_88min_480Ex1.raw",
+          "Seq88204_88min_480Ex1.raw",
+          "Seq88205_88min_480Ex1.raw",
+          "Seq88206_88min_480Ex1.raw",
+          "Seq88207_88min_480Ex1.raw",
+          "Seq88208_88min_480Ex1.raw",
+          "Seq88209_88min_480Ex1.raw",
+          "Seq88210_88min_480Ex1.raw",
+          "Seq88211_88min_480Ex1.raw",
+          "Seq88212_88min_480Ex1.raw",
+          "Seq88213_88min_480Ex1.raw",
+          "Seq88214_88min_480Ex1.raw",
+          "Seq88215_88min_480Ex1.raw"
+        ],
+        "reason": {
+          "claim": "c4"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": "comment[cleavage agent details]",
+            "to": null,
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": "NT=Arg-C;AC=MS:1001303",
+            "to": null,
+            "cells": 40
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:40:46Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "a7f7d2b2dae5d2f16b166a5e44e39e97d16446bd1b5385389963160bce372321",
+      "sha256_after": "a7f7d2b2dae5d2f16b166a5e44e39e97d16446bd1b5385389963160bce372321",
+      "evidence_sha256": "db17b21ede6d5c9798253fd0169da1e1f801266318468a96ac4832bafd875c3d",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD042136/PXD042136.sdrf.tsv",
-  "artifact_sha256": "4ade54d09f8393ed7d721b6111251cf29a766427384f289b035435f226c46059",
+  "artifact_sha256": "7f02b5248c113be5114161523389d40bb19acfecd457c4de853bc0bdd06f2e6f",
   "dataset": "PXD042136",
   "sources": [
     {
@@ -70,11 +70,20 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-13",
-      "value": "not applicable",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc10298463"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD042136 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC10298463) states: \"For digestion, reconstituted sequencing-grade trypsin + Lys-C enzyme mixture solution (Thermo Scientific, Waltham, MA, USA) was added to the preparation and incubated at 37 °C overnight\". Both enzymes were used as one mixture for all samples. The PRIDE record does not describe the digestion."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-13",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pmc10298463"
+      ],
+      "evidence": "The publication (PMC10298463) states: \"For digestion, reconstituted sequencing-grade trypsin + Lys-C enzyme mixture solution (Thermo Scientific, Waltham, MA, USA) was added to the preparation and incubated at 37 °C overnight\". Both enzymes were used as one mixture for all samples. The PRIDE record does not describe the digestion."
     },
     {
       "id": "c6",
@@ -93,24 +102,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD042136 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-13",
-      "value": "NT=Lys-C;AC=MS:1001309",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"For digestion, reconstituted sequencing-grade trypsin + Lys-C enzyme mixture solution (Thermo Scientific, Waltham, MA, USA) was added to the preparation and incubated at 37 °C overnight, and digestion was stopped by adding digestion stop solution (Thermo Scientific, Waltham, MA, USA)\". This establishes NT=Lys-C;AC=MS:1001309.",
-      "id": "c8"
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-13",
-      "value": "NT=Trypsin;AC=MS:1001251",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"For digestion, reconstituted sequencing-grade trypsin + Lys-C enzyme mixture solution (Thermo Scientific, Waltham, MA, USA) was added to the preparation and incubated at 37 °C overnight, and digestion was stopped by adding digestion stop solution (Thermo Scientific, Waltham, MA, USA)\". This establishes NT=Trypsin;AC=MS:1001251.",
-      "id": "c9"
     },
     {
       "id": "dissociation-hcd",

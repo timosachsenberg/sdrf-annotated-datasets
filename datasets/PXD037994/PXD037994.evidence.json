@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD037994/PXD037994.sdrf.tsv",
-  "artifact_sha256": "046eedac5d414e7301a0eea28a22cd6a9f9dacce21377c6ec88558426a5ea24d",
+  "artifact_sha256": "cb1dbcdccee0f871b92462385eab3ce1545e7d063d2a1a95823f421df6f43829",
   "dataset": "PXD037994",
   "sources": [
     {
@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD037994 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc10103650",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10103650"
     }
   ],
   "claims": [
@@ -91,12 +96,23 @@
     },
     {
       "id": "c8",
-      "location": "comment[cleavage agent details] rows 1-50",
+      "location": "comment[cleavage agent details] rows 2, 4, 6, 15-16, 18-19, 26, 28, 33, 36, 38-39, 41-42, 44-47, 50",
+      "value": "NT=Asp-N;AC=MS:1001304",
+      "source_ids": [
+        "files",
+        "pmc10103650"
+      ],
+      "evidence": "The publication (PMC10103650) states: \"Proteins were enzymatically hydrolyzed for 1.5 h at 37 °C by addition of AspN (Sigma) or trypsin (Promega).\" The deposited table Raw file name in the searching results.xlsx gives the original names: 13 of these 20 runs contain AspN (for example 5.raw = Chao_Synuclein_03282016_AspN_DDA). The other 7 contain _D_ (for example 12.raw = e140814_VL924_D_S2); reading D as Asp-N is inferred from the paired _T_ runs and from their absence in the two trypsin searches read."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 1, 3, 5, 7-14, 17, 20-25, 27, 29-32, 34-35, 37, 40, 43, 48-49",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "files",
+        "pmc10103650"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD037994 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC10103650) states: \"Trypsin (Promega) or AspN (Sigma) (5 ng ml −1 in 20 mM ammonium bicarbonate) was added to the gel pieces\". The deposited table Raw file name in the searching results.xlsx maps the numbered files to the original names, and all 30 of these runs are listed with Enzyme \"Trypsin/P\" in the two deposited summary.txt files that were read (folders txt_human_tryp_Argnylation_Yoxidation_ubiquit and txt_human_tryp_HexNAC_HNE_Carboymethyl_CarboxyEthyl). In 17 of them the original name also shows trypsin or _T_."
     },
     {
       "id": "c9",

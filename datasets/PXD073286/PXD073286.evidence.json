@@ -18,6 +18,21 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc13413545",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13413545"
+    },
+    {
+      "id": "pmc4152332",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4152332"
+    },
+    {
+      "id": "pmc10247282",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10247282"
     }
   ],
   "claims": [
@@ -62,9 +77,12 @@
       "location": "comment[cleavage agent details] rows 1-56",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc13413545",
+        "pmc4152332",
+        "pmc10247282"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD073286 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Not confirmed: no accessible source names the enzyme. PRIDE and the publication (PMC13413545) say that the pancreas samples were \"prepared for proteomic analysis as previously described\" and cite earlier work of the group whose full text was not available. Two other cited papers of the group used trypsin, for rat muscle gel spots (PMC4152332) and for islets of NOD mice (PMC10247282), but they are not cited for this preparation. The deposited PLGS files are protein tables without an enzyme setting."
     },
     {
       "id": "c6",

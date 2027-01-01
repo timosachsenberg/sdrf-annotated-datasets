@@ -28,6 +28,11 @@
       "id": "pride-record",
       "kind": "repository",
       "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD000636"
+    },
+    {
+      "id": "pmc4364872",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4364872"
     }
   ],
   "claims": [
@@ -72,9 +77,11 @@
       "location": "comment[cleavage agent details] rows 1-108",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride-record",
+        "pride",
+        "pmc4364872"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD000636 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the header of each of the 108 deposited Mascot .dat files (e.g. ec111202_5_03_F065692.dat) has \"CLE=Trypsin\". The accessible sources do not name the digestion enzyme: the PRIDE record only lists \"IN-GEL DIGESTION OF PROTEINS\" and \"Two missed enzyme cleavages were allowed\", and the paper (PMC4364872) only says \"Gel lanes were cut into slices before proteins were in-gel-digested.\""
     },
     {
       "id": "c6",

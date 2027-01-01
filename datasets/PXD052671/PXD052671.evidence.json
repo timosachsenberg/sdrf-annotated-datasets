@@ -18,6 +18,16 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD052671"
+    },
+    {
+      "id": "pmc12090808",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12090808"
     }
   ],
   "claims": [
@@ -53,9 +63,11 @@
       "location": "comment[cleavage agent details] rows 1-10",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "search",
+        "pride",
+        "pmc12090808"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD052671 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; summary.txt in the deposited txt.rar lists Enzyme \"Trypsin/P\" with Enzyme mode \"Specific\" for its 52 raw files, among them all 10 runs of this SDRF. The accessible sources do not name the digestion enzyme: PRIDE and the publication (PMC12090808) only say that proteins were \"digested following the filter aided FASP protocol described elsewhere with minor modifications\" (PRIDE wording), with a citation of Wisniewski 2009."
     },
     {
       "id": "c5",

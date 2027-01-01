@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc13249897",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13249897"
     }
   ],
   "claims": [
@@ -62,9 +67,9 @@
       "location": "comment[cleavage agent details] rows 1-6",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc13249897"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD069791 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC13249897), which names PXD069791, states for the six HepG2 samples of the TMT experiment: \"Proteins were extracted, quantified by the BCA method, and digested with trypsin.\" It adds: \"Trypsin was added at an enzyme-to-protein ratio of 1:50 (w/w), and the digestion was performed overnight.\""
     },
     {
       "id": "c6",

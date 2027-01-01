@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc10552495",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10552495"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-20",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc10552495",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD035211 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The supporting information (ao3c01944_si_001.pdf) of the publication (PMC10552495), which names PXD035211 as one of its three trials, states in the gel figure legend: \"In-gel digestion was carried out with the eluted proteins (lanes 7 and 8) in preparation for trypsin digestion and LC-MS/MS analysis.\" The PRIDE record adds the search setting: \"Searches included 2 missed tryptic cleavages.\""
     },
     {
       "id": "c6",

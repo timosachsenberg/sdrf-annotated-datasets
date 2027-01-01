@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc11642932",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC11642932"
     }
   ],
   "claims": [
@@ -62,9 +67,9 @@
       "location": "comment[cleavage agent details] rows 1-22",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc11642932"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD032159 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC11642932), which cites PXD032159, states in its FASP section: \"Next, 40 μL of trypsin buffer (4 μg of trypsin in 40 μL of 40 mM NH4HCO3 solution) was added, and the sample was placed on a shaker at 600 rpm for 1 minute and then 16–18 hours at 37°C.\""
     },
     {
       "id": "c6",

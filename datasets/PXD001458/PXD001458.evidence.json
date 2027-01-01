@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc4949667",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4949667"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-47",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc4949667",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD001458 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC4949667), which names PXD001458, states for the 2-D gel spots: \"Spot cutting and the tryptic digestion of proteins and LC‐MS/MS analysis was performed as previously described\". The PRIDE record mentions in-gel digestion and names the enzyme for the Mascot search: \"enzyme = trypsin, max missed cleavages = 1\"."
     },
     {
       "id": "c6",

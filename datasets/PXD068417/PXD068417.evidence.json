@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD068417/PXD068417.sdrf.tsv",
-  "artifact_sha256": "ffec101bd9f98c6f4712f614bfa77211b3364564a7cb603b53eb5f933d0dcd6c",
+  "artifact_sha256": "2c3ceac17a0ca39746f59741ef1b60ebd84d6c905d3b9107f7deb98f9990af30",
   "dataset": "PXD068417",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc13179136",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13179136"
     }
   ],
   "claims": [
@@ -60,11 +65,13 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-192",
-      "value": "NT=Lys-C;AC=MS:1001309",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc13179136",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD068417 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol for the activity-based protein profiling (ABPP) pulldowns: \"200 ng trypsin (Promega, Sequencing-Grade Trypsin, V5111) was added to each sample and shaken overnight at 37 °C.\" The publication (PMC13179136) states the same. All 192 runs belong to this experiment: the file names and the deposited ABPP_ExperimentMetadata.csv list ABPP-04, ABPP-06, ABPP-07 and ABPP-09 with 48 runs each. \"trypsin and LysC\" in the publication belongs to the separate total proteome protocol, measured on another instrument."
     },
     {
       "id": "c6",

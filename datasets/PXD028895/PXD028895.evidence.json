@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD028895 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit f615fce)"
+    },
+    {
+      "id": "pmc4597154",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4597154"
     }
   ],
   "claims": [
@@ -67,9 +72,11 @@
       "location": "comment[cleavage agent details] rows 1-84",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc4597154",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD028895 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The PRIDE record says that the \"MStern Blotting\" approach \"was used to process all urine samples\" and cites Berger et al. 2015. This cited protocol (PMC4597154) states: \"Protein digestion was performed with sequencing grade trypsin (V5111, Promega, Madison, WI) at a nominal enzyme to substrate ratio of 1:15.\" In the deposited DIABPD.pr_matrix.tsv, 22,000 of 22,298 precursors end in R (11,799) or K (10,201), which agrees with trypsin."
     },
     {
       "id": "c6",

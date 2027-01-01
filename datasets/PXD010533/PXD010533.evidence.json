@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD010533/PXD010533.sdrf.tsv",
-  "artifact_sha256": "c7a209e243409b8eda27dcf76bebaba544059f74c89c66610eacd12df52f6775",
+  "artifact_sha256": "9c30a7aee1ce8fc41982b5db744f264d833f360601b86550c524d6c3696738c7",
   "dataset": "PXD010533",
   "sources": [
     {
@@ -64,12 +64,33 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-98",
+      "location": "comment[cleavage agent details] rows 1-16, 33-54, 77-87",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD010533 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"SDS based protein extraction. MED-FASP sample processing with LysC and trypsin\". In MED-FASP the two consecutive digests are collected separately. The 49 runs with _SA_L_ in the name are the Lys-C fractions. The deposited summary.txt files (HepatocyteAttachmentQep.zip, Hepatocyteattachment.zip, Cryopreservation.zip) list 44 of them, all with \"Lys-C\" or \"LysC/P\". The other five are not listed and are assigned by the same name pattern."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 17-32, 55-76, 88-98",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"SDS based protein extraction. MED-FASP sample processing with LysC and trypsin\". The 49 runs with _SA_T_ in the name are the fractions released by trypsin after the Lys-C step, so the sample received both enzymes. The deposited summary.txt files (HepatocyteAttachmentQep.zip, Hepatocyteattachment.zip, Cryopreservation.zip) list 44 of them, all with \"Trypsin/P\". The other five are not listed and are assigned by the same name pattern."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] (second column) rows 17-32, 55-76, 88-98",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"SDS based protein extraction. MED-FASP sample processing with LysC and trypsin\". The 49 runs with _SA_T_ in the name are the fractions released by trypsin after the Lys-C step, so the sample received both enzymes. The deposited summary.txt files (HepatocyteAttachmentQep.zip, Hepatocyteattachment.zip, Cryopreservation.zip) list 44 of them, all with \"Trypsin/P\". The other five are not listed and are assigned by the same name pattern."
     },
     {
       "id": "c6",

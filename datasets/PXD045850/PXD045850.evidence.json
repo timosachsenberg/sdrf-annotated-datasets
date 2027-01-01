@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc10753164",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10753164"
     }
   ],
   "claims": [
@@ -53,9 +58,18 @@
       "location": "comment[cleavage agent details] rows 1-24",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc10753164"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD045850 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC10753164), which names this accession, describes S-TRAP digestion of 20 µg of protein lysate and states: \"Following trypsin/Lys-C digestion peptides were eluted, lyophilized to dryness using CentriVap (Labconco)\". The PRIDE project record names only \"trypsin specificity\" as a setting of the DIA-NN search."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-24",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pmc10753164"
+      ],
+      "evidence": "The publication (PMC10753164), which names this accession, describes S-TRAP digestion of 20 µg of protein lysate and states: \"Following trypsin/Lys-C digestion peptides were eluted, lyophilized to dryness using CentriVap (Labconco)\". The PRIDE project record names only \"trypsin specificity\" as a setting of the DIA-NN search."
     },
     {
       "id": "c5",
@@ -74,15 +88,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD045850 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-24",
-      "value": "NT=Lys-C;AC=MS:1001309",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"Following trypsin/Lys-C digestion peptides were eluted, lyophilized to dryness using CentriVap (Labconco), and a final peptide clean up performed using SDB stage tips (GL Sciences)\". This establishes NT=Lys-C;AC=MS:1001309.",
-      "id": "c7"
     }
   ],
   "limitations": [

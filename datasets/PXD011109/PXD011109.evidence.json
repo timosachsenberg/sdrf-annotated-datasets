@@ -62,9 +62,10 @@
       "location": "comment[cleavage agent details] rows 1-18",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "files",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD011109 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the two deposited Mascot result files 20170424_EWM_RGA1_A_progenesis.xml and 20170424_EWM_RGA1_B_progenesis.xml hold \"<CLE>Trypsin</CLE>\", and the two mzid files name the enzyme \"Trypsin\" (MS:1001251). The accessible sources do not name the digestion enzyme: the PRIDE record does not describe the digestion, and no open full text of a publication was found."
     },
     {
       "id": "c6",

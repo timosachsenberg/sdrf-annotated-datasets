@@ -39,6 +39,74 @@
         "findings": []
       },
       "note": "Independent mechanical gate: parse_sdrf validate-sdrf with OLS cache only, sdrf_review --baseline, schema check, and claim-value-occurs-in-column checks."
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:21Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "695b405fd7c42bfd6ea2303ba0a7cb4ad57271bbe8656067876b43b1ce8c4e05",
+      "sha256_after": "289349fdc0b815d5a31578ebe986ec453dcf42313dd4c7527d54b87383afdaae",
+      "evidence_sha256": "88a6713dfe5bd8b2f3cfbfc378e7dda04b1398fffc32e7aa8395278c1d30234e",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 12,
+        "runs": [
+          "200730_MS082_U2OS_AMBRA1-KO_0h-1_Slot1-31_1_4674.d.7z",
+          "200730_MS082_U2OS_AMBRA1-KO_0h-2_Slot1-37_1_4684.d.7z",
+          "200730_MS082_U2OS_AMBRA1-KO_0h-3_Slot1-43_1_4694.d.7z",
+          "200730_MS082_U2OS_AMBRA1-KO_24h-1_Slot1-33_1_4676.d.7z",
+          "200730_MS082_U2OS_AMBRA1-KO_24h-2_Slot1-39_1_4686.d.7z",
+          "200730_MS082_U2OS_AMBRA1-KO_24h-3_Slot1-45_1_4696.d.7z",
+          "200730_MS082_U2OS_Control_0h-1_Slot1-28_1_4669.d.7z",
+          "200730_MS082_U2OS_Control_0h-2_Slot1-34_1_4679.d.7z",
+          "200730_MS082_U2OS_Control_0h-3_Slot1-40_1_4689.d.7z",
+          "200730_MS082_U2OS_Control_24h-1_Slot1-30_1_4671.d.7z",
+          "200730_MS082_U2OS_Control_24h-2_Slot1-36_1_4681.d.7z",
+          "200730_MS082_U2OS_Control_24h-3_Slot1-42_1_4691.d.7z"
+        ],
+        "reason": {
+          "claim": "c4"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "NT=unspecific cleavage;AC=MS:1001956",
+            "to": "NT=Trypsin;AC=MS:1001251",
+            "cells": 12
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:30Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "289349fdc0b815d5a31578ebe986ec453dcf42313dd4c7527d54b87383afdaae",
+      "sha256_after": "289349fdc0b815d5a31578ebe986ec453dcf42313dd4c7527d54b87383afdaae",
+      "evidence_sha256": "88a6713dfe5bd8b2f3cfbfc378e7dda04b1398fffc32e7aa8395278c1d30234e",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

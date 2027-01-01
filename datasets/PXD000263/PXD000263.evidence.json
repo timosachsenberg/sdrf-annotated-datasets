@@ -67,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-16",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "files",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD000263 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The deposited PRIDE XML file PRIDE_Exp_Complete_Ac_30823.xml.gz describes the sample preparation as \"In Gel Protein Digestion\" with the protocol step value \"Trypsin\", name \"Enzyme\" (PRIDE:0000160), after reduction with DTT and alkylation with iodoacetamide. The PRIDE project record names the enzyme only among the search parameters: \"two miss cleavages; trypsin as enzyme\"."
     },
     {
       "id": "c6",

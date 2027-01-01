@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD046093/PXD046093.sdrf.tsv",
-  "artifact_sha256": "f01c3a5dbfef80969c8a65cc4cef59382f099b3df62f25290a2d0c276dcc95c3",
+  "artifact_sha256": "3610a2bd6b9d2d1dbc73c0ce5b129a2d0d28df1629af4306ec5ef8279b4ab98e",
   "dataset": "PXD046093",
   "sources": [
     {
@@ -23,6 +23,16 @@
       "id": "channel_table",
       "kind": "deposited-file",
       "location": "ftp://massive-ftp.ucsd.edu/v06/MSV000093089/methods/Set3 SampleID.xlsx (sheet Sheet1)"
+    },
+    {
+      "id": "pmc10882153",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10882153"
+    },
+    {
+      "id": "pmc8034418",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC8034418"
     }
   ],
   "claims": [
@@ -139,9 +149,20 @@
       "location": "comment[cleavage agent details] rows 1-90",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "massive"
+        "pmc10882153",
+        "pmc8034418"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the MassIVE project record and deposited file metadata for PXD046093 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC10882153, MassIVE MSV000093089) says that sample preparation and mass spectrometry were performed at the Indiana University Center for Proteome Analysis \"as previously published\" and cites Padgett 2021 (PMC8034418). That cited protocol states: \"alkylated with 10 mM chloroacetamide (CAM) followed by overnight digestion with trypsin/LysC mix (Promega).\" The details in the supplementary material of the publication could not be read."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-90",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pmc10882153",
+        "pmc8034418"
+      ],
+      "evidence": "The publication of this dataset (PMC10882153, MassIVE MSV000093089) says that sample preparation and mass spectrometry were performed at the Indiana University Center for Proteome Analysis \"as previously published\" and cites Padgett 2021 (PMC8034418). That cited protocol states: \"alkylated with 10 mM chloroacetamide (CAM) followed by overnight digestion with trypsin/LysC mix (Promega).\" The details in the supplementary material of the publication could not be read."
     },
     {
       "id": "c14",

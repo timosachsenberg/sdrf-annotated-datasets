@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD007911"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-123",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "search",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD007911 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. Porcine trypsin (\"sp|TRYP_PIG|\", \"Trypsin; EC 3.4.21.4\") is identified in all 12 deposited GPM result files of the in-gel and FASP optimisation runs, with 1 to 80 spectra. Three of the six FASP files also list LYSC_LYSEN (1 to 3 spectra), so an additional Lys-C step in FASP cannot be excluded. The PRIDE record names no enzyme (\"in-gel digestion, and filter-aided sample preparation (FASP) with in-solution digestion\"); for the ancient skin runs no result file is deposited."
     },
     {
       "id": "c6",

@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD063276 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc13443273",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13443273"
     }
   ],
   "claims": [
@@ -67,9 +72,20 @@
       "location": "comment[cleavage agent details] rows 1-9",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "files",
+        "pmc13443273"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD063276 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The deposited Sample_Legend_and_LC-MS_Settings_v01.docx states for each of the nine samples (ACE_0664_LE10 to LE18): \"200ug of proteome was digested with LysC and Trypsin\". The publication (PMC13443273), which names PXD063276 as its dataset, states: \"Proteins were digested with trypsin/LysC at 1 : 40 enzyme : proteome for 3 h at 37°C.\""
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-9",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "files",
+        "pmc13443273"
+      ],
+      "evidence": "The deposited Sample_Legend_and_LC-MS_Settings_v01.docx states for each of the nine samples (ACE_0664_LE10 to LE18): \"200ug of proteome was digested with LysC and Trypsin\". The publication (PMC13443273), which names PXD063276 as its dataset, states: \"Proteins were digested with trypsin/LysC at 1 : 40 enzyme : proteome for 3 h at 37°C.\""
     },
     {
       "id": "c6",
@@ -88,15 +104,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD063276 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-9",
-      "value": "NT=Lys-C;AC=MS:1001309",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"Proteins were digested with trypsin/LysC at 1 : 40 enzyme : proteome for 3 h at 37°C\". This establishes NT=Lys-C;AC=MS:1001309.",
-      "id": "c8"
     },
     {
       "id": "dissociation-hcd",

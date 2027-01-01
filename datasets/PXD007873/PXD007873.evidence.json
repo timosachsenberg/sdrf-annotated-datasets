@@ -71,9 +71,10 @@
       "location": "comment[cleavage agent details] rows 1-40",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD007873 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE record states for the Sequest HT search of all runs: \"with enzymatic specificity trypsin\". The eight deposited Proteome Discoverer files that were read (2, 7, 8, 25, 31, 32, 37 and 70.msf, of 40) hold the setting \"Trypsin (Full)\". The accessible sources do not name the digestion enzyme: the PRIDE record refers to the publication (PMID 30559480), whose full text is not openly available."
     },
     {
       "id": "c7",

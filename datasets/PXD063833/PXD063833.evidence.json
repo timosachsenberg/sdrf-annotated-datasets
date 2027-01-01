@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc12365141",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12365141"
     }
   ],
   "claims": [
@@ -53,9 +58,9 @@
       "location": "comment[cleavage agent details] rows 1-168",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc12365141"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD063833 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC12365141), which names PXD063833 as its dataset, states for the serum samples: \"digested with Trypsin (1 μg, Likuso, Shanghai, China) at 37 °C overnight\". For the PRM-MS validation cohort it states: \"Serum protein preparation and DDA-based spectral library construction followed identical protocols to those described for 4D-DIA-MS experiments\"."
     },
     {
       "id": "c5",

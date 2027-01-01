@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD070878/PXD070878.sdrf.tsv",
-  "artifact_sha256": "c088a56ec28743bcef2e8302970d103acada3647647cedcb4ed8e8fa56ac293a",
+  "artifact_sha256": "11d3add7f45c604748f28f91f81fd4fa4a5dd1930bba52441e3707fc9c8de9d9",
   "dataset": "PXD070878",
   "sources": [
     {
@@ -59,12 +59,83 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-44",
+      "location": "comment[cleavage agent details] rows 1, 6-44",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"proteins were digested on-bead with trypsin/LysC (5 μg) overnight at 37°C\". PRIDE data processing protocol: \"Search settings used trypsin/LysC digestion with up to 2 missed cleavages\". In the deposited evidence files of these 40 runs (S1, S4, S5, S6 and S7) at most 5% of the distinct peptides of a run end in E, so there is no sign of a further protease."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1, 6-44",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD070878 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"proteins were digested on-bead with trypsin/LysC (5 μg) overnight at 37°C\". PRIDE data processing protocol: \"Search settings used trypsin/LysC digestion with up to 2 missed cleavages\". In the deposited evidence files of these 40 runs (S1, S4, S5, S6 and S7) at most 5% of the distinct peptides of a run end in E, so there is no sign of a further protease."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] rows 2-4",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Glu-C is inferred, not stated by an accessible source. PRIDE: \"proteins were digested on-bead with trypsin/LysC (5 μg) overnight at 37°C\". The names of these three runs contain GluC (S2-1_Ecoli_DTB-S-acetylene_GluC_DTB-S-acetylene_500uM_1.raw), and in the deposited S2_evidence.txt 399 of 3445 distinct peptides (11% in each run) end in E, compared with at most 1% in the other E. coli cell runs (S4, S6). Most other peptides end in K or R, which fits trypsin/Lys-C plus Glu-C. The order is not stated."
+    },
+    {
+      "id": "cleavage-agent-4",
+      "location": "comment[cleavage agent details] (second column) rows 2-4",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Glu-C is inferred, not stated by an accessible source. PRIDE: \"proteins were digested on-bead with trypsin/LysC (5 μg) overnight at 37°C\". The names of these three runs contain GluC (S2-1_Ecoli_DTB-S-acetylene_GluC_DTB-S-acetylene_500uM_1.raw), and in the deposited S2_evidence.txt 399 of 3445 distinct peptides (11% in each run) end in E, compared with at most 1% in the other E. coli cell runs (S4, S6). Most other peptides end in K or R, which fits trypsin/Lys-C plus Glu-C. The order is not stated."
+    },
+    {
+      "id": "cleavage-agent-5",
+      "location": "comment[cleavage agent details] (third column) rows 2-4",
+      "value": "NT=glutamyl endopeptidase;AC=MS:1001917",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Glu-C is inferred, not stated by an accessible source. PRIDE: \"proteins were digested on-bead with trypsin/LysC (5 μg) overnight at 37°C\". The names of these three runs contain GluC (S2-1_Ecoli_DTB-S-acetylene_GluC_DTB-S-acetylene_500uM_1.raw), and in the deposited S2_evidence.txt 399 of 3445 distinct peptides (11% in each run) end in E, compared with at most 1% in the other E. coli cell runs (S4, S6). Most other peptides end in K or R, which fits trypsin/Lys-C plus Glu-C. The order is not stated."
+    },
+    {
+      "id": "cleavage-agent-6",
+      "location": "comment[cleavage agent details] rows 5",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Glu-C is inferred, not stated by an accessible source. PRIDE: \"proteins were digested on-bead with trypsin/LysC (5 μg) overnight at 37°C\". In the deposited S3_NrdA_NrdB_Thioacetylene_evidence.txt 71 of 201 distinct peptides end in E, 71 in K and 55 in R, and 42 of the 147 peptides that match the deposited NrdA and NrdB sequences follow an E. Trypsin/Lys-C alone does not give such termini; the BSA run S1 has none among 216 peptides. The order is not stated."
+    },
+    {
+      "id": "cleavage-agent-7",
+      "location": "comment[cleavage agent details] (second column) rows 5",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Glu-C is inferred, not stated by an accessible source. PRIDE: \"proteins were digested on-bead with trypsin/LysC (5 μg) overnight at 37°C\". In the deposited S3_NrdA_NrdB_Thioacetylene_evidence.txt 71 of 201 distinct peptides end in E, 71 in K and 55 in R, and 42 of the 147 peptides that match the deposited NrdA and NrdB sequences follow an E. Trypsin/Lys-C alone does not give such termini; the BSA run S1 has none among 216 peptides. The order is not stated."
+    },
+    {
+      "id": "cleavage-agent-8",
+      "location": "comment[cleavage agent details] (third column) rows 5",
+      "value": "NT=glutamyl endopeptidase;AC=MS:1001917",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Glu-C is inferred, not stated by an accessible source. PRIDE: \"proteins were digested on-bead with trypsin/LysC (5 μg) overnight at 37°C\". In the deposited S3_NrdA_NrdB_Thioacetylene_evidence.txt 71 of 201 distinct peptides end in E, 71 in K and 55 in R, and 42 of the 147 peptides that match the deposited NrdA and NrdB sequences follow an E. Trypsin/Lys-C alone does not give such termini; the BSA run S1 has none among 216 peptides. The order is not stated."
     },
     {
       "id": "c6",

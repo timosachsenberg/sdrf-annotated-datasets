@@ -72,9 +72,10 @@
       "location": "comment[cleavage agent details] rows 1-18",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pride-record",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD011742 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; two of the 18 deposited mzIdentML files were read (MSC_C_1309_2 and MSC_C_1309_3), both with \"<Enzyme missedCleavages=\"2\" id=\"ENZ_Trypsin_2\">\". The accessible sources do not name the digestion enzyme: the PRIDE project record says only that the proteins were \"carbamydomethylated, proteolysed and purified by solid phase extraction\", and the full text of the publication (PMID 31201797) was not accessible."
     },
     {
       "id": "c6",

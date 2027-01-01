@@ -166,6 +166,122 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:19Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "0e8f704e165601174bc11cdd4ce6d34f1b27767d2e5dd0e1962f0c07ebe34d36",
+      "sha256_after": "6a4ea6e1aab24b8ee74fe318b007100a5d33e16a6aa6334cf988e31bffe37c09",
+      "evidence_sha256": "53a71eb35069620e29c1f5ee6c55595f61e2d916c460f673524d60f6f5fdb4c4",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 60,
+        "runs": [
+          "19-01-17-19P01-latte10-01.raw",
+          "19-01-17-19P01-latte10-02.raw",
+          "19-01-17-19P01-latte11-01.raw",
+          "19-01-17-19P01-latte11-02.raw",
+          "19-01-17-19P01-latte12-01.raw",
+          "19-01-17-19P01-latte12-02.raw",
+          "19-01-17-19P01-latte14-01.raw",
+          "19-01-17-19P01-latte14-02.raw",
+          "19-01-17-19P01-latte15-01.raw",
+          "19-01-17-19P01-latte15-02.raw",
+          "19-01-17-19P01-latte16-01.raw",
+          "19-01-17-19P01-latte16-02.raw",
+          "19-01-17-19P01-latte18-01.raw",
+          "19-01-17-19P01-latte18-02.raw",
+          "19-01-17-19P01-latte19-01.raw",
+          "19-01-17-19P01-latte19-02.raw",
+          "19-01-17-19P01-latte22-01.raw",
+          "19-01-17-19P01-latte22-02.raw",
+          "19-01-17-19P01-latte23-01.raw",
+          "19-01-17-19P01-latte23-02.raw",
+          "19-01-17-19P01-latte24-01.raw",
+          "19-01-17-19P01-latte24-02.raw",
+          "19-01-17-19P01-latte25-01.raw",
+          "19-01-17-19P01-latte25-02.raw",
+          "19-01-17-19P01-latte27-01.raw",
+          "19-01-17-19P01-latte27-02.raw",
+          "19-01-17-19P01-latte28-01.raw",
+          "19-01-17-19P01-latte28-02.raw",
+          "19-01-17-19P01-latte29-01.raw",
+          "19-01-17-19P01-latte29-02.raw",
+          "19-01-17-19P01-latte3-01.raw",
+          "19-01-17-19P01-latte3-02.raw",
+          "19-01-17-19P01-latte31-01.raw",
+          "19-01-17-19P01-latte31-02.raw",
+          "19-01-17-19P01-latte32-01.raw",
+          "19-01-17-19P01-latte32-02.raw",
+          "19-01-17-19P01-latte33-01.raw",
+          "19-01-17-19P01-latte33-02.raw",
+          "19-01-17-19P01-latte34-01.raw",
+          "19-01-17-19P01-latte34-02.raw",
+          "19-01-17-19P01-latte35-01.raw",
+          "19-01-17-19P01-latte35-02.raw",
+          "19-01-17-19P01-latte37-01.raw",
+          "19-01-17-19P01-latte37-02.raw",
+          "19-01-17-19P01-latte38-01.raw",
+          "19-01-17-19P01-latte38-02.raw",
+          "19-01-17-19P01-latte39-01.raw",
+          "19-01-17-19P01-latte39-02.raw",
+          "19-01-17-19P01-latte4-01.raw",
+          "19-01-17-19P01-latte4-02.raw",
+          "19-01-17-19P01-latte40-01.raw",
+          "19-01-17-19P01-latte40-02.raw",
+          "19-01-17-19P01-latte5-01.raw",
+          "19-01-17-19P01-latte5-02.raw",
+          "19-01-17-19P01-latte6-01.raw",
+          "19-01-17-19P01-latte6-02.raw",
+          "19-01-17-19P01-latte8-01.raw",
+          "19-01-17-19P01-latte8-02.raw",
+          "19-01-17-19P01-latte9-01.raw",
+          "19-01-17-19P01-latte9-02.raw"
+        ],
+        "reason": {
+          "claim": "c4"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "NT=unspecific cleavage;AC=MS:1001956",
+            "to": "not applicable",
+            "cells": 60
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:30Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "6a4ea6e1aab24b8ee74fe318b007100a5d33e16a6aa6334cf988e31bffe37c09",
+      "sha256_after": "6a4ea6e1aab24b8ee74fe318b007100a5d33e16a6aa6334cf988e31bffe37c09",
+      "evidence_sha256": "53a71eb35069620e29c1f5ee6c55595f61e2d916c460f673524d60f6f5fdb4c4",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD011019/PXD011019.sdrf.tsv",
-  "artifact_sha256": "e387092f4b33e6b7f80798f976f7a8dd22bfd5a49b7f2a70bb9962e202829978",
+  "artifact_sha256": "7de7e70cc90546cffb053dedc3015218b14d6c88657a84576c40011b9dd69390",
   "dataset": "PXD011019",
   "sources": [
     {
@@ -23,6 +23,16 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD011019 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc6280240",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC6280240"
+    },
+    {
+      "id": "pmc6202784",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC6202784"
     }
   ],
   "claims": [
@@ -56,11 +66,24 @@
     {
       "id": "c4",
       "location": "comment[cleavage agent details] rows 1-26",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pmc6280240",
+        "pmc6202784",
+        "files"
+      ],
+      "evidence": "The publication (PMC6280240), which names PXD011019, states: \"the samples were first predigested with 1 : 50 (protease : protein ratio) Lys-C (Wako Pure Chemical Industries, Osaka, Japan) for 4 h, diluted 5-fold with 100 mM ammonium bicarbonate, and then digested for 16 h with 1 : 50 trypsin at room temperature\". The data article (PMC6202784) shortens this to \"digested with trypsin\" and refers to the same study. The deposited mqpar.xml lists Trypsin/P, which is the search setting. One protocol covers all 26 runs."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-26",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc6280240",
+        "pmc6202784",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD011019 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC6280240), which names PXD011019, states: \"the samples were first predigested with 1 : 50 (protease : protein ratio) Lys-C (Wako Pure Chemical Industries, Osaka, Japan) for 4 h, diluted 5-fold with 100 mM ammonium bicarbonate, and then digested for 16 h with 1 : 50 trypsin at room temperature\". The data article (PMC6202784) shortens this to \"digested with trypsin\" and refers to the same study. The deposited mqpar.xml lists Trypsin/P, which is the search setting. One protocol covers all 26 runs."
     },
     {
       "id": "c5",

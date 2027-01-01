@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD019835/PXD019835.sdrf.tsv",
-  "artifact_sha256": "95a24c21416e174f509e3772ba271b1929951ffd02c6407696f19e6b70fd9d9a",
+  "artifact_sha256": "933980eb6361d8b5f3058efc7ccb28c160530dbeffa81a48e317e5158ed95402",
   "dataset": "PXD019835",
   "sources": [
     {
@@ -70,11 +70,22 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-111",
-      "value": "not applicable",
+      "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD019835 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE sample processing protocol: \"prepared for proteomics using filter-aided sample preparation (FASP)\", with no enzyme named. The deposited MaxQuant summary.txt lists \"Trypsin/P\", \"Specific\" for the 5 DDA library runs. The deposited proteinGroups.txt identifies the added proteases as contaminants: lysyl endopeptidase (CON__P15636, 6 peptides, score 323.31, 52 MS/MS) and porcine trypsin (CON__P00761, 2 peptides, 9 MS/MS). PRIDE says the library came from \"a pooled mix of peptides from all the samples\", so both enzymes are assigned to all 111 runs."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-111",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. PRIDE sample processing protocol: \"prepared for proteomics using filter-aided sample preparation (FASP)\", with no enzyme named. The deposited MaxQuant summary.txt lists \"Trypsin/P\", \"Specific\" for the 5 DDA library runs. The deposited proteinGroups.txt identifies the added proteases as contaminants: lysyl endopeptidase (CON__P15636, 6 peptides, score 323.31, 52 MS/MS) and porcine trypsin (CON__P00761, 2 peptides, 9 MS/MS). PRIDE says the library came from \"a pooled mix of peptides from all the samples\", so both enzymes are assigned to all 111 runs."
     },
     {
       "id": "c6",

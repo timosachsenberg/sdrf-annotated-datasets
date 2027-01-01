@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD071489/PXD071489.sdrf.tsv",
-  "artifact_sha256": "5e2a29b0be31dbe7f2aebbbe0515a0e4fac58a61dfc237a70d6cee33c5c24ad0",
+  "artifact_sha256": "cbc3a8203d5d597f8496d844aca22d882c96007ff001e14420449e236a967ad4",
   "dataset": "PXD071489",
   "sources": [
     {
@@ -60,11 +60,12 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-18",
-      "value": "not applicable",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD071489 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE sample processing protocol: \"Each fraction was subjected to in-gel digestion\", with no enzyme named. The deposited combined_protein.tsv identifies bovine trypsin (sp|P00760|TRY1_BOVIN) with 3868 spectra in total and 565 to 796 in each of the 6 samples. It is the most abundant of the 20 entries that are not Arabidopsis proteins, and no other digestion protease is among them. The 18 runs are 3 gel fractions of each of these 6 samples (descriptionoffiles.txt), so the value applies to all."
     },
     {
       "id": "c6",

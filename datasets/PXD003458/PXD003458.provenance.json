@@ -186,6 +186,103 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "76ff89f70f9488d090f20f2cf139ca7bfbd43a68f8bf2a5aeab21537e778cc45",
+      "sha256_after": "62f54c2e397aef0ebd66f5a478a1a23e811fe870881aba661d780ea95ce5761a",
+      "evidence_sha256": "d97a133780c26575d7c6dd36f22fd2cab6cc704397a98fdec53f2f64b49dc7ea",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 40,
+        "runs": [
+          "20141119_Qep7_JRW_SA_G10_2.raw",
+          "20141119_Qep7_JRW_SA_G10_6.raw",
+          "20141119_Qep7_JRW_SA_G11_L2_141202175811.raw",
+          "20141119_Qep7_JRW_SA_G11_L6.raw",
+          "20141119_Qep7_JRW_SA_G12_L2.raw",
+          "20141119_Qep7_JRW_SA_G12_L6.raw",
+          "20141119_Qep7_JRW_SA_G13_L2.raw",
+          "20141119_Qep7_JRW_SA_G13_L6.raw",
+          "20141119_Qep7_JRW_SA_G14_L2.raw",
+          "20141119_Qep7_JRW_SA_G14_L6.raw",
+          "20141119_Qep7_JRW_SA_G15_L2.raw",
+          "20141119_Qep7_JRW_SA_G15_L6.raw",
+          "20141119_Qep7_JRW_SA_G16_L2.raw",
+          "20141119_Qep7_JRW_SA_G16_L6.raw",
+          "20141119_Qep7_JRW_SA_G17_L2.raw",
+          "20141119_Qep7_JRW_SA_G17_L6.raw",
+          "20141119_Qep7_JRW_SA_G18_L2.raw",
+          "20141119_Qep7_JRW_SA_G18_L6.raw",
+          "20141119_Qep7_JRW_SA_G19_L2.raw",
+          "20141119_Qep7_JRW_SA_G19_L6.raw",
+          "20141119_Qep7_JRW_SA_G1_2.raw",
+          "20141119_Qep7_JRW_SA_G1_6.raw",
+          "20141119_Qep7_JRW_SA_G20_L2.raw",
+          "20141119_Qep7_JRW_SA_G20_L6.raw",
+          "20141119_Qep7_JRW_SA_G2_2.raw",
+          "20141119_Qep7_JRW_SA_G2_6.raw",
+          "20141119_Qep7_JRW_SA_G3_2.raw",
+          "20141119_Qep7_JRW_SA_G3_6.raw",
+          "20141119_Qep7_JRW_SA_G4_2.raw",
+          "20141119_Qep7_JRW_SA_G4_6.raw",
+          "20141119_Qep7_JRW_SA_G5_2.raw",
+          "20141119_Qep7_JRW_SA_G5_6.raw",
+          "20141119_Qep7_JRW_SA_G6_2.raw",
+          "20141119_Qep7_JRW_SA_G6_6.raw",
+          "20141119_Qep7_JRW_SA_G7_2.raw",
+          "20141119_Qep7_JRW_SA_G7_6.raw",
+          "20141119_Qep7_JRW_SA_G8_2.raw",
+          "20141119_Qep7_JRW_SA_G8_6.raw",
+          "20141119_Qep7_JRW_SA_G9_2.raw",
+          "20141119_Qep7_JRW_SA_G9_6.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-3"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "not applicable",
+            "cells": 40
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:28Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "62f54c2e397aef0ebd66f5a478a1a23e811fe870881aba661d780ea95ce5761a",
+      "sha256_after": "62f54c2e397aef0ebd66f5a478a1a23e811fe870881aba661d780ea95ce5761a",
+      "evidence_sha256": "d97a133780c26575d7c6dd36f22fd2cab6cc704397a98fdec53f2f64b49dc7ea",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

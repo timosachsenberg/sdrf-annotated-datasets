@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc10568330",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10568330"
     }
   ],
   "claims": [
@@ -62,9 +67,9 @@
       "location": "comment[cleavage agent details] rows 1-12",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc10568330"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD043141 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC10568330), which names this accession, states that protein was mixed with DB lysis buffer, \"trypsin (Promega) and 100 mM TEAB buffer to make the final volume up to 100 μL. The mixture was incubated for 4 h at 37°C. Subsequently, trypsin and CaCl2 (Sinopharm chemical reagent Co., Ltd) were added, and the samples were incubated overnight.\" The PRIDE project record does not describe the digestion."
     },
     {
       "id": "c6",

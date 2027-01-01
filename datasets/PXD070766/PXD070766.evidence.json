@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc13043812",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13043812"
     }
   ],
   "claims": [
@@ -53,9 +58,18 @@
       "location": "comment[cleavage agent details] rows 1-12",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc13043812"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD070766 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC13043812), which names this accession, states for the biotinylated proteins on streptavidin beads: \"LysC (750 ng) was added, and the samples were incubated for 1 h at 37 \u00b0C with shaking at 1150 rpm. Trypsin (750 ng) was then added, and the digestion mixture was incubated for 16 h at 37 \u00b0C\". The PRIDE project record mentions only trypsin missed cleavages as a search parameter."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-12",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pmc13043812"
+      ],
+      "evidence": "The publication (PMC13043812), which names this accession, states for the biotinylated proteins on streptavidin beads: \"LysC (750 ng) was added, and the samples were incubated for 1 h at 37 \u00b0C with shaking at 1150 rpm. Trypsin (750 ng) was then added, and the digestion mixture was incubated for 16 h at 37 \u00b0C\". The PRIDE project record mentions only trypsin missed cleavages as a search parameter."
     },
     {
       "id": "c5",
@@ -74,15 +88,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD070766 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-12",
-      "value": "NT=Lys-C;AC=MS:1001309",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"LysC (750 ng) was added, and the samples were incubated for 1 h at 37 \u00b0C with shaking at 1150 rpm\". This establishes NT=Lys-C;AC=MS:1001309.",
-      "id": "c7"
     }
   ],
   "limitations": [

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD046997/PXD046997.sdrf.tsv",
-  "artifact_sha256": "d5f78e0660bc5c7d9c873a0ba93b6bffc39db50e2b1e5e598e27fb63e3b563f9",
+  "artifact_sha256": "ecbfd56fe7bab139f66a64b8bd7d8ce0cd24af2b3e677ce15f5ee3beb878ea60",
   "dataset": "PXD046997",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc11848796",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC11848796"
     }
   ],
   "claims": [
@@ -62,9 +67,11 @@
       "location": "comment[cleavage agent details] rows 1-20",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc11848796",
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD046997 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC11848796), which names PXD046997, states: \"All bands were digested in-gel using trypsin, by adding 5 μL of 10 ng/μL trypsin in 50 mM ammonium bicarbonate and incubating overnight\". The PRIDE text has the same sentence with \"10 ng/μL trypsin or chymotrypsin\", but begins \"All bands were digested in-gel using trypsin\" and names a search for \"fully tryptic peptides\". All 20 deposited pepXML files give the enzyme \"stricttrypsin\" with cleavage at K and R. In a 1.5 MB section of each file, 86 to 447 fully tryptic top hits had an expect value below 0.001, so no run is a chymotryptic digest."
     },
     {
       "id": "c6",

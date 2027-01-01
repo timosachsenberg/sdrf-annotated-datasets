@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD067002/PXD067002.sdrf.tsv",
-  "artifact_sha256": "d6ec59db2dfc4bacd338bdcf916d5b31c18a8565636a31da59d609d5fa832bb2",
+  "artifact_sha256": "002e6aa60570416ad61267338747795afa0cfa525e51a6499708d32a4023b022",
   "dataset": "PXD067002",
   "sources": [
     {
@@ -23,6 +23,16 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD067002 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "pmc13170675",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13170675"
+    },
+    {
+      "id": "pmc10563155",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10563155"
     }
   ],
   "claims": [
@@ -65,11 +75,24 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-20",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "pmc13170675",
+        "pmc10563155"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. The publication (PMC13170675) states for the TurboID samples: \"Bead bound protein complexes (in the case of the TurboID experiment) were processed and digested as described elsewhere (73, 74)\". Reference 74 (PMC10563155) is a \"two-step digestion protocol with the sequential use of Lys-C protease for on-bead digestion followed by in-solution digestion of the released proteins with trypsin\". Trypsin is supported by PRIDE, which mentions \"tryptic digests\" and a \"trypsin/P\" library. The chymotrypsin in the paper belongs to the gel-based DVL phosphorylation experiments. All 20 runs are TurboID samples."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-20",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc13170675",
+        "pmc10563155"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD067002 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. The publication (PMC13170675) states for the TurboID samples: \"Bead bound protein complexes (in the case of the TurboID experiment) were processed and digested as described elsewhere (73, 74)\". Reference 74 (PMC10563155) is a \"two-step digestion protocol with the sequential use of Lys-C protease for on-bead digestion followed by in-solution digestion of the released proteins with trypsin\". Trypsin is supported by PRIDE, which mentions \"tryptic digests\" and a \"trypsin/P\" library. The chymotrypsin in the paper belongs to the gel-based DVL phosphorylation experiments. All 20 runs are TurboID samples."
     },
     {
       "id": "c6",
@@ -88,15 +111,6 @@
         "pride"
       ],
       "evidence": "The technical replicate value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD067002 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
-    },
-    {
-      "location": "comment[cleavage agent details] rows 1-20",
-      "value": "NT=Chymotrypsin;AC=MS:1001306",
-      "source_ids": [
-        "files"
-      ],
-      "evidence": "The digestion protocol states verbatim: \"Subsequently, the tryptic digests were cleaved by chymotrypsin (5 ng/μl, sequencing grade, Roche, in 25 mM ammonium bicarbonate) for 2 hours at 37°C\". This establishes NT=Chymotrypsin;AC=MS:1001306.",
-      "id": "c8"
     },
     {
       "id": "ms2-analyzer-orbitrap",

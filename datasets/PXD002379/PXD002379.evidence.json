@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD002379/PXD002379.sdrf.tsv",
-  "artifact_sha256": "03fb2f088c8d1d7cb4331256837cb4863cbde17570132f06578391d31db1d775",
+  "artifact_sha256": "f90a80c36c07e59d71f8a841f0ff253cf8f268f3e68cb801bd454a5dbf140633",
   "dataset": "PXD002379",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc4762381",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4762381"
     }
   ],
   "claims": [
@@ -62,9 +67,20 @@
       "location": "comment[cleavage agent details] rows 1-28",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc4762381"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD002379 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"Lys-C/trypsin (Promega) was next added in a 1:25 ratio (enzyme:protein) and incubated at 37°C for four hours. Samples were then diluted to <1M urea by the addition of 50mM AMBIC and digested overnight at 37°C.\" The publication (PMC4762381), which names PXD002379, gives the same protocol. One protocol is described for all samples, so both enzymes apply to all 28 runs."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-28",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "pmc4762381"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"Lys-C/trypsin (Promega) was next added in a 1:25 ratio (enzyme:protein) and incubated at 37°C for four hours. Samples were then diluted to <1M urea by the addition of 50mM AMBIC and digested overnight at 37°C.\" The publication (PMC4762381), which names PXD002379, gives the same protocol. One protocol is described for all samples, so both enzymes apply to all 28 runs."
     },
     {
       "id": "c6",

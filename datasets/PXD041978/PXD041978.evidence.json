@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc10593804",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10593804"
     }
   ],
   "claims": [
@@ -53,9 +58,9 @@
       "location": "comment[cleavage agent details] rows 1-24",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc10593804"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD041978 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC10593804), which names this accession, states for 50 μg of protein per sample: \"The proteins were digested by adding trypsin (proteomics grade, Roche) at a 1/50 enzyme/protein ratio (w/w) and incubation at 37 °C overnight.\" The PRIDE project record names Trypsin/P only as the enzyme of the MaxQuant search."
     },
     {
       "id": "c5",

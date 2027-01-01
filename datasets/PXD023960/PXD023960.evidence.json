@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD023960/PXD023960.sdrf.tsv",
-  "artifact_sha256": "02a80f900873aec1d558b8dac1522d59df1ac161db994a93e9e8ae66f9fb4344",
+  "artifact_sha256": "4c899b400b1a4722e79cfc88c9737ff2add377acfd8e56964a86f96cc2f665c6",
   "dataset": "PXD023960",
   "sources": [
     {
@@ -133,11 +133,22 @@
     {
       "id": "c12",
       "location": "comment[cleavage agent details] rows 1-77",
-      "value": "not applicable",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD023960 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE sample processing protocol: \"Cells were processed using the iST-NHS kit (Preomics)\", without naming enzymes. Of 12,169 entries in the deposited peptides.txt 7,075 end in K and 4,961 in R (99% together). The deposited proteinGroups.txt reports both added proteases as contaminants: CON__P15636 (Achromobacter lysyl endopeptidase) with 7 peptides and 696 MS/MS counts, found in all nine experiments, and CON__P00761 (pig trypsin) with 4 peptides and 100 MS/MS counts."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-77",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. PRIDE sample processing protocol: \"Cells were processed using the iST-NHS kit (Preomics)\", without naming enzymes. Of 12,169 entries in the deposited peptides.txt 7,075 end in K and 4,961 in R (99% together). The deposited proteinGroups.txt reports both added proteases as contaminants: CON__P15636 (Achromobacter lysyl endopeptidase) with 7 peptides and 696 MS/MS counts, found in all nine experiments, and CON__P00761 (pig trypsin) with 4 peptides and 100 MS/MS counts."
     },
     {
       "id": "c13",

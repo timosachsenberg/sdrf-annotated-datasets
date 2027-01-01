@@ -18,6 +18,21 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc5570998",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC5570998"
+    },
+    {
+      "id": "pmc4729823",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4729823"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD006419"
     }
   ],
   "claims": [
@@ -62,9 +77,11 @@
       "location": "comment[cleavage agent details] rows 1-39",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc5570998",
+        "pmc4729823",
+        "search"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD006419 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC5570998) says that gel fractions were \"prepared for in-gel digestion as previously described\" and cites Malmström 2016 (PMC4729823), which states: \"Proteins were digested by incubation with 100 μl trypsin (sequence grade modified trypsin porcine, Promega\". For conditioned medium it cites Sjöholm 2014, whose full text was not available. All 39 deposited pep.xml files give <sample_enzyme name=\"trypsin\">."
     },
     {
       "id": "c6",

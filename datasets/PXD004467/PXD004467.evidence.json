@@ -63,9 +63,10 @@
       "location": "comment[cleavage agent details] rows 1-18",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pride-record"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD004467 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; PRIDE gives for the PEAKS search \"enzyme specificity: trypsin; maximum missed cleavages: 2\", and the Enzymes element of all six deposited mzid files is name=\"Trypsin\" (MS:1001251). The accessible sources do not name the enzyme of the digestion step: the PRIDE sample protocol ends with tissue and hemolymph sampling, and of the publication (PMID 27384112) only the abstract was available."
     },
     {
       "id": "c5",

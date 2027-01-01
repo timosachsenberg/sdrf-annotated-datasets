@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD002928/PXD002928.sdrf.tsv",
-  "artifact_sha256": "6b97f70e28b27629bb88d2f819e7088a563673b0bfeef89e446dffd20d3795be",
+  "artifact_sha256": "8acb8f7df1096476da05c89f1b2fe5a3fd6a91fc738fdb334ae03a2508a8aa61",
   "dataset": "PXD002928",
   "sources": [
     {
@@ -23,6 +23,11 @@
       "id": "design_tables",
       "kind": "search-output",
       "location": "Deposited MaxQuant experimentalDesign table(s) in the search-result files under https://ftp.pride.ebi.ac.uk/pride/data/archive/ for PXD002928"
+    },
+    {
+      "id": "pmc4685757",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4685757"
     }
   ],
   "claims": [
@@ -55,12 +60,36 @@
     },
     {
       "id": "c4",
-      "location": "comment[cleavage agent details] rows 1-144",
+      "location": "comment[cleavage agent details] rows 1-12, 25-36, 73-96, 121-144",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "pmc4685757",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"LysC was added to the samples in a 50:1 (protein:LysC) ratio and the samples were then incubated at 30 °C over night. The samples were then split in half.\" and \"The other half was kept a LysC fraction.\" The publication (PMC4685757) states the same. Runs were assigned with the deposited summary.txt (SEARCH.zip): these 72 runs have experiment names ending in _LY and Enzyme \"LysC\"."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 13-24, 37-72, 97-120",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "pmc4685757",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"LysC was added to the samples in a 50:1 (protein:LysC) ratio\" and, after overnight digestion and splitting, \"One half was diluted to 0.8 M urea with digest buffer and Trypsin was added in a 50:1 ratio.\" The publication (PMC4685757) calls these samples \"LysC/Trypsin double-digested\". Runs were assigned with the deposited summary.txt (SEARCH.zip): these 72 runs have experiment names ending in _TR and Enzyme \"LysC;Trypsin/P\"."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] (second column) rows 13-24, 37-72, 97-120",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc4685757",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD002928 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"LysC was added to the samples in a 50:1 (protein:LysC) ratio\" and, after overnight digestion and splitting, \"One half was diluted to 0.8 M urea with digest buffer and Trypsin was added in a 50:1 ratio.\" The publication (PMC4685757) calls these samples \"LysC/Trypsin double-digested\". Runs were assigned with the deposited summary.txt (SEARCH.zip): these 72 runs have experiment names ending in _TR and Enzyme \"LysC;Trypsin/P\"."
     },
     {
       "id": "c5",

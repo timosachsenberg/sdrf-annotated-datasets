@@ -89,7 +89,7 @@
       "source_ids": [
         "massive"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the MassIVE project record and deposited file metadata for PXD006796 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Not confirmed: no accessible source names the enzyme. The MassIVE record MSV000081195 only describes \"a LC-MS/MS quantitative analysis based on iBAQ label free quantitation\" of human milk caseins. The abstract of the publication (PMID 28925267) names no enzyme and the full text was not available. The MaxQuant archives in the search folder of the deposit could not be downloaded and were not read."
     },
     {
       "id": "c6",

@@ -39,6 +39,107 @@
         "findings": []
       },
       "note": "Independent mechanical gate: parse_sdrf validate-sdrf with OLS cache only, sdrf_review --baseline, schema check, and claim-value-occurs-in-column checks."
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:22Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "dbc3ffdd9db39eb48677b77a57f54cb399fc1cfc45cccf7125a2765cf47e9f82",
+      "sha256_after": "f502a7f6125c60c46cdf6ee66c357a4aa7092d6314b3f690a9a26b7d86f411d6",
+      "evidence_sha256": "62356822891194268b40a8ac80587bdc02afaa4fa1683eb381852025ecf53ead",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 36,
+        "runs": [
+          "A11-09066.raw.gz",
+          "A11-09067.raw.gz",
+          "A11-09068.raw.gz",
+          "A11-09070.raw.gz",
+          "A11-09071.raw.gz",
+          "A11-09072.raw.gz",
+          "A11-09075.raw.gz",
+          "A11-09076.raw.gz",
+          "A11-09077.raw.gz",
+          "A11-09080.raw.gz",
+          "A11-09081.raw.gz",
+          "A11-09082.raw.gz",
+          "A11-09085.raw.gz",
+          "A11-09086.raw.gz",
+          "A11-09087.raw.gz",
+          "A11-09090.raw.gz",
+          "A11-09091.raw.gz",
+          "A11-09092.raw.gz",
+          "A11-11314.raw.gz",
+          "A11-11315.raw.gz",
+          "A11-11316.raw.gz",
+          "A11-11318.raw.gz",
+          "A11-11319.raw.gz",
+          "A11-11320.raw.gz",
+          "A11-11322.raw.gz",
+          "A11-11323.raw.gz",
+          "A11-11324.raw.gz",
+          "A11-11326.raw.gz",
+          "A11-11327.raw.gz",
+          "A11-11328.raw.gz",
+          "A11-11330.raw.gz",
+          "A11-11331.raw.gz",
+          "A11-11332.raw.gz",
+          "A11-11334.raw.gz",
+          "A11-11335.raw.gz",
+          "A11-11336.raw.gz"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 36
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:28Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "f502a7f6125c60c46cdf6ee66c357a4aa7092d6314b3f690a9a26b7d86f411d6",
+      "sha256_after": "f502a7f6125c60c46cdf6ee66c357a4aa7092d6314b3f690a9a26b7d86f411d6",
+      "evidence_sha256": "62356822891194268b40a8ac80587bdc02afaa4fa1683eb381852025ecf53ead",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

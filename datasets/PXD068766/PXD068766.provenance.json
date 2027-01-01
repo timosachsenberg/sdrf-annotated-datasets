@@ -217,6 +217,83 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T14:27:39Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "7deae83b63095f8b08bc7cb421c34335543c2f2f31baf4b991a889e8ed7cc4c8",
+      "sha256_after": "6c78c4fb37882ef169d15fd24e17381413fb3c3e05cefc300c17841b328efadd",
+      "evidence_sha256": "8ffda27931ee69be489cccc48540fad93c6357fd1532b42886508b8f5a6cfaaf",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 6,
+        "runs": [
+          "tc_2025July04_FAIMS_Blank_5ul_Rep1.mzML",
+          "tc_2025July04_FAIMS_Blank_5ul_Rep2.mzML",
+          "tc_2025July04_FAIMS_Blank_5ul_Rep3.mzML"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-3"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Lys-C;AC=MS:1001309",
+            "to": "not applicable",
+            "cells": 3,
+            "runs": [
+              "tc_2025July04_FAIMS_Blank_5ul_Rep1.mzML",
+              "tc_2025July04_FAIMS_Blank_5ul_Rep2.mzML",
+              "tc_2025July04_FAIMS_Blank_5ul_Rep3.mzML"
+            ]
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "not applicable",
+            "cells": 3,
+            "runs": [
+              "tc_2025July04_FAIMS_Blank_5ul_Rep1.mzML",
+              "tc_2025July04_FAIMS_Blank_5ul_Rep2.mzML",
+              "tc_2025July04_FAIMS_Blank_5ul_Rep3.mzML"
+            ]
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:40:46Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "6c78c4fb37882ef169d15fd24e17381413fb3c3e05cefc300c17841b328efadd",
+      "sha256_after": "6c78c4fb37882ef169d15fd24e17381413fb3c3e05cefc300c17841b328efadd",
+      "evidence_sha256": "8ffda27931ee69be489cccc48540fad93c6357fd1532b42886508b8f5a6cfaaf",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

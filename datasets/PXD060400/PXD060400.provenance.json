@@ -125,6 +125,81 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "e459a8afb217e5024ee493d99e0fd31c152d2f78b68f6ebfb38fb2186a30b73b",
+      "sha256_after": "301070cacc9600599ed668ea271569526b39d92dd09bd2ea516221b78b0a0116",
+      "evidence_sha256": "dc942fdab90d66dd1c227f1f7c3b54de202d455d29b5fbee23d4d39e7cce8e22",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 19,
+        "runs": [
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r1_1.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r1_2.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r1_3.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r1_4.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r1_5.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r2_1.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r2_2.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r2_3.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r2_4.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r2_5.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r3_2.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r3_3.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r3_4.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r3_5.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r4_1.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r4_2.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r4_3.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r4_4.raw",
+          "OR3_2023_08_26_ClGoe_exo_sDIA_r4_5.raw"
+        ],
+        "reason": {
+          "claim": "c5"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "not applicable",
+            "to": "NT=Trypsin;AC=MS:1001251",
+            "cells": 19
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:32Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "301070cacc9600599ed668ea271569526b39d92dd09bd2ea516221b78b0a0116",
+      "sha256_after": "301070cacc9600599ed668ea271569526b39d92dd09bd2ea516221b78b0a0116",
+      "evidence_sha256": "dc942fdab90d66dd1c227f1f7c3b54de202d455d29b5fbee23d4d39e7cce8e22",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

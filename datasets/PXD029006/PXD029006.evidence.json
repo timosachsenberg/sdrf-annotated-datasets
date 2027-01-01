@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc8795404",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC8795404"
     }
   ],
   "claims": [
@@ -53,9 +58,9 @@
       "location": "comment[cleavage agent details] rows 1-72",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc8795404"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD029006 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC8795404), which names this accession in its section on dynamic proteomics, states that sample preparation involved reduction, alkylation and \"digestion with trypsin (Promega; overnight with 50:1 protein:trypsin ratio)\". The PRIDE project record names only \"full tryptic specificity\" as a Mascot search criterion."
     },
     {
       "id": "c5",

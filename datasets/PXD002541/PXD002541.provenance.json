@@ -195,6 +195,120 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "1674b5e04dfb5d03f5e60ae21c28fd7afc27545451be7f50e95cfbc6464c3067",
+      "sha256_after": "d8a7e24efe63973b61b284beb535cc6f70a94ceb49c445760cf53182e63d5791",
+      "evidence_sha256": "3c0df41758a8504c95ea8a2f914d7ba7a095d1dce8f58ebaa267b708338d0ca2",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 49,
+        "runs": [
+          "121025SL_australia_F1.raw",
+          "121025SL_australia_F10.raw",
+          "121025SL_australia_F11.raw",
+          "121025SL_australia_F12.raw",
+          "121025SL_australia_F2.raw",
+          "121025SL_australia_F3.raw",
+          "121025SL_australia_F4.raw",
+          "121025SL_australia_F5.raw",
+          "121025SL_australia_F6.raw",
+          "121025SL_australia_F7.raw",
+          "121025SL_australia_F8.raw",
+          "121025SL_australia_F9.raw",
+          "121122SL_australia_batch2_F2.raw",
+          "121125SL_australia_batch2_F1.raw",
+          "121125SL_australia_batch2_F10.raw",
+          "121125SL_australia_batch2_F11.raw",
+          "121125SL_australia_batch2_F12.raw",
+          "121125SL_australia_batch2_F3.raw",
+          "121125SL_australia_batch2_F4.raw",
+          "121125SL_australia_batch2_F5.raw",
+          "121125SL_australia_batch2_F6.raw",
+          "121125SL_australia_batch2_F7.raw",
+          "121125SL_australia_batch2_F8.raw",
+          "121125SL_australia_batch2_F9.raw",
+          "130312SL_australia_rep3_F1.raw",
+          "130312SL_australia_rep3_F10.raw",
+          "130312SL_australia_rep3_F11.raw",
+          "130312SL_australia_rep3_F12.raw",
+          "130312SL_australia_rep3_F2.raw",
+          "130312SL_australia_rep3_F3.raw",
+          "130312SL_australia_rep3_F4.raw",
+          "130312SL_australia_rep3_F5.raw",
+          "130312SL_australia_rep3_F6.raw",
+          "130312SL_australia_rep3_F7.raw",
+          "130312SL_australia_rep3_F8.raw",
+          "130312SL_australia_rep3_F9.raw",
+          "130312SL_australia_rep3_F9_2.raw",
+          "130314SL_australia_cell-lysate_F1.raw",
+          "130314SL_australia_cell-lysate_F10.raw",
+          "130314SL_australia_cell-lysate_F11.raw",
+          "130314SL_australia_cell-lysate_F12.raw",
+          "130314SL_australia_cell-lysate_F2.raw",
+          "130314SL_australia_cell-lysate_F3.raw",
+          "130314SL_australia_cell-lysate_F4.raw",
+          "130314SL_australia_cell-lysate_F5.raw",
+          "130314SL_australia_cell-lysate_F6.raw",
+          "130314SL_australia_cell-lysate_F7.raw",
+          "130314SL_australia_cell-lysate_F8.raw",
+          "130314SL_australia_cell-lysate_F9.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Trypsin;AC=MS:1001251",
+            "cells": 49
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:28Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "d8a7e24efe63973b61b284beb535cc6f70a94ceb49c445760cf53182e63d5791",
+      "sha256_after": "d8a7e24efe63973b61b284beb535cc6f70a94ceb49c445760cf53182e63d5791",
+      "evidence_sha256": "3c0df41758a8504c95ea8a2f914d7ba7a095d1dce8f58ebaa267b708338d0ca2",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

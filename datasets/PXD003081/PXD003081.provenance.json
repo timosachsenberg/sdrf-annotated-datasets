@@ -523,6 +523,27 @@
         "findings": []
       },
       "note": "Independent review of the gel-slice fraction correction (source name, fraction identifier)."
+    },
+    {
+      "index": 6,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:28Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "2dfdc4275c4f3d9ca0040ce7c90047fbacf62f44bf11f36f791be2b723659aba",
+      "sha256_after": "2dfdc4275c4f3d9ca0040ce7c90047fbacf62f44bf11f36f791be2b723659aba",
+      "evidence_sha256": "a5119cd18338659849e90917a1503e261a7881499588306705815d63463766fe",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

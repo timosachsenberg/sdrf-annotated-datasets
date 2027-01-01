@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD007776/PXD007776.sdrf.tsv",
-  "artifact_sha256": "376154c32ac2ce8aef37c59389365e754e699ac2c731310868ade6179b3a37bf",
+  "artifact_sha256": "dcb886bfb86a0ec5b9b8b31fe710405ea19c0d748ab15784b8241af9e02724f0",
   "dataset": "PXD007776",
   "sources": [
     {
@@ -65,11 +65,11 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-24",
-      "value": "NT=unspecific cleavage;AC=MS:1001956",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD007776 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE record does not describe the digestion and the full text of the paper (PMID 29080872) was not accessible. The deposited Mascot export F040800.xml states \"<CLE>Trypsin</CLE>\" with \"<PFA>1</PFA>\" (one missed cleavage). Of 3327 distinct peptide sequences in this file 3302 end in K or R. The abstract calls the study \"shotgun proteomics\". The export covers one merged search; the value is applied to all 24 runs of the same study."
     },
     {
       "id": "c6",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD021789/PXD021789.sdrf.tsv",
-  "artifact_sha256": "695b405fd7c42bfd6ea2303ba0a7cb4ad57271bbe8656067876b43b1ce8c4e05",
+  "artifact_sha256": "289349fdc0b815d5a31578ebe986ec453dcf42313dd4c7527d54b87383afdaae",
   "dataset": "PXD021789",
   "sources": [
     {
@@ -51,11 +51,12 @@
     {
       "id": "c4",
       "location": "comment[cleavage agent details] rows 1-12",
-      "value": "NT=unspecific cleavage;AC=MS:1001956",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD021789 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE: \"Samples were prepared using PreOmics iST sample preparation kit (PreOmics P.O.00001) as instructed by the kit's protocol.\" The kit enzymes are not named. All 12 deposited Byonic reports identify porcine trypsin (TRYP_PIG); the one whose settings were read (Control_0h-2) lists \"Cleavage residues\" RK and \"Peptide termini\" Fully specific. Lys-C cannot be excluded: 4 of the 12 reports list an endoproteinase Lys-C entry (LYSC_LYSEN) weakly, with 3 to 9 spectra, and 8 do not list it."
     },
     {
       "id": "c5",

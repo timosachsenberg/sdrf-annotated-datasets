@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD069506/PXD069506.sdrf.tsv",
-  "artifact_sha256": "5d7d94fa4384b7f9cd797fb080906ccd66e49c0afae873c75cd0eba8555549e2",
+  "artifact_sha256": "edd25f52243a6dd0755c193c415dca4eba0d6e72be0b5c32461d078e2221e963",
   "dataset": "PXD069506",
   "sources": [
     {
@@ -51,11 +51,11 @@
     {
       "id": "c4",
       "location": "comment[cleavage agent details] rows 1-30",
-      "value": "NT=unspecific cleavage;AC=MS:1001956",
+      "value": "NT=Nepenthesin-2",
       "source_ids": [
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD069506 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol (HDX-MS of BAX): \"Deuterated and control samples were digested online at 15 °C using a AffiPro Nep-2 column (AffiPro, AP-PC-004).\" Nep-2 is nepenthesin-2, an acid protease immobilised on the column; PSI-MS has no term for it, so no accession is given. \"non-specific cleavage\" in the PRIDE data processing protocol is the PLGS search setting. The sentence covers deuterated and undeuterated control samples, so the value holds for all 30 runs."
     },
     {
       "id": "c5",

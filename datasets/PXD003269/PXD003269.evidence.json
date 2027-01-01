@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc4835767",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4835767"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-9",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc4835767",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD003269 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC4835767), which names PXD003269 as its dataset, states: \"In-solution tryptic digestion was carried out overnight at 37 °C using trypsin (Promega, Madison, WI, USA) in 50 μL 50 mM NH4HCO3.\" The PRIDE record names the enzyme only as a search parameter (\"enzyme of trypsin, 2 missed cleavage\")."
     },
     {
       "id": "c6",

@@ -147,6 +147,72 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "43dee0514f8a483a4b3e79150b1c90e169a76065bd94887d782785aec84c13cc",
+      "sha256_after": "4f21655d1bae639fda1323af68f2194ffc7b52efa7277124ba00a746ee6e55d9",
+      "evidence_sha256": "334c10f0eeda9bcb71c9ff18846cd6ecf538b39be22cf016c2144c468eaf9e26",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 1,
+        "runs": [
+          "lg_QE_022719_Drake_Mann4_Pellet_Trypsin_b.raw"
+        ],
+        "reason": {
+          "claim": "c5"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": "comment[cleavage agent details]",
+            "to": null,
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": "NT=glutamyl endopeptidase;AC=MS:1001917",
+            "to": null,
+            "cells": 1
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:30Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "4f21655d1bae639fda1323af68f2194ffc7b52efa7277124ba00a746ee6e55d9",
+      "sha256_after": "4f21655d1bae639fda1323af68f2194ffc7b52efa7277124ba00a746ee6e55d9",
+      "evidence_sha256": "334c10f0eeda9bcb71c9ff18846cd6ecf538b39be22cf016c2144c468eaf9e26",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

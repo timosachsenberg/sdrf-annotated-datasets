@@ -72,9 +72,10 @@
       "location": "comment[cleavage agent details] rows 1-24",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pride-record"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD031609 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; PRIDE states for the Mascot search: \"allowing a maximum of one trypsin missed cleavage. Trypsin was specified as enzyme.\" The deposited Plastic.mzid.gz gives name=\"Trypsin/P\". The accessible sources do not name the enzyme of the digestion step: PRIDE says \"Gel plug processing, digestion, peptide extraction and nanoLC-MS/MS was performed as previously described\", and the full text of the publication (10.1039/D2EN00214K) was not available."
     },
     {
       "id": "c6",

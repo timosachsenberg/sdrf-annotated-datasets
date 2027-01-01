@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc13042447",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13042447"
     }
   ],
   "claims": [
@@ -62,9 +67,10 @@
       "location": "comment[cleavage agent details] rows 1-6",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "files",
+        "pmc13042447"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD064735 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the deposited mqpar.xml lists the six runs and sets \"<string>Trypsin</string>\" as enzyme. The search parameter table in the supplement of the publication (PMC13042447) gives: \"Enzyme Name Trypsin/P\". The accessible sources do not name the digestion enzyme: the PRIDE record and the paper only say \"After digestion, the dehydrated peptides were redissolved\"."
     },
     {
       "id": "c6",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD013210/PXD013210.sdrf.tsv",
-  "artifact_sha256": "4c75ba55c60c04d9b52115903bc31d0a05a7f92f5aad5c1e886b6e0b117af45e",
+  "artifact_sha256": "2df575ef961278840f12155162a4539035d4f0c11a087c5f37aa77b2553932a0",
   "dataset": "PXD013210",
   "sources": [
     {
@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc6898736",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC6898736"
     }
   ],
   "claims": [
@@ -51,11 +56,12 @@
     {
       "id": "c4",
       "location": "comment[cleavage agent details] rows 1-17",
-      "value": "NT=Trypsin;AC=MS:1001251",
+      "value": "not applicable",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc6898736"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD013210 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The samples are synthetic peptides and were not digested. PRIDE sample processing protocol: \"Chemically synthesized phospho-peptides were analyzed in pools of maximum 95 peptides on a TripleTOF® 5600+\". The publication (PMC6898736) describes PXD013210 as Dataset #2, \"generated from 1342 chemically synthesized phosphopeptides\". All 17 runs are pools of these peptides."
     },
     {
       "id": "c5",

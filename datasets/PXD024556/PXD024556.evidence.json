@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD024556/PXD024556.sdrf.tsv",
-  "artifact_sha256": "de5da9e6b470024525d37b778331fa440f79a6ced1fc96065ea776f7a8300670",
+  "artifact_sha256": "e8a9eb0e3e2160a09f3d819fad4658868b715bd48026d486bb5e40b1ba5b7be7",
   "dataset": "PXD024556",
   "sources": [
     {
@@ -28,6 +28,11 @@
       "id": "pride-record",
       "kind": "repository",
       "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD024556"
+    },
+    {
+      "id": "pmc8531449",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC8531449"
     }
   ],
   "claims": [
@@ -72,9 +77,22 @@
       "location": "comment[cleavage agent details] rows 1-24",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc8531449",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD024556 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"digested over night at 37°C with 0,7 ug Trypsin and 0,3 ugLysC\". The publication (PMC8531449) states the same: \"digested over night at 37 °C with 0.7 ug Trypsin and 0.3 ugLysC\". The deposited summary.txt lists Trypsin/P, which is the search setting. One digestion protocol is given, so the value holds for all 24 runs: 12 sample runs and 12 runs that summary.txt labels as library."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-24",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "pmc8531449",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"digested over night at 37°C with 0,7 ug Trypsin and 0,3 ugLysC\". The publication (PMC8531449) states the same: \"digested over night at 37 °C with 0.7 ug Trypsin and 0.3 ugLysC\". The deposited summary.txt lists Trypsin/P, which is the search setting. One digestion protocol is given, so the value holds for all 24 runs: 12 sample runs and 12 runs that summary.txt labels as library."
     },
     {
       "id": "c6",

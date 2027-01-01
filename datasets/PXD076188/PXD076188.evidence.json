@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD076188/PXD076188.sdrf.tsv",
-  "artifact_sha256": "7ae3abd9deac40a5f4cbc95a6426b77d13cbff241bf7238aab3ba46bee40dae7",
+  "artifact_sha256": "cf25034b710e525602e95ffe91f283d5a4b82e72805f927f7caa22c7a8ed5555",
   "dataset": "PXD076188",
   "sources": [
     {
@@ -60,11 +60,22 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-24",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "Inferred, not stated by an accessible source. PRIDE describes the Enrich-iST kit (PreOmics) with samples \"digested on-bead for 90 min at 37 °C using DIGEST reagent\" and does not name its enzymes; for the search it says \"Trypsin was specified as the protease\". The deposited 251029_Protein_Groups_DIA_Analyst.tsv identifies both added enzymes as contaminants: lysyl endopeptidase (Cont_P15636, Achromobacter lyticus, Protease 1, 13 peptides) and porcine trypsin (Cont_P00761, 8 peptides), each with a quantity in all 24 runs."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-24",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD076188 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE describes the Enrich-iST kit (PreOmics) with samples \"digested on-bead for 90 min at 37 °C using DIGEST reagent\" and does not name its enzymes; for the search it says \"Trypsin was specified as the protease\". The deposited 251029_Protein_Groups_DIA_Analyst.tsv identifies both added enzymes as contaminants: lysyl endopeptidase (Cont_P15636, Achromobacter lyticus, Protease 1, 13 peptides) and porcine trypsin (Cont_P00761, 8 peptides), each with a quantity in all 24 runs."
     },
     {
       "id": "c6",

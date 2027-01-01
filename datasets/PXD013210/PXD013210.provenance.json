@@ -39,6 +39,79 @@
         "findings": []
       },
       "note": "Independent mechanical gate: parse_sdrf validate-sdrf with OLS cache only, sdrf_review --baseline, schema check, and claim-value-occurs-in-column checks."
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "4c75ba55c60c04d9b52115903bc31d0a05a7f92f5aad5c1e886b6e0b117af45e",
+      "sha256_after": "2df575ef961278840f12155162a4539035d4f0c11a087c5f37aa77b2553932a0",
+      "evidence_sha256": "d7a3112aa37035c875f63bc11ba013f3de4150eac6ee64a02bea530877af0e35",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 17,
+        "runs": [
+          "TTB20160722_ISBHJOMXX001872_r01.wiff",
+          "TTB20160722_ISBHJOMXX001873_r01.wiff",
+          "TTB20160722_ISBHJOMXX001874_r01.wiff",
+          "TTB20160722_ISBHJOMXX001875_r01.wiff",
+          "TTB20160722_ISBHJOMXX001876_r01.wiff",
+          "TTB20160722_ISBHJOMXX001877_r01.wiff",
+          "TTB20160722_ISBHJOMXX001878_r01.wiff",
+          "TTB20160722_ISBHJOMXX001879_r01.wiff",
+          "TTB20160722_ISBHJOMXX001880_r01.wiff",
+          "TTB20160722_ISBHJOMXX001881_r01.wiff",
+          "TTB20160722_ISBHJOMXX001882_r01.wiff",
+          "TTB20160722_ISBHJOMXX001883_r01.wiff",
+          "TTB20160722_ISBHJOMXX001884_r01.wiff",
+          "TTB20160722_ISBHJOMXX001885_r01.wiff",
+          "TTB20160722_ISBHJOMXX001886_r01.wiff",
+          "TTB20160722_ISBHJOMXX001887__r01.wiff",
+          "TTB20160722_ISBHJOMXX001888_r01.wiff"
+        ],
+        "reason": {
+          "claim": "c4"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "not applicable",
+            "cells": 17
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:30Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "2df575ef961278840f12155162a4539035d4f0c11a087c5f37aa77b2553932a0",
+      "sha256_after": "2df575ef961278840f12155162a4539035d4f0c11a087c5f37aa77b2553932a0",
+      "evidence_sha256": "d7a3112aa37035c875f63bc11ba013f3de4150eac6ee64a02bea530877af0e35",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

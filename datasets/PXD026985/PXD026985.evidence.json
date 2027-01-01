@@ -72,9 +72,9 @@
       "location": "comment[cleavage agent details] rows 1-6",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc10287911"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD026985 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC10287911), which cites PXD026985, states that the ribosome immunoprecipitates were reduced, alkylated \"and then diluted to 1 M urea with 200 mM ABC for trypsin digestion (Sequence-grade, #V5111, Promega, WI, USA) (1 μg, at 37°C, overnight with shaking).\""
     },
     {
       "id": "c6",

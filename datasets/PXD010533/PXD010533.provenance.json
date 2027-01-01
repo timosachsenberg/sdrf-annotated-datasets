@@ -261,6 +261,112 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "c7a209e243409b8eda27dcf76bebaba544059f74c89c66610eacd12df52f6775",
+      "sha256_after": "9c30a7aee1ce8fc41982b5db744f264d833f360601b86550c524d6c3696738c7",
+      "evidence_sha256": "4db6f0e1575e9efcd9079954a77b757630258e4f8987d59b11144afe582aeaab",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 49,
+        "runs": [
+          "20150210_Qep7_JRW_SA_L_I17_1.raw",
+          "20150210_Qep7_JRW_SA_L_I17_2.raw",
+          "20150210_Qep7_JRW_SA_L_I17_3.raw",
+          "20150210_Qep7_JRW_SA_L_I17_4.raw",
+          "20150210_Qep7_JRW_SA_L_I18_1.raw",
+          "20150210_Qep7_JRW_SA_L_I18_2.raw",
+          "20150210_Qep7_JRW_SA_L_I18_3.raw",
+          "20150210_Qep7_JRW_SA_L_I18_4.raw",
+          "20150210_Qep7_JRW_SA_L_I25_1.raw",
+          "20150210_Qep7_JRW_SA_L_I25_2.raw",
+          "20150210_Qep7_JRW_SA_L_I25_3.raw",
+          "20150210_Qep7_JRW_SA_L_I25_4.raw",
+          "20150210_Qep7_JRW_SA_L_I26_1.raw",
+          "20150210_Qep7_JRW_SA_L_I26_2.raw",
+          "20150210_Qep7_JRW_SA_L_I26_3.raw",
+          "20150210_Qep7_JRW_SA_L_I26_4.raw",
+          "20150318_Orbi2_JRW_SA_L_I01.raw",
+          "20150318_Orbi2_JRW_SA_L_I03.raw",
+          "20150318_Orbi2_JRW_SA_L_I04_150319102209.raw",
+          "20150318_Orbi2_JRW_SA_L_I05_150319145311.raw",
+          "20150318_Orbi2_JRW_SA_L_I06_150319192400.raw",
+          "20150318_Orbi2_JRW_SA_L_I13.raw",
+          "20150318_Orbi2_JRW_SA_L_I14.raw",
+          "20150318_Orbi2_JRW_SA_L_I15.raw",
+          "20150318_Orbi2_JRW_SA_L_I16.raw",
+          "20150318_Orbi2_JRW_SA_L_I17.raw",
+          "20150318_Orbi2_JRW_SA_L_I18.raw",
+          "20150318_Orbi2_JRW_SA_L_I2.raw",
+          "20150318_Orbi2_JRW_SA_L_I23.raw",
+          "20150318_Orbi2_JRW_SA_L_I24.raw",
+          "20150318_Orbi2_JRW_SA_L_I25.raw",
+          "20150318_Orbi2_JRW_SA_L_I26.raw",
+          "20150318_Orbi2_JRW_SA_L_I27.raw",
+          "20150318_Orbi2_JRW_SA_L_I28.raw",
+          "20150318_Orbi2_JRW_SA_L_I31.raw",
+          "20150318_Orbi2_JRW_SA_L_I32.raw",
+          "20150318_Orbi2_JRW_SA_L_I7.raw",
+          "20150318_Orbi2_JRW_SA_L_I8.raw",
+          "20170123_QEp7_JRW_SA_L_X10.raw",
+          "20170123_QEp7_JRW_SA_L_X12.raw",
+          "20170123_QEp7_JRW_SA_L_X14.raw",
+          "20170123_QEp7_JRW_SA_L_X16.raw",
+          "20170123_QEp7_JRW_SA_L_X18.raw",
+          "20170123_QEp7_JRW_SA_L_X20.raw",
+          "20170123_QEp7_JRW_SA_L_X22.raw",
+          "20170123_QEp7_JRW_SA_L_X24.raw",
+          "20170123_QEp7_JRW_SA_L_X26.raw",
+          "20170123_QEp7_JRW_SA_L_X28.raw",
+          "20170123_QEp7_JRW_SA_L_X30.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-3"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "not applicable",
+            "cells": 49
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:29Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "9c30a7aee1ce8fc41982b5db744f264d833f360601b86550c524d6c3696738c7",
+      "sha256_after": "9c30a7aee1ce8fc41982b5db744f264d833f360601b86550c524d6c3696738c7",
+      "evidence_sha256": "4db6f0e1575e9efcd9079954a77b757630258e4f8987d59b11144afe582aeaab",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

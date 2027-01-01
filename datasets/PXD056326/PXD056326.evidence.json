@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc11886801",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC11886801"
     }
   ],
   "claims": [
@@ -53,9 +58,10 @@
       "location": "comment[cleavage agent details] rows 1-12",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc11886801",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD056326 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC11886801), which names PXD056326, states for the S-Trap processed samples: \"2 µg of tryptic digest (in solvent A) was injected onto a trapping column setup\". The PRIDE record lists \"trypsin as a digestion enzyme\" among the MaxQuant parameters."
     },
     {
       "id": "c5",

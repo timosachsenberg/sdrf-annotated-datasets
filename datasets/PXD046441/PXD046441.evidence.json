@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc10893729",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10893729"
     }
   ],
   "claims": [
@@ -62,9 +67,9 @@
       "location": "comment[cleavage agent details] rows 1-81",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc10893729"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD046441 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication of this dataset (PMC10893729), which names PXD046441, states for the on-bead digestion of the urine proteins: \"transferred to 200 µl 25 mM ammonium bicarbonate containing 1 µg sequencing grade modified trypsin (Promega, Madison, USA) and mixed for 4 h at 37 °C\"."
     },
     {
       "id": "c6",

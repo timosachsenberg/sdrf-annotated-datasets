@@ -18,6 +18,16 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD045485"
+    },
+    {
+      "id": "pmc12089503",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC12089503"
     }
   ],
   "claims": [
@@ -62,9 +72,11 @@
       "location": "comment[cleavage agent details] rows 1-2",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "search",
+        "pmc12089503"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD045485 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the PRIDE record states among the MaxQuant search parameters: \"The enzyme digestion method was set as Trypsin/P.\" The deposited txt/summary.txt (in txt.zip) gives Enzyme \"Trypsin/P\" for both raw files. The accessible sources do not name the enzyme used on the immunoprecipitated samples: PRIDE and the publication (PMC12089503), which names PXD045485, describe elution with glycine and neutralization by HEPES before LC-MS/MS, but no digestion step."
     },
     {
       "id": "c6",

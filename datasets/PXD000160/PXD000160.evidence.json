@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD000160/PXD000160.sdrf.tsv",
-  "artifact_sha256": "9427a73c08bebc1544b01d15c5a527c2eba5b13ba34d7d46a16cf864d05d773f",
+  "artifact_sha256": "e99cc5ba17aed7729efcb1e06782eda22c2b97a341c939f42450f41ee10aa214",
   "dataset": "PXD000160",
   "sources": [
     {
@@ -58,9 +58,20 @@
       "location": "comment[cleavage agent details] rows 1-24",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD000160 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE project description: \"Protein samples were cleaned up with chloroform/methanol method and then subjected to in-solution digestion with trypsin and lysyl endopeptidase.\" Lysyl endopeptidase is Lys-C. All 24 deposited PRIDE mzTab files were read and each lists \"Enzyme digestion\" as \"Trypsin, Lysyl endopeptidase\". The Mascot search named trypsin only (\"Trypsin was specified as the proteolytic enzyme\"), which is the search setting. One protocol covers the total and nuclear protein fractions, so the value holds for all 24 runs."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-24",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE project description: \"Protein samples were cleaned up with chloroform/methanol method and then subjected to in-solution digestion with trypsin and lysyl endopeptidase.\" Lysyl endopeptidase is Lys-C. All 24 deposited PRIDE mzTab files were read and each lists \"Enzyme digestion\" as \"Trypsin, Lysyl endopeptidase\". The Mascot search named trypsin only (\"Trypsin was specified as the proteolytic enzyme\"), which is the search setting. One protocol covers the total and nuclear protein fractions, so the value holds for all 24 runs."
     },
     {
       "id": "c5",

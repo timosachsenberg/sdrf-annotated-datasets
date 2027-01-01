@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD049984/PXD049984.sdrf.tsv",
-  "artifact_sha256": "a3c6dd62cd60db9e3eb9b442e0b6a2aaa6f0a986156e652c76ba73722e3eddaf",
+  "artifact_sha256": "3d98c9d5cb0b4b4f475afebdd63c5d784b6426b0f6bb98da7a454a15c2bd2676",
   "dataset": "PXD049984",
   "sources": [
     {
@@ -67,9 +67,20 @@
       "location": "comment[cleavage agent details] rows 1-8",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "files",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD049984 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the protocol does not name the enzymes. PRIDE sample processing protocol: \"Urine samples were processed using iST-BCT (Preomics).\" The deposited MaxQuant summary.txt (txt.zip) states the enzyme \"Trypsin/P;LysC\" in \"Specific\" mode for each of the 8 raw files. PRIDE data processing protocol: \"Searches were performed with tryptic specifications\"."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] (second column) rows 1-8",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "files",
+        "pride"
+      ],
+      "evidence": "Taken from the search setting; the protocol does not name the enzymes. PRIDE sample processing protocol: \"Urine samples were processed using iST-BCT (Preomics).\" The deposited MaxQuant summary.txt (txt.zip) states the enzyme \"Trypsin/P;LysC\" in \"Specific\" mode for each of the 8 raw files. PRIDE data processing protocol: \"Searches were performed with tryptic specifications\"."
     },
     {
       "id": "c6",

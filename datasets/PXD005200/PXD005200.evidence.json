@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD005200/PXD005200.sdrf.tsv",
-  "artifact_sha256": "49730d5dc179120180e15c40fad7ee3dd4cc9c36d65879945bcaf521b66d4bf7",
+  "artifact_sha256": "fc1ff247be01f56f3c32bddd2f2cdbbda043a2747f6614c7a905d3d6f8552a82",
   "dataset": "PXD005200",
   "sources": [
     {
@@ -64,12 +64,93 @@
     },
     {
       "id": "c5",
-      "location": "comment[cleavage agent details] rows 1-96",
+      "location": "comment[cleavage agent details] rows 1-4, 25-36",
+      "value": "NT=Arg-C;AC=MS:1001303",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"processed using the MED FASP method. The proteins were first overnight cleaved either using endoproteinase ArgC, or GluC, or LysC and in the second step digested with trypsin for 2h.\" MED-FASP collects the peptides after each step, and the two steps were measured separately. These 16 runs (letter A in the file name) are the first-step Arg-C fraction: the deposited MaxQuant summary.txt lists enzyme \"ArgC\" for all 16."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 5-8, 37-48",
+      "value": "NT=glutamyl endopeptidase;AC=MS:1001917",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"processed using the MED FASP method. The proteins were first overnight cleaved either using endoproteinase ArgC, or GluC, or LysC and in the second step digested with trypsin for 2h.\" MED-FASP collects the peptides after each step, and the two steps were measured separately. These 16 runs (letter G in the file name) are the first-step Glu-C fraction: the deposited MaxQuant summary.txt lists enzyme \"GluC\" for all 16."
+    },
+    {
+      "id": "cleavage-agent-3",
+      "location": "comment[cleavage agent details] rows 9-12, 49-60",
       "value": "NT=Lys-C;AC=MS:1001309",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD005200 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "PRIDE sample processing protocol: \"processed using the MED FASP method. The proteins were first overnight cleaved either using endoproteinase ArgC, or GluC, or LysC and in the second step digested with trypsin for 2h.\" MED-FASP collects the peptides after each step, and the two steps were measured separately. These 16 runs (letter L in the file name) are the first-step Lys-C fraction: the deposited MaxQuant summary.txt lists enzyme \"LysC/P\" for all 16."
+    },
+    {
+      "id": "cleavage-agent-4",
+      "location": "comment[cleavage agent details] rows 13-14, 19-20, 72-77, 79-84",
+      "value": "NT=Lys-C;AC=MS:1001309",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"The proteins were first overnight cleaved either using endoproteinase ArgC, or GluC, or LysC and in the second step digested with trypsin for 2h.\" These 16 runs (letter T) are the second-step trypsin fraction after Lys-C. They share the sample number of an L run and its experiment name in the deposited MaxQuant summary.txt (for example EL11 for L_O63 and T_O63). The summary.txt lists enzyme \"Trypsin/P\" for all 16."
+    },
+    {
+      "id": "cleavage-agent-5",
+      "location": "comment[cleavage agent details] (second column) rows 13-14, 19-20, 72-77, 79-84",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"The proteins were first overnight cleaved either using endoproteinase ArgC, or GluC, or LysC and in the second step digested with trypsin for 2h.\" These 16 runs (letter T) are the second-step trypsin fraction after Lys-C. They share the sample number of an L run and its experiment name in the deposited MaxQuant summary.txt (for example EL11 for L_O63 and T_O63). The summary.txt lists enzyme \"Trypsin/P\" for all 16."
+    },
+    {
+      "id": "cleavage-agent-6",
+      "location": "comment[cleavage agent details] rows 15-16, 21-22, 61-65, 78, 91-96",
+      "value": "NT=Arg-C;AC=MS:1001303",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"The proteins were first overnight cleaved either using endoproteinase ArgC, or GluC, or LysC and in the second step digested with trypsin for 2h.\" These 16 runs (letter T) are the second-step trypsin fraction after Arg-C. They share the sample number of an A run and its experiment name in the deposited MaxQuant summary.txt (for example EA11 for A_O66 and T_O66). The summary.txt lists enzyme \"Trypsin/P\" for all 16."
+    },
+    {
+      "id": "cleavage-agent-7",
+      "location": "comment[cleavage agent details] (second column) rows 15-16, 21-22, 61-65, 78, 91-96",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"The proteins were first overnight cleaved either using endoproteinase ArgC, or GluC, or LysC and in the second step digested with trypsin for 2h.\" These 16 runs (letter T) are the second-step trypsin fraction after Arg-C. They share the sample number of an A run and its experiment name in the deposited MaxQuant summary.txt (for example EA11 for A_O66 and T_O66). The summary.txt lists enzyme \"Trypsin/P\" for all 16."
+    },
+    {
+      "id": "cleavage-agent-8",
+      "location": "comment[cleavage agent details] rows 17-18, 23-24, 66-71, 85-90",
+      "value": "NT=glutamyl endopeptidase;AC=MS:1001917",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"The proteins were first overnight cleaved either using endoproteinase ArgC, or GluC, or LysC and in the second step digested with trypsin for 2h.\" These 16 runs (letter T) are the second-step trypsin fraction after Glu-C. They share the sample number of a G run and its experiment name in the deposited MaxQuant summary.txt (for example EG11 for G_O69 and T_O69). The summary.txt lists enzymes \"Trypsin/P;GluC\" for all 16."
+    },
+    {
+      "id": "cleavage-agent-9",
+      "location": "comment[cleavage agent details] (second column) rows 17-18, 23-24, 66-71, 85-90",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "pride",
+        "files"
+      ],
+      "evidence": "PRIDE sample processing protocol: \"The proteins were first overnight cleaved either using endoproteinase ArgC, or GluC, or LysC and in the second step digested with trypsin for 2h.\" These 16 runs (letter T) are the second-step trypsin fraction after Glu-C. They share the sample number of a G run and its experiment name in the deposited MaxQuant summary.txt (for example EG11 for G_O69 and T_O69). The summary.txt lists enzymes \"Trypsin/P;GluC\" for all 16."
     },
     {
       "id": "c6",

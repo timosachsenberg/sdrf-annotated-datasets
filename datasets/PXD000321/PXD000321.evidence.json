@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD000321 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086, 7528f50, f615fce)"
+    },
+    {
+      "id": "pmc4104976",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4104976"
     }
   ],
   "claims": [
@@ -58,9 +63,9 @@
       "location": "comment[cleavage agent details] rows 1-993",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc4104976"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD000321 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC4104976), which cites PXD000321, states for the Shewanella oneidensis lysate used as quality control sample: \"Next, trypsin (Affymetrix, Santa Clara CA) was added in a ratio 1:50 trypsin/protein and incubated at 37 °C for 3 h.\""
     },
     {
       "id": "c5",

@@ -133,6 +133,66 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:21Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "1aceba26376f6e161e57dd6c644cc05c0efbd78de2ff8be87a3b3a2debce685a",
+      "sha256_after": "d886717f634b33f0b6a9984b8fe8488f257aa3499fe0d0e61333d1c56e6c87d2",
+      "evidence_sha256": "9b78bdbef555a46ffc8b91509b6c1fe4ff08520b8c5821ee2897557791f4c2b4",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 4,
+        "runs": [
+          "2M.raw",
+          "F1.raw",
+          "F2.raw",
+          "FC01.raw"
+        ],
+        "reason": {
+          "claim": "c4"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "not applicable",
+            "to": "NT=Trypsin;AC=MS:1001251",
+            "cells": 4
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:32Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "d886717f634b33f0b6a9984b8fe8488f257aa3499fe0d0e61333d1c56e6c87d2",
+      "sha256_after": "d886717f634b33f0b6a9984b8fe8488f257aa3499fe0d0e61333d1c56e6c87d2",
+      "evidence_sha256": "9b78bdbef555a46ffc8b91509b6c1fe4ff08520b8c5821ee2897557791f4c2b4",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

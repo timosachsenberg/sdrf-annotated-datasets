@@ -128,6 +128,103 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:22Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "5ded0782ebfa6f025937832cf379588330f5e52d0f5bc17ba34e9e52f482f219",
+      "sha256_after": "25947fe013a9a5c8257d9729e41adc82adae8ce5419cbf13258b8ae2df82b6dd",
+      "evidence_sha256": "175398a5edfb5c4798396c4f7746ddbaebc0e5c055767f044b904dd6b2332359",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 32,
+        "runs": [
+          "Mock_Area1.mzML",
+          "Mock_Area10.mzML",
+          "Mock_Area11.mzML",
+          "Mock_Area12.mzML",
+          "Mock_Area13.mzML",
+          "Mock_Area14.mzML",
+          "Mock_Area15.mzML",
+          "Mock_Area16.mzML",
+          "Mock_Area2.mzML",
+          "Mock_Area3.mzML",
+          "Mock_Area4.mzML",
+          "Mock_Area5.mzML",
+          "Mock_Area6.mzML",
+          "Mock_Area7.mzML",
+          "Mock_Area8.mzML",
+          "Mock_Area9.mzML",
+          "WT_Area17.mzML",
+          "WT_Area18.mzML",
+          "WT_Area19.mzML",
+          "WT_Area20.mzML",
+          "WT_Area21.mzML",
+          "WT_Area22.mzML",
+          "WT_Area23.mzML",
+          "WT_Area24.mzML",
+          "WT_Area25.mzML",
+          "WT_Area26.mzML",
+          "WT_Area27.mzML",
+          "WT_Area28.mzML",
+          "WT_Area29.mzML",
+          "WT_Area30.mzML",
+          "WT_Area31.mzML",
+          "WT_Area32.mzML"
+        ],
+        "reason": {
+          "claim": "c4"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": "comment[cleavage agent details]",
+            "to": null,
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": "NT=Chymotrypsin;AC=MS:1001306",
+            "to": null,
+            "cells": 32
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:33Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "25947fe013a9a5c8257d9729e41adc82adae8ce5419cbf13258b8ae2df82b6dd",
+      "sha256_after": "25947fe013a9a5c8257d9729e41adc82adae8ce5419cbf13258b8ae2df82b6dd",
+      "evidence_sha256": "175398a5edfb5c4798396c4f7746ddbaebc0e5c055767f044b904dd6b2332359",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

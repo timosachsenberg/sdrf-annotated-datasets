@@ -39,6 +39,80 @@
         "findings": []
       },
       "note": "Independent mechanical gate: parse_sdrf validate-sdrf with OLS cache only, sdrf_review --baseline, schema check, and claim-value-occurs-in-column checks."
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:22Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "f01c3a5dbfef80969c8a65cc4cef59382f099b3df62f25290a2d0c276dcc95c3",
+      "sha256_after": "3610a2bd6b9d2d1dbc73c0ce5b129a2d0d28df1629af4306ec5ef8279b4ab98e",
+      "evidence_sha256": "a1589ea12fd9a8be7b2bba8b9071c108680fb0717e08b0b86c2bddd14ad53c17",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 90,
+        "runs": [
+          "2020_01_007_Mastracci_F1.raw",
+          "2020_01_007_Mastracci_F2.raw",
+          "2020_01_007_Mastracci_F3.raw",
+          "2020_01_007_Mastracci_F4.raw",
+          "2020_01_007_Mastracci_F5.raw",
+          "2020_01_007_Mastracci_F6.raw",
+          "2020_01_007_Mastracci_F7.raw",
+          "2020_01_007_Mastracci_F8.raw",
+          "2020_01_007_Mastracci_F9.raw"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 90
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:32Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "3610a2bd6b9d2d1dbc73c0ce5b129a2d0d28df1629af4306ec5ef8279b4ab98e",
+      "sha256_after": "3610a2bd6b9d2d1dbc73c0ce5b129a2d0d28df1629af4306ec5ef8279b4ab98e",
+      "evidence_sha256": "a1589ea12fd9a8be7b2bba8b9071c108680fb0717e08b0b86c2bddd14ad53c17",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

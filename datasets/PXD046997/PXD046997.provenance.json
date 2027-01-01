@@ -39,6 +39,91 @@
         "findings": []
       },
       "note": "Independent mechanical gate: parse_sdrf validate-sdrf with OLS cache only, sdrf_review --baseline, schema check, and claim-value-occurs-in-column checks."
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:20Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "d5f78e0660bc5c7d9c873a0ba93b6bffc39db50e2b1e5e598e27fb63e3b563f9",
+      "sha256_after": "ecbfd56fe7bab139f66a64b8bd7d8ce0cd24af2b3e677ce15f5ee3beb878ea60",
+      "evidence_sha256": "8a98870d18c35aaa497b4953e506a5add256ba7b4420c7bc3abb87ec508cc94d",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 20,
+        "runs": [
+          "Lane2_WT0_Area1.mzML",
+          "Lane2_WT0_Area2.mzML",
+          "Lane2_WT0_Area3.mzML",
+          "Lane2_WT0_Area4.mzML",
+          "Lane2_WT0_Area5.mzML",
+          "Lane4_WT6_Area1.mzML",
+          "Lane4_WT6_Area2.mzML",
+          "Lane4_WT6_Area3.mzML",
+          "Lane4_WT6_Area4.mzML",
+          "Lane4_WT6_Area5.mzML",
+          "Lane6_KO0_Area1.mzML",
+          "Lane6_KO0_Area2.mzML",
+          "Lane6_KO0_Area3.mzML",
+          "Lane6_KO0_Area4.mzML",
+          "Lane6_KO0_Area5.mzML",
+          "Lane8_KO6_Area1.mzML",
+          "Lane8_KO6_Area2.mzML",
+          "Lane8_KO6_Area3.mzML",
+          "Lane8_KO6_Area4.mzML",
+          "Lane8_KO6_Area5.mzML"
+        ],
+        "reason": {
+          "claim": "c5"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": "comment[cleavage agent details]",
+            "to": null,
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": "NT=Chymotrypsin;AC=MS:1001306",
+            "to": null,
+            "cells": 20
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:32Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "ecbfd56fe7bab139f66a64b8bd7d8ce0cd24af2b3e677ce15f5ee3beb878ea60",
+      "sha256_after": "ecbfd56fe7bab139f66a64b8bd7d8ce0cd24af2b3e677ce15f5ee3beb878ea60",
+      "evidence_sha256": "8a98870d18c35aaa497b4953e506a5add256ba7b4420c7bc3abb87ec508cc94d",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

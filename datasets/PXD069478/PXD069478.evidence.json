@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD069478/PXD069478.sdrf.tsv",
-  "artifact_sha256": "b2c15a51673c42053b94ada5ce9799ef791bb4f3600ac5b27e59a06f6dee499f",
+  "artifact_sha256": "f80aef869c8f9e0202cc7f97f5c0b1ac7e02749f60c8fa7c8e05dc3185cb7e48",
   "dataset": "PXD069478",
   "sources": [
     {
@@ -65,11 +65,12 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-30",
-      "value": "NT=unspecific cleavage;AC=MS:1001956",
+      "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD069478 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. PRIDE sample processing protocol: \"Proteins from plasma samples were extracted and digested via SP3 procedures.\" The enzyme is not named. Trypsin is inferred from the deposited DIA-NN report.tsv: in the first 9 MB (11,963 rows), 744 of 752 distinct peptide sequences end in K or R, which shows that the library-free search used tryptic peptides. An additional Lys-C cannot be excluded. One protocol is described for all 30 runs."
     },
     {
       "id": "c6",

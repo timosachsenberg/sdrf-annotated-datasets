@@ -18,6 +18,16 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "pmc4777873",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4777873"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD006574"
     }
   ],
   "claims": [
@@ -53,9 +63,11 @@
       "location": "comment[cleavage agent details] rows 1-2",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
+        "pmc4777873",
+        "search",
         "pride"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD006574 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC4777873) states for the cross-linked monomeric and dimeric apoA-IΔ185–243 samples: \"50-μg aliquots were digested with sequencing grade trypsin (Promega) at 1:20 mass ratio of trypsin to protein for 16 h at 37 °C.\" Both deposited mzIdentML files (dimerResultsToPRIDE.mzid.gz and monomerResults.mzid.gz) name \"Trypsin\" (MS:1001251) with three missed cleavages as search setting. The PRIDE project record mentions only TEV protease, which removed the His-tag during purification."
     },
     {
       "id": "c5",

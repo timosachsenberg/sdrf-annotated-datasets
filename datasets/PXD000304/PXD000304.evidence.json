@@ -23,6 +23,16 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD000304 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit f615fce)"
+    },
+    {
+      "id": "pmc4391000",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC4391000"
+    },
+    {
+      "id": "pmid21799483",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/MED/21799483"
     }
   ],
   "claims": [
@@ -73,12 +83,24 @@
     },
     {
       "id": "c6",
-      "location": "comment[cleavage agent details] rows 1-65",
+      "location": "comment[cleavage agent details] rows 46-65",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc4391000",
+        "files"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD000304 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC4391000), which names this accession, states for the shotgun analysis: \"Digestion was performed overnight using trypsin (Promega, Madison, WI, USA; enzyme/substrate, 1/50)\". The deposited PRIDE XML file PRIDE_Exp_Complete_Ac_29816.xml.gz (shotgun analysis) agrees: name \"proteolytic digestion\", value \"Trypsin\"."
+    },
+    {
+      "id": "cleavage-agent-2",
+      "location": "comment[cleavage agent details] rows 1-45",
+      "value": "NT=Trypsin;AC=MS:1001251",
+      "source_ids": [
+        "files",
+        "pmc4391000",
+        "pmid21799483"
+      ],
+      "evidence": "The deposited PRIDE XML file PRIDE_Exp_Complete_Ac_29817.xml.gz (N-terminal COFRADIC) gives the protocol step \"Enzyme\" with the value \"trypsin\". The publication (PMC4391000) refers to a cited protocol (Staes et al. 2011), whose abstract says that the amines are derivatized \"before trypsin digestion so that cleavage occurs after arginine residues\". The search enzyme \"semi-Arg-C/P\" in the publication reflects this blocking of lysines and not another protease."
     },
     {
       "id": "c7",

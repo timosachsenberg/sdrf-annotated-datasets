@@ -23,6 +23,16 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD031584 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 0515086)"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD031584"
+    },
+    {
+      "id": "pmc10272187",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC10272187"
     }
   ],
   "claims": [
@@ -76,9 +86,11 @@
       "location": "comment[cleavage agent details] rows 1-44",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "search",
+        "pride",
+        "pmc10272187"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD031584 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Inferred, not stated by an accessible source. The PRIDE project record says only \"Proteins were digested on resin\", and the publication (PMC10272187) mentions \"tryptic peptides\" without a digestion protocol. In the deposited MaxQuant peptides.txt files, 954 of 959 (SEARCH2017), 2947 of 2972 (SEARCH2018) and 626 of 630 (SEARCH2021) peptides end in K or R, with both residues frequent, and the results of 2018 and 2021 list the contaminant CON__P00761, porcine trypsin."
     },
     {
       "id": "c7",

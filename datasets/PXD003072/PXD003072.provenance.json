@@ -39,6 +39,74 @@
         "findings": []
       },
       "note": "Independent mechanical gate: parse_sdrf validate-sdrf with OLS cache only, sdrf_review --baseline, schema check, and claim-value-occurs-in-column checks."
+    },
+    {
+      "index": 2,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:21Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "4a74a25763c1450344a69e6437f9a86c282fde91a60635969fa74a488b6ce141",
+      "sha256_after": "48016a493549b677eaf5156c05fc874fc057d835b91a5f991ed8b17eff5d5e14",
+      "evidence_sha256": "f4f9e24d71767c630747fd58d8ec843cc0d3357adc5cd9ffc6f26554aadcfc38",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 12,
+        "runs": [
+          "LC1.mzML.zip",
+          "LC10.mzML.zip",
+          "LC11.mzML.zip",
+          "LC12.mzML.zip",
+          "LC2.mzML.zip",
+          "LC3.mzML.zip",
+          "LC4.mzML.zip",
+          "LC5.mzML.zip",
+          "LC6.mzML.zip",
+          "LC7.mzML.zip",
+          "LC8.mzML.zip",
+          "LC9.mzML.zip"
+        ],
+        "reason": {
+          "claim": "c4"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "from": "not applicable",
+            "to": "NT=Trypsin;AC=MS:1001251",
+            "cells": 12
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 3,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:28Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "48016a493549b677eaf5156c05fc874fc057d835b91a5f991ed8b17eff5d5e14",
+      "sha256_after": "48016a493549b677eaf5156c05fc874fc057d835b91a5f991ed8b17eff5d5e14",
+      "evidence_sha256": "f4f9e24d71767c630747fd58d8ec843cc0d3357adc5cd9ffc6f26554aadcfc38",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

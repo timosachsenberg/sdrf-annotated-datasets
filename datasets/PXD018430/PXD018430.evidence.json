@@ -23,6 +23,11 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD018430 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit 5cd63e5)"
+    },
+    {
+      "id": "pmc7377841",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC7377841"
     }
   ],
   "claims": [
@@ -67,9 +72,9 @@
       "location": "comment[cleavage agent details] rows 1-30",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pmc7377841"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD018430 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "The publication (PMC7377841), which names this accession, states: \"For proteolysis, 100 μg of protein/sample was hydrolyzed over 4 h at 37 °C in 2.5 μg of Trypsin (protein: enzyme ratio = 40: 1). Trypsin was then added again at the same ratio, and enzymolysis continued\" for another 8 h. The PRIDE project record lists only the step \"Proteolysis\" without the enzyme."
     },
     {
       "id": "c6",

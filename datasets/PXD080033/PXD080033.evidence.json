@@ -18,6 +18,11 @@
       "id": "spec",
       "kind": "specification",
       "location": "https://github.com/bigbio/proteomics-sample-metadata/blob/master/sdrf-proteomics/README.adoc"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD080033"
     }
   ],
   "claims": [
@@ -53,9 +58,10 @@
       "location": "comment[cleavage agent details] rows 1",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "pride",
+        "search"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD080033 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; PRIDE states: \"Database searches were performed with trypsin specificity, allowing up to two missed cleavages.\" The deposited YAS202301030033BP.msf stores the cleavage reagent \"Trypsin (Full)\". The accessible sources do not name the enzyme of the digestion step: PRIDE says that the eluate \"was submitted to Shanghai Applied Protein Technology Co., Ltd. for LC-MS/MS analysis\", and no publication was found."
     },
     {
       "id": "c5",

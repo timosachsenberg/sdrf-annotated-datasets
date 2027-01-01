@@ -182,6 +182,114 @@
         "findings": []
       },
       "note": "scope: the acquisition and search-setting cells changed by the previous entry, checked against the raw-file values and the authors' text; other columns were not reviewed"
+    },
+    {
+      "index": 4,
+      "entry_version": 2,
+      "step": "revise",
+      "recorded_at": "2027-01-01T13:56:21Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code",
+        "model": "claude-opus-5-6",
+        "role": "producer"
+      },
+      "sha256_before": "890dfe279683a3dd613a960b266243023b241ba082f1cfd91a0a96f29828d2e6",
+      "sha256_after": "9b272510bc9b279b423de44aa1426250424e8fc83edeac836c6140d7a4be631f",
+      "evidence_sha256": "146973fdbd0baddbf3339c2242eb227b8d62e472f26f56cb06a5b27d9f4777fd",
+      "changes": {
+        "columns": [
+          "comment[cleavage agent details]"
+        ],
+        "cells_changed": 72,
+        "runs": [
+          "EL27_R1.RAW",
+          "EL27_R2.RAW",
+          "EL27_R3.RAW",
+          "EL29_R1.RAW",
+          "EL29_R2.RAW",
+          "EL29_R3.RAW",
+          "EL30_R1.RAW",
+          "EL30_R2.RAW",
+          "EL30_R3.RAW",
+          "EL31_R1.RAW",
+          "EL31_R2.RAW",
+          "EL31_R3.RAW",
+          "EL32_R1.RAW",
+          "EL32_R2.RAW",
+          "EL32_R3.RAW",
+          "EL33_R1.RAW",
+          "EL33_R2.RAW",
+          "EL33_R3.RAW",
+          "EL34_R1.RAW",
+          "EL34_R2.RAW",
+          "EL34_R3.RAW",
+          "EL35_R1.RAW",
+          "EL35_R2.RAW",
+          "EL35_R3.RAW",
+          "EL36_R1.RAW",
+          "EL36_R2.RAW",
+          "EL36_R3.RAW",
+          "EL375_R1.RAW",
+          "EL375_R2.RAW",
+          "EL375_R3.RAW",
+          "EL37_R1.RAW",
+          "EL37_R2.RAW",
+          "EL37_R3.RAW",
+          "EL38_R1.RAW",
+          "EL38_R2.RAW",
+          "EL38_R3.RAW"
+        ],
+        "reason": {
+          "claim": "cleavage-agent-2"
+        },
+        "values": [
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 0,
+            "from": "NT=Trypsin;AC=MS:1001251",
+            "to": "NT=Lys-C;AC=MS:1001309",
+            "cells": 36
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "header": true,
+            "from": null,
+            "to": "comment[cleavage agent details]",
+            "cells": 0
+          },
+          {
+            "column": "comment[cleavage agent details]",
+            "occurrence": 1,
+            "from": null,
+            "to": "NT=Trypsin;AC=MS:1001251",
+            "cells": 36
+          }
+        ]
+      },
+      "note": "Cleavage agent corrected after a check against the PRIDE record, the publication and the deposited files."
+    },
+    {
+      "index": 5,
+      "entry_version": 2,
+      "step": "review",
+      "recorded_at": "2027-01-01T14:28:29Z",
+      "actor": {
+        "kind": "agent",
+        "name": "claude-code-independent-review",
+        "model": "claude-opus-5-6",
+        "role": "reviewer"
+      },
+      "sha256_before": "9b272510bc9b279b423de44aa1426250424e8fc83edeac836c6140d7a4be631f",
+      "sha256_after": "9b272510bc9b279b423de44aa1426250424e8fc83edeac836c6140d7a4be631f",
+      "evidence_sha256": "146973fdbd0baddbf3339c2242eb227b8d62e472f26f56cb06a5b27d9f4777fd",
+      "review": {
+        "verdict": "PASS",
+        "independent": true,
+        "findings": []
+      },
+      "note": "scope: comment[cleavage agent details] and its evidence claims, checked against the PRIDE record, the publication and the deposited files; other columns were not reviewed"
     }
   ]
 }

@@ -23,6 +23,16 @@
       "id": "raw-files-prideqc",
       "kind": "raw-file",
       "location": "the deposited raw files of PXD067575 named in comment[data file], read with prideQC (https://github.com/PRIDE-Archive/prideQC, commit a8709f5)"
+    },
+    {
+      "id": "search",
+      "kind": "search-output",
+      "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD067575"
+    },
+    {
+      "id": "pmc13434294",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC13434294"
     }
   ],
   "claims": [
@@ -58,9 +68,11 @@
       "location": "comment[cleavage agent details] rows 1-4",
       "value": "NT=Trypsin;AC=MS:1001251",
       "source_ids": [
-        "pride"
+        "search",
+        "pride",
+        "pmc13434294"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD067575 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Taken from the search setting; the headers of all four deposited Mascot .dat files (e.g. MEI00108583-RZYXQ_F1.dat) have \"CLE=Trypsin\". The accessible sources do not name the digestion enzyme for this experiment: the PRIDE record says \"The gel region containing proteins was excised and submitted for LC-MS analysis\", and the paper (PMC13434294) mentions tryptic digestion only for a separate K-ε-GG ubiquitin remnant experiment."
     },
     {
       "id": "c5",

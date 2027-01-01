@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact": "datasets/PXD026175/PXD026175.sdrf.tsv",
-  "artifact_sha256": "cb7d678245677cb729860161b8e0254a9efd72f35183f3d208d2df41d4602f5c",
+  "artifact_sha256": "abac18b33e6ca9b7796c496328f0b7a1d1211b6edae7001049e9d85844791024",
   "dataset": "PXD026175",
   "sources": [
     {
@@ -28,6 +28,11 @@
       "id": "pride-record",
       "kind": "repository",
       "location": "https://www.ebi.ac.uk/pride/archive/projects/PXD026175"
+    },
+    {
+      "id": "pmc9097315",
+      "kind": "publication",
+      "location": "https://europepmc.org/article/PMC/PMC9097315"
     }
   ],
   "claims": [
@@ -70,11 +75,12 @@
     {
       "id": "c5",
       "location": "comment[cleavage agent details] rows 1-12",
-      "value": "NT=unspecific cleavage;AC=MS:1001956",
+      "value": "not applicable",
       "source_ids": [
-        "pride"
+        "pride",
+        "pmc9097315"
       ],
-      "evidence": "The cleavage agent value(s) were derived by the pride-scp pipeline from the PRIDE project record and deposited file metadata for PXD026175 and canonicalised to the SDRF ontology; cells left as 'not available' where the sources did not determine the value."
+      "evidence": "Top-down proteomics of intact proteoforms without digestion. PRIDE sample processing protocol: \"Proteoforms were then fractionated using GELFrEE, or a combination of IEX and GELFrEE and submitted to LC-MS/MS on FT-Orbitrap instruments and/or a 21 Tesla FT-ICR-MS.\" The publication (PMC9097315) states: \"we used top-down proteomics (TDP)\". No protease is mentioned in the sample protocol."
     },
     {
       "id": "c6",
